@@ -1,0 +1,27 @@
+   14 | -- Original proof: @TheWaler
+   15 | -- Independent-set construction shortened by @ilakkmanoharan
+   35 |     have fresh (s : Finset ℕ) : ∃ m, ∀ i ∈ s, i < m ∧ ¬ G.Adj i m := by
+   36 |       let bad := ⋃ i : s, {m : ℕ | m ≤ i.1} ∪ {m | G.Adj i.1 m}
+   37 |       have hbad : bad.Finite :=
+   38 |         Set.finite_iUnion fun i => (Set.finite_le_nat i.1).union (hinf i.1)
+   39 |       obtain ⟨m, _, hm⟩ := (Set.infinite_univ.sdiff hbad).nonempty
+   40 |       refine ⟨m, fun i hi => ⟨?_, ?_⟩⟩
+   41 |       · exact lt_of_not_ge fun h => hm (Set.mem_iUnion.mpr ⟨⟨i, hi⟩, Or.inl h⟩)
+   42 |       · exact fun h => hm (Set.mem_iUnion.mpr ⟨⟨i, hi⟩, Or.inr h⟩)
+   43 |     let pick (s : Finset ℕ) := Classical.choose (fresh s)
+   44 |     let past : ℕ → Finset ℕ := Nat.rec ∅ fun _ s => insert (pick s) s
+   45 |     let f (n : ℕ) := pick (past n)
+   46 |     have included (j i : ℕ) (h : i < j) : f i ∈ past j := by
+   47 |       induction j with
+   48 |       | zero => omega
+   49 |       | succ j ih =>
+   50 |         change f i ∈ insert (f j) (past j)
+   51 |         by_cases hij : i = j
+   52 |         · simp [hij]
+   53 |         · exact Finset.mem_insert_of_mem (ih (by omega))
+   54 |     have step (i j : ℕ) (h : i < j) : f i < f j ∧ ¬ G.Adj (f i) (f j) :=
+   55 |       Classical.choose_spec (fresh (past j)) (f i) (included j i h)
+   56 |     refine ⟨f, fun _ _ h => (step _ _ h).1, fun i j hn hab => ?_⟩
+   57 |     rcases lt_or_gt_of_ne hn with h | h
+   58 |     · exact (step i j h).2 hab
+   59 |     · exact (step j i h).2 hab.symm
