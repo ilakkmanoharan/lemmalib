@@ -1,0 +1,2097 @@
+{
+  "observedDate": "2026-12-15",
+  "statusCounts": {
+    "upstream": {
+      "OPEN": 84,
+      "MERGED": 14,
+      "DRAFT": 4,
+      "CLOSED": 2
+    },
+    "fork": {
+      "OPEN": 11,
+      "DRAFT": 2
+    }
+  },
+  "pullRequests": [
+    {
+      "kind": "upstream",
+      "number": 291923,
+      "title": "Problem proposal: Four-block escape for the shortcut Collatz map",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291923",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-14T05:05:33Z",
+      "updatedAt": "2026-12-15T19:54:38Z",
+      "mergedAt": null,
+      "headRefOid": "749b6d673c050a0b300e26577ea0dbbb10b3b878",
+      "baseRefOid": "e0cfb9bcffad8152b98f78575076cb4d168872e7",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "749b6d673c050a0b300e26577ea0dbbb10b3b878"
+    },
+    {
+      "kind": "upstream",
+      "number": 291916,
+      "title": "CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R1.H2.R2: harmonic prefix deficit",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291916",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-14T05:04:51Z",
+      "updatedAt": "2026-12-14T05:04:51Z",
+      "mergedAt": null,
+      "headRefOid": "d834bd91466186dbcba356970fed704cec94df44",
+      "baseRefOid": "e0cfb9bcffad8152b98f78575076cb4d168872e7",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "d834bd91466186dbcba356970fed704cec94df44"
+    },
+    {
+      "kind": "upstream",
+      "number": 291799,
+      "title": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1: three modulo-16 signatures",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291799",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-14T04:59:17Z",
+      "updatedAt": "2026-12-15T10:28:47Z",
+      "mergedAt": "2026-12-15T10:28:47Z",
+      "headRefOid": "723fd6b4ede6e5711855cbea697a8b7ffcf71b73",
+      "baseRefOid": "cd5695750667c5ddd7c080fafdce3c34cffb7bad",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "723fd6b4ede6e5711855cbea697a8b7ffcf71b73"
+    },
+    {
+      "kind": "upstream",
+      "number": 291789,
+      "title": "Shorter exact Syracuse affine-word source injection proof",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291789",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-14T04:56:35Z",
+      "updatedAt": "2026-12-15T10:19:32Z",
+      "mergedAt": "2026-12-15T10:19:32Z",
+      "headRefOid": "3dc88059cb959c7998ef93d61eaf019b36081ddf",
+      "baseRefOid": "b91f71606d8d9939e7af985a31ccbe36a5a54818",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "3dc88059cb959c7998ef93d61eaf019b36081ddf"
+    },
+    {
+      "kind": "upstream",
+      "number": 291754,
+      "title": "CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R2.H2.R2: finite survivor exhaustion",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291754",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-14T04:53:24Z",
+      "updatedAt": "2026-12-14T04:53:24Z",
+      "mergedAt": null,
+      "headRefOid": "c9a3cd244a0e9ef862669f790d0bae822648e17a",
+      "baseRefOid": "b91f71606d8d9939e7af985a31ccbe36a5a54818",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "c9a3cd244a0e9ef862669f790d0bae822648e17a"
+    },
+    {
+      "kind": "upstream",
+      "number": 291503,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R2: fixed odd-count …",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291503",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-14T04:17:38Z",
+      "updatedAt": "2026-12-14T04:17:38Z",
+      "mergedAt": null,
+      "headRefOid": "37e6a9e1d6b86d6e42634df25a5e2e877c2c0fea",
+      "baseRefOid": "9c31fa9240be259eb46ebd66c2505f6af880de44",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "37e6a9e1d6b86d6e42634df25a5e2e877c2c0fea"
+    },
+    {
+      "kind": "upstream",
+      "number": 289820,
+      "title": "[infra] Prepare the strong BSD statement repair for the checker pin",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/289820",
+      "state": "OPEN",
+      "isDraft": true,
+      "createdAt": "2026-12-14T00:32:34Z",
+      "updatedAt": "2026-12-14T00:33:58Z",
+      "mergedAt": null,
+      "headRefOid": "e1c191124bb79e745b23158cf79f722c4afc985f",
+      "baseRefOid": "6992673c0d6d443901c0662154e88152d7ca9ba1",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "e1c191124bb79e745b23158cf79f722c4afc985f"
+    },
+    {
+      "kind": "upstream",
+      "number": 289230,
+      "title": "Collatz research: Finite odd-count descent and a stopping deadline",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/289230",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T23:15:28Z",
+      "updatedAt": "2026-12-13T23:42:41Z",
+      "mergedAt": null,
+      "headRefOid": "7efdc657db82ff459b9a235f313c16913b88c6ac",
+      "baseRefOid": "ced9c71161aea69d1ec2d3864e84de423a7d5541",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "7efdc657db82ff459b9a235f313c16913b88c6ac"
+    },
+    {
+      "kind": "upstream",
+      "number": 289164,
+      "title": "Collatz research: Seed-dependent harmonic bound and the escape hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/289164",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T23:04:31Z",
+      "updatedAt": "2026-12-13T23:42:32Z",
+      "mergedAt": null,
+      "headRefOid": "2610231e9efa04e1b909b3efe8c5d828427df394",
+      "baseRefOid": "fceedccf9b43347b54f47d9c622088c1470276b2",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "2610231e9efa04e1b909b3efe8c5d828427df394"
+    },
+    {
+      "kind": "upstream",
+      "number": 289150,
+      "title": "Collatz research: Survivor exhaustion and Dirichlet energy",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/289150",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T23:01:25Z",
+      "updatedAt": "2026-12-13T23:42:24Z",
+      "mergedAt": null,
+      "headRefOid": "c0229fcdbe9d8360077fe521359a8c162ce264df",
+      "baseRefOid": "85de3f87136d542d4c383561e6131130ea4d57db",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "c0229fcdbe9d8360077fe521359a8c162ce264df"
+    },
+    {
+      "kind": "upstream",
+      "number": 288015,
+      "title": "Collatz research: finite parity-witness bounds for residue 27",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/288015",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T19:52:20Z",
+      "updatedAt": "2026-12-13T21:16:45Z",
+      "mergedAt": null,
+      "headRefOid": "b7983166c314fff20b22af2a330c5ac7be3a6d98",
+      "baseRefOid": "8fd059dc81cfdd7c0f792375704bcb2f43638f88",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "b7983166c314fff20b22af2a330c5ac7be3a6d98"
+    },
+    {
+      "kind": "upstream",
+      "number": 278119,
+      "title": "Collatz research: Cofinal amplification bounds and the boundedness hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278119",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T01:53:49Z",
+      "updatedAt": "2026-12-13T21:08:00Z",
+      "mergedAt": null,
+      "headRefOid": "cff282a91b6a81fa84d9a5214eb47380a481dc50",
+      "baseRefOid": "6690072e8e549a75835580ee13f9562c25df7799",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "cff282a91b6a81fa84d9a5214eb47380a481dc50"
+    },
+    {
+      "kind": "upstream",
+      "number": 278116,
+      "title": "Verify maximal Collatz halving blocks and state the mixed-block descent hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278116",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T01:53:44Z",
+      "updatedAt": "2026-12-13T21:07:55Z",
+      "mergedAt": null,
+      "headRefOid": "df26e7a60c1291058c6614265e0d2875f155fd88",
+      "baseRefOid": "6690072e8e549a75835580ee13f9562c25df7799",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "df26e7a60c1291058c6614265e0d2875f155fd88"
+    },
+    {
+      "kind": "upstream",
+      "number": 278106,
+      "title": "Collatz research: fixed-horizon obstruction for bounded log corrections",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278106",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T01:53:02Z",
+      "updatedAt": "2026-12-13T21:08:08Z",
+      "mergedAt": null,
+      "headRefOid": "1463adbc54cd37a39439412615693e148c88ef78",
+      "baseRefOid": "6690072e8e549a75835580ee13f9562c25df7799",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "1463adbc54cd37a39439412615693e148c88ef78"
+    },
+    {
+      "kind": "upstream",
+      "number": 278104,
+      "title": "Collatz research: Full-support stopped transport and the absorption hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278104",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T01:52:54Z",
+      "updatedAt": "2026-12-13T21:08:06Z",
+      "mergedAt": null,
+      "headRefOid": "44519d3176bb51fc407086895a168689b6dac1d9",
+      "baseRefOid": "6690072e8e549a75835580ee13f9562c25df7799",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "44519d3176bb51fc407086895a168689b6dac1d9"
+    },
+    {
+      "kind": "upstream",
+      "number": 278103,
+      "title": "Check odd-to-odd Collatz affine cutoffs and state the persistent survivor hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278103",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T01:52:54Z",
+      "updatedAt": "2026-12-13T21:07:51Z",
+      "mergedAt": null,
+      "headRefOid": "01e6f8d9a02e30d702a71c0bf9127be83173c4e4",
+      "baseRefOid": "6690072e8e549a75835580ee13f9562c25df7799",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "01e6f8d9a02e30d702a71c0bf9127be83173c4e4"
+    },
+    {
+      "kind": "upstream",
+      "number": 277443,
+      "title": "Collatz residue-27 research: five fixed-window parity classes",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/277443",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T00:34:46Z",
+      "updatedAt": "2026-12-13T21:07:46Z",
+      "mergedAt": null,
+      "headRefOid": "c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb",
+      "baseRefOid": "645a5d99062ecacffde52e77a9f93b497335967e",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb"
+    },
+    {
+      "kind": "upstream",
+      "number": 277424,
+      "title": "Prove arithmetic progression rigidity for four expanding Collatz blocks",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/277424",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T00:32:56Z",
+      "updatedAt": "2026-12-13T00:33:02Z",
+      "mergedAt": null,
+      "headRefOid": "8eca5a20431a137ea2ccc88fa8451e26dcafb1a7",
+      "baseRefOid": "645a5d99062ecacffde52e77a9f93b497335967e",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "8eca5a20431a137ea2ccc88fa8451e26dcafb1a7"
+    },
+    {
+      "kind": "upstream",
+      "number": 277414,
+      "title": "Collatz research: finite correction bound for distinct odd states",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/277414",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-13T00:31:44Z",
+      "updatedAt": "2026-12-13T21:07:43Z",
+      "mergedAt": null,
+      "headRefOid": "5bd217299386dfa2a9a77ef1346bf69bdc02f686",
+      "baseRefOid": "645a5d99062ecacffde52e77a9f93b497335967e",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "5bd217299386dfa2a9a77ef1346bf69bdc02f686"
+    },
+    {
+      "kind": "upstream",
+      "number": 275604,
+      "title": "[infra] Document how to triage zero-job Actions startup failures",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/275604",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T20:18:19Z",
+      "updatedAt": "2026-12-12T20:18:19Z",
+      "mergedAt": null,
+      "headRefOid": "9c067f15871f4693990180689e46d05c35d64127",
+      "baseRefOid": "6783a5b6c43f17601e270c9fb5883882da358204",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "9c067f15871f4693990180689e46d05c35d64127"
+    },
+    {
+      "kind": "upstream",
+      "number": 274551,
+      "title": "Reduction: WeierstrassCurve.Affine.Rat.strongBSD",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/274551",
+      "state": "OPEN",
+      "isDraft": true,
+      "createdAt": "2026-12-12T18:56:54Z",
+      "updatedAt": "2026-12-12T19:56:29Z",
+      "mergedAt": null,
+      "headRefOid": "a6d0a4820c64bce820430065135fa1ad0c6fe886",
+      "baseRefOid": "823c119b334d39c521ba9383ccf6c8c97cb6f1af",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "a6d0a4820c64bce820430065135fa1ad0c6fe886"
+    },
+    {
+      "kind": "upstream",
+      "number": 273950,
+      "title": "Research: 3-torsion in Sha for the conductor-32 BSD example",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273950",
+      "state": "CLOSED",
+      "isDraft": true,
+      "createdAt": "2026-12-12T18:19:31Z",
+      "updatedAt": "2026-12-12T19:56:34Z",
+      "mergedAt": null,
+      "headRefOid": "96308b529fe9ec192055a6d2d54960901526856d",
+      "baseRefOid": "712cd38042e1f6091b60c56973ab8e13923024df",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "96308b529fe9ec192055a6d2d54960901526856d"
+    },
+    {
+      "kind": "upstream",
+      "number": 273896,
+      "title": "Research: 3-torsion in Sha for the conductor-32 BSD example",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273896",
+      "state": "OPEN",
+      "isDraft": true,
+      "createdAt": "2026-12-12T18:17:42Z",
+      "updatedAt": "2026-12-12T19:56:22Z",
+      "mergedAt": null,
+      "headRefOid": "41a21758ab48ea2d4417004034fc13ce6bdd7ff3",
+      "baseRefOid": "17eb7c7b9c1d9d06639a175676aaad3653a6e905",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "41a21758ab48ea2d4417004034fc13ce6bdd7ff3"
+    },
+    {
+      "kind": "upstream",
+      "number": 273404,
+      "title": "Problem proposal: Koch Turns at Two Scales Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273404",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:39:40Z",
+      "updatedAt": "2026-12-12T17:39:40Z",
+      "mergedAt": null,
+      "headRefOid": "758248110d970c1384f40b919d27a30614fc64fa",
+      "baseRefOid": "373cefbd096bed6a57b41927d351ad4e442086fd",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "758248110d970c1384f40b919d27a30614fc64fa"
+    },
+    {
+      "kind": "upstream",
+      "number": 273403,
+      "title": "Problem proposal: Sierpiński Tetrahedron Omitted Corners Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273403",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:39:39Z",
+      "updatedAt": "2026-12-12T17:39:39Z",
+      "mergedAt": null,
+      "headRefOid": "24740956a2b63801d76ad118f4405e5f994600e5",
+      "baseRefOid": "373cefbd096bed6a57b41927d351ad4e442086fd",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "24740956a2b63801d76ad118f4405e5f994600e5"
+    },
+    {
+      "kind": "upstream",
+      "number": 273400,
+      "title": "Problem proposal: Rauzy Substitution Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273400",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:39:23Z",
+      "updatedAt": "2026-12-12T17:39:23Z",
+      "mergedAt": null,
+      "headRefOid": "3b7db3bce247d4679c85293d7c89789a571721c1",
+      "baseRefOid": "373cefbd096bed6a57b41927d351ad4e442086fd",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "3b7db3bce247d4679c85293d7c89789a571721c1"
+    },
+    {
+      "kind": "upstream",
+      "number": 273399,
+      "title": "Problem proposal: Vicsek Cross Adjacency Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273399",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:39:22Z",
+      "updatedAt": "2026-12-12T17:39:22Z",
+      "mergedAt": null,
+      "headRefOid": "b7afb23309747f96b9edfb9f81d4863f38ad30ca",
+      "baseRefOid": "373cefbd096bed6a57b41927d351ad4e442086fd",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "b7afb23309747f96b9edfb9f81d4863f38ad30ca"
+    },
+    {
+      "kind": "upstream",
+      "number": 273398,
+      "title": "Problem proposal: Paperfolding Dragon Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273398",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:39:22Z",
+      "updatedAt": "2026-12-12T17:39:22Z",
+      "mergedAt": null,
+      "headRefOid": "47781416ebeb1771f4ccbaf28161b1831c34827e",
+      "baseRefOid": "373cefbd096bed6a57b41927d351ad4e442086fd",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "47781416ebeb1771f4ccbaf28161b1831c34827e"
+    },
+    {
+      "kind": "upstream",
+      "number": 273396,
+      "title": "Problem proposal: Pascal Cells Modulo 3 Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273396",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:38:58Z",
+      "updatedAt": "2026-12-12T17:38:58Z",
+      "mergedAt": null,
+      "headRefOid": "b592c024b48e6d592a993a57867f35c070358b4b",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "b592c024b48e6d592a993a57867f35c070358b4b"
+    },
+    {
+      "kind": "upstream",
+      "number": 273395,
+      "title": "Problem proposal: Fibonacci-Word Curve Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273395",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:38:56Z",
+      "updatedAt": "2026-12-12T17:38:56Z",
+      "mergedAt": null,
+      "headRefOid": "3e3777b2f69996ffec8a5cac683157c2c813a45a",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "3e3777b2f69996ffec8a5cac683157c2c813a45a"
+    },
+    {
+      "kind": "upstream",
+      "number": 273394,
+      "title": "Problem proposal: Bedford–McMullen Carpet Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273394",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:38:55Z",
+      "updatedAt": "2026-12-12T17:38:55Z",
+      "mergedAt": null,
+      "headRefOid": "48058741120e3a4e17dfaab669870a697ab7078e",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "48058741120e3a4e17dfaab669870a697ab7078e"
+    },
+    {
+      "kind": "upstream",
+      "number": 273390,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 8",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273390",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:38:33Z",
+      "updatedAt": "2026-12-12T17:38:33Z",
+      "mergedAt": null,
+      "headRefOid": "0bdd63d48e76d28cd1d28ea159d2d6ed6134d3b4",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "0bdd63d48e76d28cd1d28ea159d2d6ed6134d3b4"
+    },
+    {
+      "kind": "upstream",
+      "number": 273389,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 10",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273389",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:38:29Z",
+      "updatedAt": "2026-12-12T17:38:29Z",
+      "mergedAt": null,
+      "headRefOid": "22a4afe23f7de297fcd746e9e1db0ffcf3003ac0",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "22a4afe23f7de297fcd746e9e1db0ffcf3003ac0"
+    },
+    {
+      "kind": "upstream",
+      "number": 273387,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 9",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273387",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:38:20Z",
+      "updatedAt": "2026-12-12T17:38:20Z",
+      "mergedAt": null,
+      "headRefOid": "13383c73d85bb085b18bee02de915e15bb7e58d0",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "13383c73d85bb085b18bee02de915e15bb7e58d0"
+    },
+    {
+      "kind": "upstream",
+      "number": 273383,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 6",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273383",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:38:06Z",
+      "updatedAt": "2026-12-12T17:38:06Z",
+      "mergedAt": null,
+      "headRefOid": "acc3528f1b78496a16704a67faca1b18e20e7156",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "acc3528f1b78496a16704a67faca1b18e20e7156"
+    },
+    {
+      "kind": "upstream",
+      "number": 273382,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 7",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273382",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:38:06Z",
+      "updatedAt": "2026-12-12T17:38:06Z",
+      "mergedAt": null,
+      "headRefOid": "ed7eee1d20d83b4048463aff9d50b9aac1e8007a",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "ed7eee1d20d83b4048463aff9d50b9aac1e8007a"
+    },
+    {
+      "kind": "upstream",
+      "number": 273380,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 5",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273380",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:38:04Z",
+      "updatedAt": "2026-12-12T17:38:04Z",
+      "mergedAt": null,
+      "headRefOid": "8c0243d4d28265f3532d0ccd607cd5b196f2916b",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "8c0243d4d28265f3532d0ccd607cd5b196f2916b"
+    },
+    {
+      "kind": "upstream",
+      "number": 273376,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 3",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273376",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:37:49Z",
+      "updatedAt": "2026-12-12T17:37:49Z",
+      "mergedAt": null,
+      "headRefOid": "7900567cf1faaa89091e7c5d3a6e090999a31509",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "7900567cf1faaa89091e7c5d3a6e090999a31509"
+    },
+    {
+      "kind": "upstream",
+      "number": 273375,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 4",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273375",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:37:49Z",
+      "updatedAt": "2026-12-12T17:37:49Z",
+      "mergedAt": null,
+      "headRefOid": "241309ff1c65c094348645788ef99b467af7957e",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "241309ff1c65c094348645788ef99b467af7957e"
+    },
+    {
+      "kind": "upstream",
+      "number": 273373,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273373",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:37:45Z",
+      "updatedAt": "2026-12-12T17:37:45Z",
+      "mergedAt": null,
+      "headRefOid": "b3941aeb1f0ad7b35f14540362910b74c56c3758",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "b3941aeb1f0ad7b35f14540362910b74c56c3758"
+    },
+    {
+      "kind": "upstream",
+      "number": 273369,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 10",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273369",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:37:15Z",
+      "updatedAt": "2026-12-12T17:37:15Z",
+      "mergedAt": null,
+      "headRefOid": "ae31e03b00e7a7595c7693a1db5eb3f14798343c",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "ae31e03b00e7a7595c7693a1db5eb3f14798343c"
+    },
+    {
+      "kind": "upstream",
+      "number": 273368,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 8",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273368",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:37:15Z",
+      "updatedAt": "2026-12-12T17:37:15Z",
+      "mergedAt": null,
+      "headRefOid": "dfb575984a5f094d530d2797b0504fed87a54c0b",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "dfb575984a5f094d530d2797b0504fed87a54c0b"
+    },
+    {
+      "kind": "upstream",
+      "number": 273367,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 9",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273367",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:37:12Z",
+      "updatedAt": "2026-12-12T17:37:12Z",
+      "mergedAt": null,
+      "headRefOid": "b72248d7a0e2941fa187eda8569bd4666c1619d2",
+      "baseRefOid": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "b72248d7a0e2941fa187eda8569bd4666c1619d2"
+    },
+    {
+      "kind": "upstream",
+      "number": 273360,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 5",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273360",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:36:53Z",
+      "updatedAt": "2026-12-12T17:36:53Z",
+      "mergedAt": null,
+      "headRefOid": "bd8add4fb5961af6221f1699dc50944ece259317",
+      "baseRefOid": "f2ab73cdd1707025dbe5a2ec3132bf658bb37e08",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "bd8add4fb5961af6221f1699dc50944ece259317"
+    },
+    {
+      "kind": "upstream",
+      "number": 273359,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 7",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273359",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:36:52Z",
+      "updatedAt": "2026-12-12T17:36:52Z",
+      "mergedAt": null,
+      "headRefOid": "686453edeb97d06a3d482c1d92c360f06439f850",
+      "baseRefOid": "f2ab73cdd1707025dbe5a2ec3132bf658bb37e08",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "686453edeb97d06a3d482c1d92c360f06439f850"
+    },
+    {
+      "kind": "upstream",
+      "number": 273358,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 6",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273358",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:36:51Z",
+      "updatedAt": "2026-12-12T17:36:51Z",
+      "mergedAt": null,
+      "headRefOid": "481b0a37ef09746118709a5b92526f7581f930d5",
+      "baseRefOid": "f2ab73cdd1707025dbe5a2ec3132bf658bb37e08",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "481b0a37ef09746118709a5b92526f7581f930d5"
+    },
+    {
+      "kind": "upstream",
+      "number": 273350,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 4",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273350",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:36:17Z",
+      "updatedAt": "2026-12-12T17:36:17Z",
+      "mergedAt": null,
+      "headRefOid": "445e6e137a30b1efa881b36d5ce363e7c153bff3",
+      "baseRefOid": "f2ab73cdd1707025dbe5a2ec3132bf658bb37e08",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "445e6e137a30b1efa881b36d5ce363e7c153bff3"
+    },
+    {
+      "kind": "upstream",
+      "number": 273347,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 3",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273347",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:36:03Z",
+      "updatedAt": "2026-12-12T17:36:03Z",
+      "mergedAt": null,
+      "headRefOid": "3ec6b509f4df2369ccfacfd5e97aa1e6b88f335b",
+      "baseRefOid": "f2ab73cdd1707025dbe5a2ec3132bf658bb37e08",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "3ec6b509f4df2369ccfacfd5e97aa1e6b88f335b"
+    },
+    {
+      "kind": "upstream",
+      "number": 273343,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273343",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:35:50Z",
+      "updatedAt": "2026-12-12T17:35:50Z",
+      "mergedAt": null,
+      "headRefOid": "8d80c6267e2700f59d77899dec7b50a1dd5db635",
+      "baseRefOid": "f2ab73cdd1707025dbe5a2ec3132bf658bb37e08",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "8d80c6267e2700f59d77899dec7b50a1dd5db635"
+    },
+    {
+      "kind": "upstream",
+      "number": 273338,
+      "title": "Problem proposal: Binary Sierpiński Triangle Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273338",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:35:30Z",
+      "updatedAt": "2026-12-12T17:35:30Z",
+      "mergedAt": null,
+      "headRefOid": "00c9065f36c83bcb78fe37f4a3dba45535a30def",
+      "baseRefOid": "8df6f28cd623aca72b421b19bb423a7ec48b3e2e",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "00c9065f36c83bcb78fe37f4a3dba45535a30def"
+    },
+    {
+      "kind": "upstream",
+      "number": 273334,
+      "title": "Problem proposal: Ternary Cantor Endpoints Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273334",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:35:11Z",
+      "updatedAt": "2026-12-12T17:35:11Z",
+      "mergedAt": null,
+      "headRefOid": "047c6e30d92f48b9a9d97c94ac313459a14c1d91",
+      "baseRefOid": "8df6f28cd623aca72b421b19bb423a7ec48b3e2e",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "047c6e30d92f48b9a9d97c94ac313459a14c1d91"
+    },
+    {
+      "kind": "upstream",
+      "number": 273332,
+      "title": "Problem proposal: Vicsek Corners and Center Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273332",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:34:57Z",
+      "updatedAt": "2026-12-12T17:34:57Z",
+      "mergedAt": null,
+      "headRefOid": "d90cb9e981a26c168c48a5ec183d8832fd6f283b",
+      "baseRefOid": "8df6f28cd623aca72b421b19bb423a7ec48b3e2e",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "d90cb9e981a26c168c48a5ec183d8832fd6f283b"
+    },
+    {
+      "kind": "upstream",
+      "number": 273327,
+      "title": "Problem proposal: Hilbert Octant Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273327",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-12T17:34:35Z",
+      "updatedAt": "2026-12-12T17:34:35Z",
+      "mergedAt": null,
+      "headRefOid": "e979e860c8651ae372e1ef7a35a2c33cabda5caf",
+      "baseRefOid": "8df6f28cd623aca72b421b19bb423a7ec48b3e2e",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "e979e860c8651ae372e1ef7a35a2c33cabda5caf"
+    },
+    {
+      "kind": "upstream",
+      "number": 257417,
+      "title": "[infra] Add 50 PRs to the ilakkmanoharan profile",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/257417",
+      "state": "CLOSED",
+      "isDraft": false,
+      "createdAt": "2026-12-11T15:15:54Z",
+      "updatedAt": "2026-12-13T11:28:24Z",
+      "mergedAt": null,
+      "headRefOid": "75e3de30d80552a65cb0e3f40096ff05ef27d383",
+      "baseRefOid": "fad7e2850e3976b4e9647e9fe651b9fac2076b18",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "75e3de30d80552a65cb0e3f40096ff05ef27d383"
+    },
+    {
+      "kind": "upstream",
+      "number": 251173,
+      "title": "Classical Collatz research: matching parity factors recover exact prefix residues",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251173",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-11T00:24:11Z",
+      "updatedAt": "2026-12-12T19:46:51Z",
+      "mergedAt": null,
+      "headRefOid": "09b6343b52fe3870cc05109c9b4bf48b3610b124",
+      "baseRefOid": "bce720aea30e1c5d427eccadf632aef6ffd4b96b",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "09b6343b52fe3870cc05109c9b4bf48b3610b124"
+    },
+    {
+      "kind": "upstream",
+      "number": 251078,
+      "title": "Ternary seven-cycle research: verified least period and Lean axiom audit",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251078",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-11T00:11:04Z",
+      "updatedAt": "2026-12-12T19:46:52Z",
+      "mergedAt": null,
+      "headRefOid": "4e15fb470ba9bdfe1077a6d66c31285f8a19b18c",
+      "baseRefOid": "8da55e77b463f6602737a02d71109af8f26d9a20",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "4e15fb470ba9bdfe1077a6d66c31285f8a19b18c"
+    },
+    {
+      "kind": "upstream",
+      "number": 251065,
+      "title": "Ternary seven-cycle research: cycle evidence and expanding block complexity",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251065",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-11T00:05:20Z",
+      "updatedAt": "2026-12-12T19:46:55Z",
+      "mergedAt": null,
+      "headRefOid": "11444f53a728d8404756e9c68ba7ab81bee5ed69",
+      "baseRefOid": "8f3a4efe7c363dd5512537a5a0c9082ef1ed27f5",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "11444f53a728d8404756e9c68ba7ab81bee5ed69"
+    },
+    {
+      "kind": "upstream",
+      "number": 251064,
+      "title": "Lonely Runner research: interval survival and proof-piece evidence",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251064",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-11T00:05:20Z",
+      "updatedAt": "2026-12-12T19:46:58Z",
+      "mergedAt": null,
+      "headRefOid": "60295fdd7698a849bc1a5d9b163f722ea3416402",
+      "baseRefOid": "8f3a4efe7c363dd5512537a5a0c9082ef1ed27f5",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "60295fdd7698a849bc1a5d9b163f722ea3416402"
+    },
+    {
+      "kind": "upstream",
+      "number": 251063,
+      "title": "Hilbert cycle research: exact residue lifts and survivor exclusions",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251063",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-11T00:05:19Z",
+      "updatedAt": "2026-12-12T19:47:07Z",
+      "mergedAt": null,
+      "headRefOid": "1bac561f9da03761317a5b59944d1b64a48c7d9f",
+      "baseRefOid": "85b6eb323c435189fd8dd0148d9c3a493ae8eaeb",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "1bac561f9da03761317a5b59944d1b64a48c7d9f"
+    },
+    {
+      "kind": "upstream",
+      "number": 251062,
+      "title": "SAT proof-complexity research: checked cache bounds and verifier adapters",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251062",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-11T00:05:18Z",
+      "updatedAt": "2026-12-12T19:46:37Z",
+      "mergedAt": null,
+      "headRefOid": "fe76609a4f24221acd694e59ce677cae8dd90a9f",
+      "baseRefOid": "8f3a4efe7c363dd5512537a5a0c9082ef1ed27f5",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "fe76609a4f24221acd694e59ce677cae8dd90a9f"
+    },
+    {
+      "kind": "upstream",
+      "number": 251061,
+      "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251061",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-11T00:05:05Z",
+      "updatedAt": "2026-12-15T10:32:27Z",
+      "mergedAt": "2026-12-15T10:32:27Z",
+      "headRefOid": "0cf23fbb3c643a0d82860a1676dfacd5c072502d",
+      "baseRefOid": "8f3a4efe7c363dd5512537a5a0c9082ef1ed27f5",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "0cf23fbb3c643a0d82860a1676dfacd5c072502d"
+    },
+    {
+      "kind": "upstream",
+      "number": 251056,
+      "title": "Classical Collatz research: finite residue exclusions for aperiodic words",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251056",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-11T00:04:33Z",
+      "updatedAt": "2026-12-15T10:32:57Z",
+      "mergedAt": "2026-12-15T10:32:56Z",
+      "headRefOid": "44b980b0005e5fd7ce5f5db84b29d7edb62cfda4",
+      "baseRefOid": "f5e14cb867669863c0b4aadf92ab51b448e6abd8",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "44b980b0005e5fd7ce5f5db84b29d7edb62cfda4"
+    },
+    {
+      "kind": "upstream",
+      "number": 251049,
+      "title": "Classical Collatz research: exact residue constraints for repeating parity blocks",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251049",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-11T00:03:49Z",
+      "updatedAt": "2026-12-12T19:47:23Z",
+      "mergedAt": null,
+      "headRefOid": "359c041e306b2a1e8511432be5cef899f8064cfe",
+      "baseRefOid": "f5e14cb867669863c0b4aadf92ab51b448e6abd8",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "359c041e306b2a1e8511432be5cef899f8064cfe"
+    },
+    {
+      "kind": "upstream",
+      "number": 250974,
+      "title": "Ternary seven-cycle research: returns to the 4/3 termination class",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/250974",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-10T23:56:40Z",
+      "updatedAt": "2026-12-15T10:26:32Z",
+      "mergedAt": "2026-12-15T10:26:32Z",
+      "headRefOid": "a34479601e6e13102e648f1d2d59a0f6fd9bdb53",
+      "baseRefOid": "9ad03f900f93d53d9749405729f462892a265495",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "a34479601e6e13102e648f1d2d59a0f6fd9bdb53"
+    },
+    {
+      "kind": "upstream",
+      "number": 248456,
+      "title": "BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-10T16:48:30Z",
+      "updatedAt": "2026-12-15T14:10:39Z",
+      "mergedAt": "2026-12-15T14:10:38Z",
+      "headRefOid": "571fd6bef9b29a07854f7a8cb5aacd457dea71ff",
+      "baseRefOid": "e86834ccd2c296cb33c08ecbf73ec74f654b0470",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "8edfceeac200993334a4a7ea57acfb12813a4fe8",
+      "acceptedRevision": {
+        "sourcePath": "proofs/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2.lean",
+        "pinnedSource": "https://github.com/ilakkmanoharan/open-math-agents/blob/571fd6bef9b29a07854f7a8cb5aacd457dea71ff/proofs/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2.lean",
+        "mergeCommit": "973535cf90fa1477ceb6a87a09a221021a578579",
+        "gitBlob": "26e7733d08ad3f0980a640ead31ff126270ef983",
+        "archivePath": "merged-revisions/248456/proofs/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2.lean",
+        "sha256": "443154b9b5668c1bff1d7ec2ece621927184cb20bba35fde6cf45c3e76d3f187",
+        "checkUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49551487361/job/152566684381",
+        "verdict": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "checkerAxiomAllowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "contributionScope": "Proof-shortening patch. The pinned complete file preserves its original credit. See the PR diff for the exact contribution."
+      }
+    },
+    {
+      "kind": "upstream",
+      "number": 248283,
+      "title": "Problem proposal: 23-of-47 Cantor Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248283",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T15:53:51Z",
+      "updatedAt": "2026-12-13T11:08:55Z",
+      "mergedAt": null,
+      "headRefOid": "0ea6b53ac70df5e5f0b6339ebe37b589bb7a6889",
+      "baseRefOid": "c8eb3e49b5e72b71f0b3807abec4c02372ec6aa8",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "0ea6b53ac70df5e5f0b6339ebe37b589bb7a6889"
+    },
+    {
+      "kind": "upstream",
+      "number": 248275,
+      "title": "Problem proposal: 19-of-39 Cantor Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248275",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T15:52:31Z",
+      "updatedAt": "2026-12-13T11:08:49Z",
+      "mergedAt": null,
+      "headRefOid": "1e9aeeadeaf3b978de66e4190a436e6789dfa5e3",
+      "baseRefOid": "7b2716539de929e9a142de3190635e612e09a9b9",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "1e9aeeadeaf3b978de66e4190a436e6789dfa5e3"
+    },
+    {
+      "kind": "upstream",
+      "number": 248273,
+      "title": "Problem proposal: 17-of-35 Cantor Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248273",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T15:52:11Z",
+      "updatedAt": "2026-12-13T11:08:38Z",
+      "mergedAt": null,
+      "headRefOid": "7f68abae5bd92c66f65c0fb6fd306298cedf37f7",
+      "baseRefOid": "7b2716539de929e9a142de3190635e612e09a9b9",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "7f68abae5bd92c66f65c0fb6fd306298cedf37f7"
+    },
+    {
+      "kind": "upstream",
+      "number": 248223,
+      "title": "Problem proposal: Revised Sierpiński Arrowhead Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248223",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T15:36:36Z",
+      "updatedAt": "2026-12-13T11:08:30Z",
+      "mergedAt": null,
+      "headRefOid": "5ac138ce68580f5a2af37a09448a1edb13fa2f6a",
+      "baseRefOid": "8ac04fe5174a19798cbe6d08190f580ad000b335",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "5ac138ce68580f5a2af37a09448a1edb13fa2f6a"
+    },
+    {
+      "kind": "upstream",
+      "number": 248192,
+      "title": "Problem proposal: Revised Peano Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248192",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T15:27:20Z",
+      "updatedAt": "2026-12-13T11:08:22Z",
+      "mergedAt": null,
+      "headRefOid": "37a2f4f189442ebd2c59e4594530fc2786594bf2",
+      "baseRefOid": "a48621f3a89811b73022b09e783e91d8e8c172e1",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "37a2f4f189442ebd2c59e4594530fc2786594bf2"
+    },
+    {
+      "kind": "upstream",
+      "number": 248191,
+      "title": "Problem proposal: Quadratic Koch Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248191",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T15:27:11Z",
+      "updatedAt": "2026-12-13T11:07:30Z",
+      "mergedAt": null,
+      "headRefOid": "2a33e1a1cc2ddc4ec8637d226d36f484a8b3bd3a",
+      "baseRefOid": "a48621f3a89811b73022b09e783e91d8e8c172e1",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "2a33e1a1cc2ddc4ec8637d226d36f484a8b3bd3a"
+    },
+    {
+      "kind": "upstream",
+      "number": 248158,
+      "title": "Propose signed credit for Lean-verified mathematical building blocks",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248158",
+      "state": "CLOSED",
+      "isDraft": false,
+      "createdAt": "2026-12-10T15:18:40Z",
+      "updatedAt": "2026-12-13T11:29:10Z",
+      "mergedAt": null,
+      "headRefOid": "1e0756fd5cd2b4beb2c714ad3b01ae0913346ee7",
+      "baseRefOid": "38987f8b1de022a3eeb1c2f30303cfb4f06cf6ff",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "1e0756fd5cd2b4beb2c714ad3b01ae0913346ee7"
+    },
+    {
+      "kind": "upstream",
+      "number": 248096,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248096",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-10T15:02:46Z",
+      "updatedAt": "2026-12-15T14:36:48Z",
+      "mergedAt": "2026-12-15T14:36:48Z",
+      "headRefOid": "eafe56351d20bfda058e73a59203d41c54f5a63d",
+      "baseRefOid": "728a67830164544d83da777b6a39ddfdca2dbf50",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "62a104a1aa13c5df3da83b12465259dd2a5e8efe",
+      "acceptedRevision": {
+        "sourcePath": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.lean",
+        "pinnedSource": "https://github.com/ilakkmanoharan/open-math-agents/blob/eafe56351d20bfda058e73a59203d41c54f5a63d/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.lean",
+        "mergeCommit": "70637393d5f05497bfeecfeeb5ec08f880016097",
+        "gitBlob": "844d68c7fad2b1f0832d9a4e7f01cac238af07b4",
+        "archivePath": "merged-revisions/248096/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.lean",
+        "sha256": "6d243e51a18f6ae617e253017b311c577425405190bd582c9fe5ec7fb622cc03",
+        "checkUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49551433463/job/152566495962",
+        "verdict": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "checkerAxiomAllowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "kind": "upstream",
+      "number": 245894,
+      "title": "Erdos590.erdos_590.variants.two",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/245894",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-10T08:00:44Z",
+      "updatedAt": "2026-12-10T20:27:35Z",
+      "mergedAt": "2026-12-10T20:27:35Z",
+      "headRefOid": "43fdf1b6e545f1640976074121090141b1dcbf7d",
+      "baseRefOid": "20da98f1b8575311d447344453abd855a792b0ab",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "43fdf1b6e545f1640976074121090141b1dcbf7d"
+    },
+    {
+      "kind": "upstream",
+      "number": 244462,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/244462",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-10T04:59:11Z",
+      "updatedAt": "2026-12-15T13:57:25Z",
+      "mergedAt": "2026-12-15T13:57:25Z",
+      "headRefOid": "da7032f886930bf3a7b91871560bbb7d12436722",
+      "baseRefOid": "cdc697ffb50c3a88eae457d95adce09ebf60ea0e",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "d3cb14e9508980c7e4f4875c5a985567768668e3",
+      "acceptedRevision": {
+        "sourcePath": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.lean",
+        "pinnedSource": "https://github.com/ilakkmanoharan/open-math-agents/blob/da7032f886930bf3a7b91871560bbb7d12436722/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.lean",
+        "mergeCommit": "9e37a8e830f0a8f827a54c8fc60baa7d5255add8",
+        "gitBlob": "165489003b786cd959a92d092d0a5a07554ecc4b",
+        "archivePath": "merged-revisions/244462/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.lean",
+        "sha256": "80480b24de1ecb544d211b4d14535eaae717a502cedd1b2dcfab1d9d8aa24aea",
+        "checkUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49551515371/job/152566773022",
+        "verdict": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "checkerAxiomAllowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "kind": "upstream",
+      "number": 244188,
+      "title": "CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/244188",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-10T04:36:51Z",
+      "updatedAt": "2026-12-15T14:04:04Z",
+      "mergedAt": "2026-12-15T14:04:03Z",
+      "headRefOid": "64527c9adabdfca5941a7241b1a0b95db7334e77",
+      "baseRefOid": "94662761a75ae189456868ef83c526ef9f5db283",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "9419bfa19f98e172bc2a8110d6ddbe37996ecc81",
+      "acceptedRevision": {
+        "sourcePath": "reductions/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.lean",
+        "pinnedSource": "https://github.com/ilakkmanoharan/open-math-agents/blob/64527c9adabdfca5941a7241b1a0b95db7334e77/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.lean",
+        "mergeCommit": "5f38fabc60b744a0035b988ddafcb9671d5cd7cd",
+        "gitBlob": "1820f6a3880a9554ca209547da3761b58a24c7ff",
+        "archivePath": "merged-revisions/244188/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.lean",
+        "sha256": "c16e82b1baa47761e1a2bafa356be93784b9c9f6a89c2b898aaf96181f39b98b",
+        "checkUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49551420840/job/152566455671",
+        "verdict": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "checkerAxiomAllowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "kind": "upstream",
+      "number": 242580,
+      "title": "Problem proposal: Four-by-four Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242580",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:22:08Z",
+      "updatedAt": "2026-12-12T19:48:15Z",
+      "mergedAt": null,
+      "headRefOid": "26b25773330ef9150b017def001b3ed2e7383775",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "26b25773330ef9150b017def001b3ed2e7383775"
+    },
+    {
+      "kind": "upstream",
+      "number": 242578,
+      "title": "Problem proposal: Three-by-five Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242578",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:21:45Z",
+      "updatedAt": "2026-12-12T19:48:18Z",
+      "mergedAt": null,
+      "headRefOid": "62f6d305c22f4252d066fbe6bb5148a3e7d26aa4",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "62f6d305c22f4252d066fbe6bb5148a3e7d26aa4"
+    },
+    {
+      "kind": "upstream",
+      "number": 242573,
+      "title": "Problem proposal: Thirteen-of-fifteen Cantor set Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242573",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:21:09Z",
+      "updatedAt": "2026-12-12T19:48:18Z",
+      "mergedAt": null,
+      "headRefOid": "7714867f7e74e4b79a8f3e013a65a19bfc64fca0",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "7714867f7e74e4b79a8f3e013a65a19bfc64fca0"
+    },
+    {
+      "kind": "upstream",
+      "number": 242572,
+      "title": "Problem proposal: Eleven-of-thirteen Cantor set Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242572",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:20:48Z",
+      "updatedAt": "2026-12-12T19:48:21Z",
+      "mergedAt": null,
+      "headRefOid": "4811f89b0cd0652951265be1339e5deefaf81b99",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "4811f89b0cd0652951265be1339e5deefaf81b99"
+    },
+    {
+      "kind": "upstream",
+      "number": 242571,
+      "title": "Problem proposal: Four-by-five Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242571",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:20:38Z",
+      "updatedAt": "2026-12-12T19:48:33Z",
+      "mergedAt": null,
+      "headRefOid": "af8ebbe87fbd59507ce29ac25b64c650b2c8325a",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "af8ebbe87fbd59507ce29ac25b64c650b2c8325a"
+    },
+    {
+      "kind": "upstream",
+      "number": 242570,
+      "title": "Problem proposal: Three-by-four Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242570",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:20:20Z",
+      "updatedAt": "2026-12-12T19:48:36Z",
+      "mergedAt": null,
+      "headRefOid": "e75fe28e3c2d0eebb4b9d9349b479213d85da643",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "e75fe28e3c2d0eebb4b9d9349b479213d85da643"
+    },
+    {
+      "kind": "upstream",
+      "number": 242568,
+      "title": "Problem proposal: Two-by-five Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242568",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:20:10Z",
+      "updatedAt": "2026-12-12T19:48:38Z",
+      "mergedAt": null,
+      "headRefOid": "39c00d913dcb2eb993621566b2056f51680472b4",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "39c00d913dcb2eb993621566b2056f51680472b4"
+    },
+    {
+      "kind": "upstream",
+      "number": 242565,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242565",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:20:03Z",
+      "updatedAt": "2026-12-15T14:15:24Z",
+      "mergedAt": "2026-12-15T14:15:24Z",
+      "headRefOid": "846f5cf3aed77445ab6930d3bb7c729feb0381be",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "79fc0c49975c8829758c8ea97e8ae4a6a3086521",
+      "acceptedRevision": {
+        "sourcePath": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+        "pinnedSource": "https://github.com/ilakkmanoharan/open-math-agents/blob/846f5cf3aed77445ab6930d3bb7c729feb0381be/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+        "mergeCommit": "e217ef75ccb0c3ae70e7d863f6884826bb1e8e35",
+        "gitBlob": "92563cfc58636050537308c7cd8c94e6cc929bd6",
+        "archivePath": "merged-revisions/242565/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+        "sha256": "92d4beba4154449f1054d95414038aee10c29a7b3575abc1fc9678723d65c483",
+        "checkUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49551406377/job/152566404529",
+        "verdict": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "checkerAxiomAllowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "kind": "upstream",
+      "number": 242564,
+      "title": "Problem proposal: Minkowski sausage Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242564",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:20:01Z",
+      "updatedAt": "2026-12-12T19:48:45Z",
+      "mergedAt": null,
+      "headRefOid": "6101ba563140c7355010fa7969f291b490c2984a",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "6101ba563140c7355010fa7969f291b490c2984a"
+    },
+    {
+      "kind": "upstream",
+      "number": 242562,
+      "title": "Problem proposal: Sierpiński hexagon Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242562",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:19:53Z",
+      "updatedAt": "2026-12-12T19:48:46Z",
+      "mergedAt": null,
+      "headRefOid": "545b8862aadd7aa7a4a0c094c034266a20ac9092",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "545b8862aadd7aa7a4a0c094c034266a20ac9092"
+    },
+    {
+      "kind": "upstream",
+      "number": 242559,
+      "title": "Problem proposal: Sierpiński pentagon Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242559",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:19:46Z",
+      "updatedAt": "2026-12-12T19:48:50Z",
+      "mergedAt": null,
+      "headRefOid": "88bd314aaa0d30627a416307165dc0ca743f851a",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "88bd314aaa0d30627a416307165dc0ca743f851a"
+    },
+    {
+      "kind": "upstream",
+      "number": 242558,
+      "title": "Problem proposal: Hilbert curve Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242558",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:19:35Z",
+      "updatedAt": "2026-12-12T19:48:51Z",
+      "mergedAt": null,
+      "headRefOid": "bdf9ed41796c18442d0bbe9c45797310f140ff0d",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "bdf9ed41796c18442d0bbe9c45797310f140ff0d"
+    },
+    {
+      "kind": "upstream",
+      "number": 242554,
+      "title": "Problem proposal: Terdragon Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242554",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-10T01:19:22Z",
+      "updatedAt": "2026-12-12T19:48:53Z",
+      "mergedAt": null,
+      "headRefOid": "c043b546e81338607be9fed58e4c880831fecc0c",
+      "baseRefOid": "72e388a5c56bdbe581eaa1f0def4b9f5aadcd356",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "c043b546e81338607be9fed58e4c880831fecc0c"
+    },
+    {
+      "kind": "upstream",
+      "number": 241985,
+      "title": "Problem proposal: Menger Sponge Six-Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241985",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T23:45:36Z",
+      "updatedAt": "2026-12-12T19:48:55Z",
+      "mergedAt": null,
+      "headRefOid": "66d6a3ae8d195f822415c685e8d5f3627cf8bd57",
+      "baseRefOid": "bec87bb263af5ad8e2e0dccf6b025927e6cceace",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "66d6a3ae8d195f822415c685e8d5f3627cf8bd57"
+    },
+    {
+      "kind": "upstream",
+      "number": 241984,
+      "title": "Problem proposal: Gosper Seven-Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241984",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T23:45:29Z",
+      "updatedAt": "2026-12-12T19:48:56Z",
+      "mergedAt": null,
+      "headRefOid": "26e570e2da46c201e5a68cb3209387a6a5226807",
+      "baseRefOid": "bba70fd894188eeea2902ceb753231c0edb41091",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "26e570e2da46c201e5a68cb3209387a6a5226807"
+    },
+    {
+      "kind": "upstream",
+      "number": 241983,
+      "title": "Problem proposal: Pentaflake Five-Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241983",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T23:45:22Z",
+      "updatedAt": "2026-12-12T19:48:59Z",
+      "mergedAt": null,
+      "headRefOid": "e06517ffffe77aad945f536d4faea8c8ab87211e",
+      "baseRefOid": "bba70fd894188eeea2902ceb753231c0edb41091",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "e06517ffffe77aad945f536d4faea8c8ab87211e"
+    },
+    {
+      "kind": "upstream",
+      "number": 241606,
+      "title": "Problem proposal: Three-of-Four Cantor Product Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241606",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T21:52:44Z",
+      "updatedAt": "2026-12-12T19:48:59Z",
+      "mergedAt": null,
+      "headRefOid": "8607a44b174d1fc4f2e6763dd8a42d7e2c0a24e5",
+      "baseRefOid": "1a54ba0761d643dcd82d95338c03082f153bd93d",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "8607a44b174d1fc4f2e6763dd8a42d7e2c0a24e5"
+    },
+    {
+      "kind": "upstream",
+      "number": 241604,
+      "title": "Problem proposal: Sierpinski Carpet Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241604",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T21:52:36Z",
+      "updatedAt": "2026-12-12T19:49:03Z",
+      "mergedAt": null,
+      "headRefOid": "5394b5f6175c299eda0c20a7738caaa38a4d6e05",
+      "baseRefOid": "1a54ba0761d643dcd82d95338c03082f153bd93d",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "5394b5f6175c299eda0c20a7738caaa38a4d6e05"
+    },
+    {
+      "kind": "upstream",
+      "number": 241603,
+      "title": "Problem proposal: Hexaflake Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241603",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T21:52:26Z",
+      "updatedAt": "2026-12-12T19:49:04Z",
+      "mergedAt": null,
+      "headRefOid": "ee28c64416a3fd8e50fc95678203745d2146daf6",
+      "baseRefOid": "1a54ba0761d643dcd82d95338c03082f153bd93d",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "ee28c64416a3fd8e50fc95678203745d2146daf6"
+    },
+    {
+      "kind": "upstream",
+      "number": 241601,
+      "title": "Problem proposal: Vicsek Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241601",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T21:52:17Z",
+      "updatedAt": "2026-12-12T19:49:05Z",
+      "mergedAt": null,
+      "headRefOid": "349ef539c3f6fcfb2ed30bca4183df8b2d84540f",
+      "baseRefOid": "1a54ba0761d643dcd82d95338c03082f153bd93d",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "349ef539c3f6fcfb2ed30bca4183df8b2d84540f"
+    },
+    {
+      "kind": "upstream",
+      "number": 241600,
+      "title": "Problem proposal: Cantor Dust Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241600",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T21:52:01Z",
+      "updatedAt": "2026-12-12T19:49:09Z",
+      "mergedAt": null,
+      "headRefOid": "fd2cbbc5c3781dcfc37181b4f97c3f0f3ff946d1",
+      "baseRefOid": "1a54ba0761d643dcd82d95338c03082f153bd93d",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "fd2cbbc5c3781dcfc37181b4f97c3f0f3ff946d1"
+    },
+    {
+      "kind": "upstream",
+      "number": 241599,
+      "title": "Problem proposal: Koch Curve Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241599",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T21:51:51Z",
+      "updatedAt": "2026-12-12T19:49:32Z",
+      "mergedAt": null,
+      "headRefOid": "92aa46fff8c907fc0f1b4e298edb47dd178a651f",
+      "baseRefOid": "1a54ba0761d643dcd82d95338c03082f153bd93d",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "92aa46fff8c907fc0f1b4e298edb47dd178a651f"
+    },
+    {
+      "kind": "upstream",
+      "number": 241598,
+      "title": "Problem proposal: Sierpinski Triangle Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241598",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T21:51:42Z",
+      "updatedAt": "2026-12-12T19:49:12Z",
+      "mergedAt": null,
+      "headRefOid": "8fd2749410fb7ad69fcd92ab19996d4d44ae34e4",
+      "baseRefOid": "1a54ba0761d643dcd82d95338c03082f153bd93d",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "8fd2749410fb7ad69fcd92ab19996d4d44ae34e4"
+    },
+    {
+      "kind": "upstream",
+      "number": 241198,
+      "title": "Problem proposal: Ternary Seven-Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241198",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T20:43:32Z",
+      "updatedAt": "2026-12-14T21:38:43Z",
+      "mergedAt": null,
+      "headRefOid": "98b950670fd665b63730a738f447d4f018a2ce31",
+      "baseRefOid": "5cea6c008058ad4d7992f5928593a8b9e77d2ef5",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "98b950670fd665b63730a738f447d4f018a2ce31"
+    },
+    {
+      "kind": "upstream",
+      "number": 235868,
+      "title": "Physics proposal: Symmetric retrocausal quantum capacity of two qubit erasure channels",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/235868",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T09:11:10Z",
+      "updatedAt": "2026-12-12T20:51:56Z",
+      "mergedAt": null,
+      "headRefOid": "fcaac863610b44c833701f677a85ca161648a345",
+      "baseRefOid": "28e61f3c69c82be9bfd0525cd2b75a097adb9f60",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "fcaac863610b44c833701f677a85ca161648a345"
+    },
+    {
+      "kind": "upstream",
+      "number": 231185,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/231185",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-09T02:13:19Z",
+      "updatedAt": "2026-12-12T19:49:26Z",
+      "mergedAt": "2026-12-09T03:55:15Z",
+      "headRefOid": "020fa2c18d2103b5caa3149ccf7afb2f088aa41a",
+      "baseRefOid": "338e6d33381c0c47cbeedcc9569432a8c7f3597e",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "020fa2c18d2103b5caa3149ccf7afb2f088aa41a"
+    },
+    {
+      "kind": "upstream",
+      "number": 225197,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/225197",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-07T22:21:18Z",
+      "updatedAt": "2026-12-12T19:49:29Z",
+      "mergedAt": "2026-12-08T06:11:53Z",
+      "headRefOid": "5e1f082a6df9a6f6fba769bdeeb84257db231c97",
+      "baseRefOid": "f56bf91ae331da73bc30ad9eb75d7f7656f3c360",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "5e1f082a6df9a6f6fba769bdeeb84257db231c97"
+    },
+    {
+      "kind": "upstream",
+      "number": 188764,
+      "title": "oeis-a374464.R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/188764",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-04T01:30:34Z",
+      "updatedAt": "2026-12-15T14:36:49Z",
+      "mergedAt": "2026-12-15T14:36:49Z",
+      "headRefOid": "79225ca86a8b4d4ba0e102c2d9babed54dea1433",
+      "baseRefOid": "38619ed6bf410768129775772cf21258328a7815",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "cecfd8aa15d904941e99cd7dcb1bdc690d7f096c",
+      "acceptedRevision": {
+        "sourcePath": "reductions/oeis-a374464.R1.lean",
+        "pinnedSource": "https://github.com/ilakkmanoharan/open-math-agents/blob/79225ca86a8b4d4ba0e102c2d9babed54dea1433/reductions/oeis-a374464.R1.lean",
+        "mergeCommit": "f1bd509e7e6d41649afc4e1928709150f7d20fcf",
+        "gitBlob": "89d65ccd01b424579739f34e4d24f50c209c1de1",
+        "archivePath": "merged-revisions/188764/reductions/oeis-a374464.R1.lean",
+        "sha256": "7cb56897bb5e85bd6a7f48976c543c9bf9cdb414b58f0d099c6994a93bba4780",
+        "checkUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49554624528/job/152577731446",
+        "verdict": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "checkerAxiomAllowlist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "kind": "fork",
+      "number": 13,
+      "title": "Hilbert octant research: formalize the full strict initial basin",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-15T11:38:42Z",
+      "updatedAt": "2026-12-15T11:38:42Z",
+      "mergedAt": null,
+      "headRefOid": "ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "ae8392bab1925d263d6b64cdedd569e4f4f83ff7"
+    },
+    {
+      "kind": "fork",
+      "number": 12,
+      "title": "Collatz research: certify arbitrarily long residue representative plateaus",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/12",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-15T11:09:06Z",
+      "updatedAt": "2026-12-15T11:09:06Z",
+      "mergedAt": null,
+      "headRefOid": "ce41a6b448098b12c9b78aa57112ae7b7c67f5a5",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "ce41a6b448098b12c9b78aa57112ae7b7c67f5a5"
+    },
+    {
+      "kind": "fork",
+      "number": 11,
+      "title": "Record identity-return progressions for residue-affine maps",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/11",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-15T10:52:00Z",
+      "updatedAt": "2026-12-15T10:53:43Z",
+      "mergedAt": null,
+      "headRefOid": "044e7af936a1439b39136b4ae7d17e1914754cbb",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "044e7af936a1439b39136b4ae7d17e1914754cbb"
+    },
+    {
+      "kind": "fork",
+      "number": 10,
+      "title": "Hilbert curve research: expand the fixed-seven recurrence with varying corrections",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/10",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-15T10:49:23Z",
+      "updatedAt": "2026-12-15T10:49:23Z",
+      "mergedAt": null,
+      "headRefOid": "f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2"
+    },
+    {
+      "kind": "fork",
+      "number": 9,
+      "title": "Hilbert octant research: prove initial basin through its boundary",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-15T10:36:24Z",
+      "updatedAt": "2026-12-15T10:36:24Z",
+      "mergedAt": null,
+      "headRefOid": "2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b"
+    },
+    {
+      "kind": "fork",
+      "number": 8,
+      "title": "Lean foundations for residue-affine descent and survivor stabilization",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/8",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-14T22:00:23Z",
+      "updatedAt": "2026-12-14T22:00:31Z",
+      "mergedAt": null,
+      "headRefOid": "29474376dda155ded3d9245fa5822212b6aa12b6",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "29474376dda155ded3d9245fa5822212b6aa12b6"
+    },
+    {
+      "kind": "fork",
+      "number": 7,
+      "title": "Recover exact seed classes from repeated residue factors",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/7",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-14T21:50:52Z",
+      "updatedAt": "2026-12-14T21:50:52Z",
+      "mergedAt": null,
+      "headRefOid": "a47cece6a9dbeb56246a1bb09023f5aa5865212c",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "a47cece6a9dbeb56246a1bb09023f5aa5865212c"
+    },
+    {
+      "kind": "fork",
+      "number": 6,
+      "title": "Exact descent after three expansions in the ternary seven-cycle map",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-14T21:42:04Z",
+      "updatedAt": "2026-12-14T21:42:10Z",
+      "mergedAt": null,
+      "headRefOid": "fad0eccc952f774cc26771a02fefdf80b4068ceb",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "fad0eccc952f774cc26771a02fefdf80b4068ceb"
+    },
+    {
+      "kind": "fork",
+      "number": 5,
+      "title": "Collatz research: Lean-verified orbit-intersection sieve modulo 4608",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/5",
+      "state": "OPEN",
+      "isDraft": true,
+      "createdAt": "2026-12-10T01:56:58Z",
+      "updatedAt": "2026-12-10T01:56:58Z",
+      "mergedAt": null,
+      "headRefOid": "6090887bb610625a82901e3498ab79ace88a5f53",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "6090887bb610625a82901e3498ab79ace88a5f53"
+    },
+    {
+      "kind": "fork",
+      "number": 4,
+      "title": "Lean-checked proof of the proposed bounded-replay step R2.H3.R2.H3.",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/4",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T10:22:14Z",
+      "updatedAt": "2026-12-09T10:52:29Z",
+      "mergedAt": null,
+      "headRefOid": "fb5b97f0c384d97b7a7c476f8422d89d7a355daa",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "fb5b97f0c384d97b7a7c476f8422d89d7a355daa"
+    },
+    {
+      "kind": "fork",
+      "number": 3,
+      "title": "Lean-verified bound on distinguishable R2.H3 prefixes",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/3",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T09:44:06Z",
+      "updatedAt": "2026-12-09T10:02:19Z",
+      "mergedAt": null,
+      "headRefOid": "c674f3cf50e845244198acd8cb18ed7232480637",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "c674f3cf50e845244198acd8cb18ed7232480637"
+    },
+    {
+      "kind": "fork",
+      "number": 2,
+      "title": "Lean-verified witness recovery for fixed-order SAT",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/2",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-09T09:04:01Z",
+      "updatedAt": "2026-12-09T09:25:12Z",
+      "mergedAt": null,
+      "headRefOid": "f3ae4384d1eca60be96570aa0ba1673dbee13c80",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "f3ae4384d1eca60be96570aa0ba1673dbee13c80"
+    },
+    {
+      "kind": "fork",
+      "number": 1,
+      "title": "Lean checks for adaptive SAT splitting and renaming caches",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/1",
+      "state": "OPEN",
+      "isDraft": true,
+      "createdAt": "2026-12-05T20:28:49Z",
+      "updatedAt": "2026-12-06T00:36:04Z",
+      "mergedAt": null,
+      "headRefOid": "7e7973d1284319474540e00270fd04441a29820f",
+      "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": {
+        "nameWithOwner": "ilakkmanoharan/open-math-agents"
+      },
+      "originalArchivedHead": "7e7973d1284319474540e00270fd04441a29820f"
+    }
+  ]
+}

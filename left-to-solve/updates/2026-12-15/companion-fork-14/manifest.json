@@ -1,0 +1,69 @@
+{
+  "number": 14,
+  "title": "Prove the odd-step quota and exact stopping times for a ternary Collatz seed family",
+  "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/14",
+  "state": "OPEN",
+  "isDraft": false,
+  "createdAt": "2026-12-15T23:00:00Z",
+  "updatedAt": "2026-12-15T23:00:00Z",
+  "mergedAt": null,
+  "headRefOid": "5d524b7bebf29077cbabb9810515fa02963eab81",
+  "baseRefOid": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+  "headRepository": {
+    "nameWithOwner": "ilakkmanoharan/open-math-agents"
+  },
+  "author": {
+    "login": "ilakkmanoharan"
+  },
+  "kind": "fork",
+  "companionLemmaPilotPr": "https://github.com/ilakkmanoharan/LemmaPilot/pull/35",
+  "files": [
+    {
+      "path": "research/collatz-synchronized-quota/AXIOMS.txt",
+      "archivePath": "sources/research/collatz-synchronized-quota/AXIOMS.txt",
+      "gitBlob": "d82be7b3a342171167c45d99e4e2a7d0706ad225",
+      "sha256": "e39f3e59f4c1012b41dec73f14e3ece08cf39a6369e53f586319df3283bdcd87",
+      "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota/AXIOMS.txt"
+    },
+    {
+      "path": "research/collatz-synchronized-quota/Audit.lean",
+      "archivePath": "sources/research/collatz-synchronized-quota/Audit.lean",
+      "gitBlob": "e66ad9666839857c068b5fd11c9d60dffcb338c6",
+      "sha256": "3e5267eeb21fe81430081b922259930bed0eec3a5877c44518f4ed25c5560644",
+      "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota/Audit.lean"
+    },
+    {
+      "path": "research/collatz-synchronized-quota/RESEARCH.md",
+      "archivePath": "sources/research/collatz-synchronized-quota/RESEARCH.md",
+      "gitBlob": "4f763c2a869c4319a782f664e7df24a7afebe421",
+      "sha256": "258ef2addeb0769c5741c6f847c18871c20b63431272ea9b1e97491e01e983ff",
+      "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota/RESEARCH.md"
+    },
+    {
+      "path": "research/collatz-synchronized-quota/Solution.lean",
+      "archivePath": "sources/research/collatz-synchronized-quota/Solution.lean",
+      "gitBlob": "a3b476775ae9a71eda395f95594d877bb9b9600f",
+      "sha256": "9eab7b50a27526ec42f0a3895f966bf126dd615517132c7a2ce590d492a1288f",
+      "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota/Solution.lean"
+    },
+    {
+      "path": "research/collatz-synchronized-quota/lean-toolchain",
+      "archivePath": "sources/research/collatz-synchronized-quota/lean-toolchain",
+      "gitBlob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota/lean-toolchain"
+    }
+  ],
+  "verification": {
+    "environment": "GitHub Codespaces",
+    "toolchain": "Lean 4.33.1",
+    "toolchainCommit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "axiomReport": "sources/research/collatz-synchronized-quota/AXIOMS.txt",
+    "axiomReportDeclarations": 8,
+    "kernelAxioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scope": "The eight declarations in the attached audit concern the generated residue family. Coverage of all seeds remains open."
+  }
+}
