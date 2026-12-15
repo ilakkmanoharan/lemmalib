@@ -1,0 +1,10 @@
+GitHub Codespaces replay, December 14, 2026.
+Command: lean RepeatedResidue.lean, using installed leanprover/lean4:v4.33.1.
+Exit status: 0.
+
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'RepeatedResidue.block_residues_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepeatedResidue.prefix_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepeatedResidue.prefix_multiplier_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepeatedResidue.repeated_residue_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepeatedResidue.repeated_factor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+GitHub Codespaces verification
+
+Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Plateau.lean SHA-256 8aa88d03f89961a4229a64b92a083b5e6810b65d27c1e839878aab7e65af6f13
+Published full ResidueDescent.lean SHA-256 9adceedee3e3a503366cb3d68644028c4d527d3430e5c0b65125d1ecacbdc01b
+
+Reproduce from the pinned Formal Conjectures project with the matching cache.
+
+  lake env lean -DElab.async=false -DwarningAsError=true /absolute/path/to/Plateau.lean
+
+The Codespaces check invoked the pinned Lean binary with LEAN_PATH set to the
+cached dependency libraries of that checkout. It used synchronous elaboration
+and treated warnings as errors. Exit status 0.
+
+'ResidueDescent.plateauNoDescent' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.plateauRepresentative' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.plateauSurvives' depends on axioms: [propext, Quot.sound]
