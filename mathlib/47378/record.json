@@ -1,0 +1,59 @@
+{
+  "number": 47378,
+  "title": "feat(Order/Bounds/Basic): characterize least elements of directed intersections",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47378",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T02:22:50Z",
+  "closed_at": "2026-12-15T12:21:42Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d",
+  "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+  "commit_shas": [
+    "e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Order.Bounds.Basic` with Lean 4.37.0-rc2 and checked the natural-number specialization. Both new library declarations are axiom-free.",
+    "AI disclosure. OpenAI Codex reviewed Mathlib's order API, wrote the generalized Lean proof and replay audit, ran the Codespaces checks, and drafted this description. The contributor reviewed the proof and supplied the quoted explanation."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446249380",
+      "head_sha": "e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Order/Bounds/Basic.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d/Mathlib/Order/Bounds/Basic.lean",
+      "change": "modified",
+      "added_lines": 16,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Order/Bounds/Basic.L257-L272.lean.txt",
+          "head_start_line": 257,
+          "head_end_line": 272,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d/Mathlib/Order/Bounds/Basic.lean#L257-L272",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "isLeast_iInter_iff_of_directed"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

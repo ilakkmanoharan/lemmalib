@@ -1,0 +1,58 @@
+{
+  "number": 47377,
+  "title": "feat(Data/Tree/Basic): bound the number of leaves by height",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47377",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T01:43:12Z",
+  "closed_at": "2026-12-15T12:21:42Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "c72814b4dac52ff137bf4e9a63a37ea5aa54390b",
+  "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+  "commit_shas": [
+    "c72814b4dac52ff137bf4e9a63a37ea5aa54390b"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces elaborated the patched `Mathlib.Data.Tree.Basic` and checked the full-depth specialization with Lean 4.37.0-rc2 at Mathlib `6111d4cc`. The new theorem reports `[propext, Classical.choice, Quot.sound]`."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49440667798",
+      "head_sha": "c72814b4dac52ff137bf4e9a63a37ea5aa54390b",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Data/Tree/Basic.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/c72814b4dac52ff137bf4e9a63a37ea5aa54390b/Mathlib/Data/Tree/Basic.lean",
+      "change": "modified",
+      "added_lines": 11,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Data/Tree/Basic.L151-L161.lean.txt",
+          "head_start_line": 151,
+          "head_end_line": 161,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/c72814b4dac52ff137bf4e9a63a37ea5aa54390b/Mathlib/Data/Tree/Basic.lean#L151-L161",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "numLeaves_le_two_pow_height"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "number": 47372,
+  "title": "feat(Dynamics): recover initial congruence from orbit residues",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-14T23:06:27Z",
+  "closed_at": "2026-12-15T12:21:38Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "2714a908b34805f0b3e9acee325564d5e12fafc4",
+  "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+  "commit_shas": [
+    "2714a908b34805f0b3e9acee325564d5e12fafc4"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Dynamics.ResidueWord` with Lean 4.37.0-rc2 and checked both exact specializations with warnings treated as errors. The kernel report is `[propext, Classical.choice, Quot.sound]`.",
+    "OpenAI Codex inspected the existing Mathlib API, wrote the generalized module and companion audits, ran the Codespaces checks, and drafted this description. I reviewed the statement and proof."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415853479",
+      "head_sha": "2714a908b34805f0b3e9acee325564d5e12fafc4",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/2714a908b34805f0b3e9acee325564d5e12fafc4/Mathlib.lean",
+      "change": "modified",
+      "added_lines": 1,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib.L4720-L4720.lean.txt",
+          "head_start_line": 4720,
+          "head_end_line": 4720,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/2714a908b34805f0b3e9acee325564d5e12fafc4/Mathlib.lean#L4720-L4720",
+          "declarations_as_written": []
+        }
+      ]
+    },
+    {
+      "source_path": "Mathlib/Dynamics/ResidueWord.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/2714a908b34805f0b3e9acee325564d5e12fafc4/Mathlib/Dynamics/ResidueWord.lean",
+      "change": "added",
+      "added_lines": 66,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Dynamics/ResidueWord.lean",
+          "head_start_line": 1,
+          "head_end_line": 66,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/2714a908b34805f0b3e9acee325564d5e12fafc4/Mathlib/Dynamics/ResidueWord.lean#L1-L66",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "modEq_pow_iff_iterate_modEq"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

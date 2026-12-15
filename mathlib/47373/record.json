@@ -1,0 +1,92 @@
+{
+  "number": 47373,
+  "title": "feat(Archive): formalize a ternary Collatz cycle and a sharp descent block",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47373",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-14T23:06:29Z",
+  "closed_at": "2026-12-15T12:21:39Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "fbe3d9f70d7969d16584da0ae11c0609982ee6af",
+  "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+  "commit_shas": [
+    "fbe3d9f70d7969d16584da0ae11c0609982ee6af"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Archive.Collatz.TernarySevenCycle` with Lean 4.37.0-rc2 and checked all four original statements. The trace and exceptional endpoint are axiom-free. The least-period and sharp-block theorems report `[propext, Classical.choice, Quot.sound]`.",
+    "OpenAI Codex adapted my checked proofs to Mathlib’s Archive and periodic-point API, wrote the companion audit, ran the Codespaces checks, and drafted this description. I reviewed the statement and proof."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415859356",
+      "head_sha": "fbe3d9f70d7969d16584da0ae11c0609982ee6af",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Archive.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/fbe3d9f70d7969d16584da0ae11c0609982ee6af/Archive.lean",
+      "change": "modified",
+      "added_lines": 1,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive.L4-L4.lean.txt",
+          "head_start_line": 4,
+          "head_end_line": 4,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/fbe3d9f70d7969d16584da0ae11c0609982ee6af/Archive.lean#L4-L4",
+          "declarations_as_written": []
+        }
+      ]
+    },
+    {
+      "source_path": "Archive/Collatz/TernarySevenCycle.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/fbe3d9f70d7969d16584da0ae11c0609982ee6af/Archive/Collatz/TernarySevenCycle.lean",
+      "change": "added",
+      "added_lines": 76,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive/Collatz/TernarySevenCycle.lean",
+          "head_start_line": 1,
+          "head_end_line": 76,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/fbe3d9f70d7969d16584da0ae11c0609982ee6af/Archive/Collatz/TernarySevenCycle.lean#L1-L76",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "cycle_trace"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "minimalPeriod_step_four"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "step_upper"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "fourth_iterate_lt_iff_ne_four"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "four_exception"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

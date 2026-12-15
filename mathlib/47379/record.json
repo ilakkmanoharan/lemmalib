@@ -1,0 +1,92 @@
+{
+  "number": 47379,
+  "title": "feat(Archive/Collatz): certify the residue-27 shortcut parity window",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47379",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T02:22:55Z",
+  "closed_at": "2026-12-15T12:21:43Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "c9d68e1a979501700b38b1fddf3c7b6077b9dc7f",
+  "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+  "commit_shas": [
+    "c9d68e1a979501700b38b1fddf3c7b6077b9dc7f"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Archive.Collatz.Residue27Window` with Lean 4.37.0-rc2 and checked both original statements. The kernel report for each certificate is `[propext, Classical.choice, Quot.sound]`.",
+    "AI disclosure. OpenAI Codex adapted the source Lean proof to the Archive, wrote and ran the replay audit in Codespaces, and drafted this description. The contributor reviewed the proof and supplied the quoted explanation."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446259775",
+      "head_sha": "c9d68e1a979501700b38b1fddf3c7b6077b9dc7f",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Archive.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/c9d68e1a979501700b38b1fddf3c7b6077b9dc7f/Archive.lean",
+      "change": "modified",
+      "added_lines": 1,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive.L4-L4.lean.txt",
+          "head_start_line": 4,
+          "head_end_line": 4,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/c9d68e1a979501700b38b1fddf3c7b6077b9dc7f/Archive.lean#L4-L4",
+          "declarations_as_written": []
+        }
+      ]
+    },
+    {
+      "source_path": "Archive/Collatz/Residue27Window.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/c9d68e1a979501700b38b1fddf3c7b6077b9dc7f/Archive/Collatz/Residue27Window.lean",
+      "change": "added",
+      "added_lines": 93,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive/Collatz/Residue27Window.lean",
+          "head_start_line": 1,
+          "head_end_line": 93,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/c9d68e1a979501700b38b1fddf3c7b6077b9dc7f/Archive/Collatz/Residue27Window.lean#L1-L93",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "shortcut_add_even"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "oddCount_add_pow"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "count_reduce"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "count_exact_table"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "credit_exists_table"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

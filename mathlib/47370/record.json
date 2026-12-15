@@ -1,0 +1,59 @@
+{
+  "number": 47370,
+  "title": "feat(Dynamics/BirkhoffSum): sum variable iterate step lengths",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47370",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-14T23:06:22Z",
+  "closed_at": "2026-12-15T12:21:37Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "9d84104eaaaf287f171512852799acd668552067",
+  "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+  "commit_shas": [
+    "9d84104eaaaf287f171512852799acd668552067"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Dynamics.BirkhoffSum.Basic` with Lean 4.37.0-rc2 and checked the Collatz specialization with warnings treated as errors. The kernel report is `[propext, Classical.choice, Quot.sound]`.",
+    "OpenAI Codex inspected the existing Mathlib API, wrote the generalized proof and the specialization audit, ran the Codespaces checks, and drafted this description. I reviewed the statement and proof."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415837420",
+      "head_sha": "9d84104eaaaf287f171512852799acd668552067",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/9d84104eaaaf287f171512852799acd668552067/Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+      "change": "modified",
+      "added_lines": 13,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Dynamics/BirkhoffSum/Basic.L129-L141.lean.txt",
+          "head_start_line": 129,
+          "head_end_line": 141,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/9d84104eaaaf287f171512852799acd668552067/Mathlib/Dynamics/BirkhoffSum/Basic.lean#L129-L141",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "Function.iterate_eq_iterate_birkhoffSum"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

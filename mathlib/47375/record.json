@@ -1,0 +1,68 @@
+{
+  "number": 47375,
+  "title": "feat(SimpleGraph/Trails): count incident edge parity along walks",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47375",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T01:43:11Z",
+  "closed_at": "2026-12-15T12:21:40Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "34bacc68e765524e2e16fd140031d755e31ae4d3",
+  "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+  "commit_shas": [
+    "34bacc68e765524e2e16fd140031d755e31ae4d3"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Combinatorics.SimpleGraph.Trails` and checked both original Tseitin specializations with Lean 4.37.0-rc2 at Mathlib `6111d4cc`. The new theorem reports `[propext, Classical.choice, Quot.sound]`."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49440665882",
+      "head_sha": "34bacc68e765524e2e16fd140031d755e31ae4d3",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Combinatorics/SimpleGraph/Trails.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/34bacc68e765524e2e16fd140031d755e31ae4d3/Mathlib/Combinatorics/SimpleGraph/Trails.lean",
+      "change": "modified",
+      "added_lines": 10,
+      "deleted_lines": 2,
+      "deleted_base_line_numbers": [
+        23,
+        24
+      ],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Combinatorics/SimpleGraph/Trails.L23-L24.lean.txt",
+          "head_start_line": 23,
+          "head_end_line": 24,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/34bacc68e765524e2e16fd140031d755e31ae4d3/Mathlib/Combinatorics/SimpleGraph/Trails.lean#L23-L24",
+          "declarations_as_written": []
+        },
+        {
+          "archive_path": "contributions/Mathlib/Combinatorics/SimpleGraph/Trails.L54-L61.lean.txt",
+          "head_start_line": 54,
+          "head_end_line": 61,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/34bacc68e765524e2e16fd140031d755e31ae4d3/Mathlib/Combinatorics/SimpleGraph/Trails.lean#L54-L61",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "even_countP_edges_iff"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

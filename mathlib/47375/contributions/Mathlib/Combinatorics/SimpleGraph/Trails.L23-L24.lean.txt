@@ -1,0 +1,2 @@
+* `SimpleGraph.Walk.even_countP_edges_iff` characterizes the parity of the number of
+  edge occurrences incident to a given vertex in a walk.

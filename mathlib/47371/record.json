@@ -1,0 +1,59 @@
+{
+  "number": 47371,
+  "title": "feat(Dynamics/HittingTime): characterize invariance under delaying the start",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47371",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-14T23:06:24Z",
+  "closed_at": "2026-12-15T12:21:38Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "f588388f1d03eb371cd68cc64d937679c8a8818a",
+  "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+  "commit_shas": [
+    "f588388f1d03eb371cd68cc64d937679c8a8818a"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Dynamics.HittingTime` with Lean 4.37.0-rc2 and checked the first-hit rank specialization with warnings treated as errors. The kernel report is `[propext, Classical.choice, Quot.sound]`.",
+    "OpenAI Codex inspected the existing Mathlib API, wrote the one-lemma change and the first-hit rank audit, ran the Codespaces checks, and drafted this description. I reviewed the statement and proof."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415843142",
+      "head_sha": "f588388f1d03eb371cd68cc64d937679c8a8818a",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Dynamics/HittingTime.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/f588388f1d03eb371cd68cc64d937679c8a8818a/Mathlib/Dynamics/HittingTime.lean",
+      "change": "modified",
+      "added_lines": 9,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Dynamics/HittingTime.L323-L331.lean.txt",
+          "head_start_line": 323,
+          "head_end_line": 331,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/f588388f1d03eb371cd68cc64d937679c8a8818a/Mathlib/Dynamics/HittingTime.lean#L323-L331",
+          "declarations_as_written": [
+            {
+              "kind": "lemma",
+              "name_in_source": "hittingAfter_eq_hittingAfter_iff"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

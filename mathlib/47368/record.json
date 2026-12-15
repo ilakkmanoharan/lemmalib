@@ -1,0 +1,121 @@
+{
+  "number": 47368,
+  "title": "feat(Archive): reduce a Collatz parity window to a shifted tail hypothesis",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47368",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-14T22:50:34Z",
+  "closed_at": "2026-12-15T12:21:35Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "6bbe372b07432179c60029d7671dec6b0b9f45df",
+  "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+  "commit_shas": [
+    "591aa02920bc66e97b6fab557daf4aae86fd14c1",
+    "d2c194ef947fe946982e743c4c77bbb169229665",
+    "ac7258e0764101a02d0e6cb1fae5acbe416df5fd",
+    "6bbe372b07432179c60029d7671dec6b0b9f45df"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Archive.Collatz.ParityTailReduction` with Lean 4.37.0-rc2. The kernel report is `[propext, Classical.choice, Quot.sound]`.",
+    "OpenAI Codex ported my checked reduction to the Archive, wrote the audit, ran the Codespaces checks, and drafted this description. I reviewed the port and proof."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49413992348",
+      "head_sha": "6bbe372b07432179c60029d7671dec6b0b9f45df",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Archive.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/6bbe372b07432179c60029d7671dec6b0b9f45df/Archive.lean",
+      "change": "modified",
+      "added_lines": 2,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive.L4-L5.lean.txt",
+          "head_start_line": 4,
+          "head_end_line": 5,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/6bbe372b07432179c60029d7671dec6b0b9f45df/Archive.lean#L4-L5",
+          "declarations_as_written": []
+        }
+      ]
+    },
+    {
+      "source_path": "Archive/Collatz/ParityCertificate.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/6bbe372b07432179c60029d7671dec6b0b9f45df/Archive/Collatz/ParityCertificate.lean",
+      "change": "added",
+      "added_lines": 94,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive/Collatz/ParityCertificate.lean",
+          "head_start_line": 1,
+          "head_end_line": 94,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/6bbe372b07432179c60029d7671dec6b0b9f45df/Archive/Collatz/ParityCertificate.lean#L1-L94",
+          "declarations_as_written": [
+            {
+              "kind": "def",
+              "name_in_source": "evenCount"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "evenCount_eq"
+            },
+            {
+              "kind": "abbrev",
+              "name_in_source": "Certified"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "finite_certificate"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "even_count_240"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "Archive/Collatz/ParityTailReduction.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/6bbe372b07432179c60029d7671dec6b0b9f45df/Archive/Collatz/ParityTailReduction.lean",
+      "change": "added",
+      "added_lines": 75,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive/Collatz/ParityTailReduction.lean",
+          "head_start_line": 1,
+          "head_end_line": 75,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/6bbe372b07432179c60029d7671dec6b0b9f45df/Archive/Collatz/ParityTailReduction.lean#L1-L75",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "even_count_add_two_of_odd"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "exists_even_count_window_of_shifted_tail"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
