@@ -1,0 +1,6 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+'CollatzSurplus.eventually_gt_of_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzSurplus.prefix_has_large_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzSurplus.not_injective_of_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzSurplus.not_injective_of_cofinal_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

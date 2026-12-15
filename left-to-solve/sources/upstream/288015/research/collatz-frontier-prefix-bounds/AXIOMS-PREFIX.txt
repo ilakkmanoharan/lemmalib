@@ -1,0 +1,25 @@
+Finite parity-prefix bounds for the shifted residue-27 Collatz class
+Ilakkuvaselvi Manoharan
+Independent Researcher, Naperville, Illinois, USA
+ORCID 0009-0008-8073-5416
+
+Verified December 13, 2026 in GitHub Codespaces.
+Lean 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6.
+Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474.
+Options: -DautoImplicit=false -DrelaxedAutoImplicit=false.
+
+PrefixBounds.lean
+'CollatzPrefixBounds.arithmetic_margin' depends on axioms: [propext]
+'CollatzPrefixBounds.weighted_word_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzPrefixBounds.endpoint_subset_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzPrefixBounds.endpoint_filter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Residue27PrefixBounds.lean
+'CollatzPrefixBounds.parityPositions_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzPrefixBounds.affine_parity_positions_bijOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzPrefixBounds.residue27_bounded_exception_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The four-file reproduction freshly compiled the bundled CollatzFrontierDelay,
+CollatzTailDensity, and PrefixBounds modules before checking the transport.
+It reused the pinned Mathlib build cache. The finite lower bound, entropy
+limit, and suffix-score liminf argument are paper proofs.

@@ -1,0 +1,59 @@
+{
+  "number": 47363,
+  "title": "feat(Logic/Function/Iterate): add orbit entry from well-founded descent",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-14T22:12:22Z",
+  "closed_at": "2026-12-15T12:21:31Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804",
+  "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+  "commit_shas": [
+    "fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Logic.Function.Iterate` with Lean 4.37.0-rc2 and checked the specialization to a natural-valued rank. The kernel reports `[Classical.choice]`.",
+    "OpenAI Codex checked the upstream API, wrote the Mathlib adaptation, ran the Codespaces checks, and drafted this description."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49405876300",
+      "head_sha": "fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Logic/Function/Iterate.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804/Mathlib/Logic/Function/Iterate.lean",
+      "change": "modified",
+      "added_lines": 12,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Logic/Function/Iterate.L88-L99.lean.txt",
+          "head_start_line": 88,
+          "head_end_line": 99,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804/Mathlib/Logic/Function/Iterate.lean#L88-L99",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "_root_.WellFounded.exists_iterate_of_descends"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

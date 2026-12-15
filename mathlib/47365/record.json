@@ -1,0 +1,59 @@
+{
+  "number": 47365,
+  "title": "feat(Algebra/Ring/GeomSum): express affine recurrences by geometric sums",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47365",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-14T22:49:32Z",
+  "closed_at": "2026-12-15T12:21:32Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "a8cafc69b1ff294dc83b140695ab9c38fea02f7b",
+  "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+  "commit_shas": [
+    "a8cafc69b1ff294dc83b140695ab9c38fea02f7b"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Algebra.Ring.GeomSum` with Lean 4.37.0-rc2 and checked the exact integer specialization. The kernel report is `[propext, Classical.choice, Quot.sound]`.",
+    "OpenAI Codex inspected the Mathlib API, wrote the generalized Lean proof and the specialization audit, ran the Codespaces checks, and drafted this description. I reviewed the statement and proof."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49412827250",
+      "head_sha": "a8cafc69b1ff294dc83b140695ab9c38fea02f7b",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Algebra/Ring/GeomSum.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/a8cafc69b1ff294dc83b140695ab9c38fea02f7b/Mathlib/Algebra/Ring/GeomSum.lean",
+      "change": "modified",
+      "added_lines": 18,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Algebra/Ring/GeomSum.L331-L348.lean.txt",
+          "head_start_line": 331,
+          "head_end_line": 348,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/a8cafc69b1ff294dc83b140695ab9c38fea02f7b/Mathlib/Algebra/Ring/GeomSum.lean#L331-L348",
+          "declarations_as_written": [
+            {
+              "kind": "lemma",
+              "name_in_source": "pow_mul_eq_pow_mul_add_geom_sum₂_of_mul_succ_eq"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

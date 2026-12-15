@@ -1,0 +1,59 @@
+{
+  "number": 47366,
+  "title": "feat(Dynamics/PeriodicPts): prove periodicity from infinitely many finite-set visits",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47366",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-14T22:49:35Z",
+  "closed_at": "2026-12-15T12:21:33Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5",
+  "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+  "commit_shas": [
+    "1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Dynamics.PeriodicPts.Lemmas` with Lean 4.37.0-rc2 and checked the specialization to natural-number iterates bounded by the same constant at arbitrarily late times. The kernel report is `[propext, Classical.choice, Quot.sound]`.",
+    "OpenAI Codex inspected the Mathlib API, wrote the generalized Lean proof and specialization audit, ran the Codespaces checks, and drafted this description. I reviewed the statement and proof."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49412836520",
+      "head_sha": "1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5/Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+      "change": "modified",
+      "added_lines": 16,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Dynamics/PeriodicPts/Lemmas.L109-L124.lean.txt",
+          "head_start_line": 109,
+          "head_end_line": 124,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5/Mathlib/Dynamics/PeriodicPts/Lemmas.lean#L109-L124",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "exists_iterate_mem_inter_periodicPts_of_infinite_preimage"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

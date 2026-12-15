@@ -1,0 +1,213 @@
+    2 | import Mathlib
+    5 | -- Shorter proof: @ilakkmanoharan
+    6 | -- Ilakkuvaselvi Manoharan, Independent Researcher, Naperville, Illinois, USA.
+    7 | -- ORCID: 0009-0008-8073-5416. OpenAI Codex assisted with formalization.
+    8 | -- The target and mathematical setting are from the reduction by @Twalways.
+   10 | namespace CollatzAffineWord
+   12 | private def offset (w : List ℕ) : ℕ :=
+   13 |   (w.foldr (fun e (p : ℕ × ℕ) => (3 * p.1, p.1 + 2 ^ e * p.2)) (1, 0)).2
+   15 | private lemma coeff (w : List ℕ) :
+   16 |     (w.foldr (fun e (p : ℕ × ℕ) => (3 * p.1, p.1 + 2 ^ e * p.2)) (1, 0)).1 =
+   17 |       3 ^ w.length := by
+   20 |   | cons e w ih =>
+   21 |     simp only [List.foldr_cons, List.length_cons, pow_succ', ih]
+   22 | 
+   23 | private lemma offset_cons (e : ℕ) (w : List ℕ) :
+   24 |     offset (e :: w) = 3 ^ w.length + 2 ^ e * offset w := by
+   25 |   unfold offset
+   26 |   rw [List.foldr_cons]
+   27 |   simp only [coeff]
+   28 | 
+   29 | private def Chain : List ℕ → ℕ → ℕ → Prop
+   30 |   | [], x, M => x = M
+   31 |   | e :: w, x, M =>
+   32 |     ∃ y, 1 ≤ e ∧ x % 2 = 1 ∧ y % 2 = 1 ∧ 3 * x + 1 = 2 ^ e * y ∧ Chain w y M
+   33 | 
+   34 | private lemma normalized (e : ℕ) (w : List ℕ) (x M : ℕ) :
+   35 |     (3 ^ (e :: w).length * x + offset (e :: w) = 2 ^ (e :: w).sum * M) ↔
+   36 |       (3 ^ w.length * (3 * x + 1) + 2 ^ e * offset w = 2 ^ e * (2 ^ w.sum * M)) := by
+   37 |   rw [offset_cons, List.length_cons, pow_succ', List.sum_cons, pow_add, mul_assoc]
+   38 |   constructor <;> intro h <;> nlinarith only [h]
+   39 | 
+   40 | private lemma equation_to_chain {M : ℕ} (hM : M % 2 = 1) :
+   41 |     ∀ (w : List ℕ) (x : ℕ), (∀ e ∈ w, 1 ≤ e) →
+   42 |       3 ^ w.length * x + offset w = 2 ^ w.sum * M →
+   43 |       x % 2 = 1 ∧ Chain w x M := by
+   44 |   intro w
+   47 |     intro x _ h
+   48 |     have hEq : x = M := by simpa [offset] using h
+   49 |     subst x
+   50 |     exact ⟨hM, rfl⟩
+   51 |   | cons e w ih =>
+   52 |     intro x hw h
+   53 |     have he : 1 ≤ e := hw e (by simp)
+   54 |     have hEq := (normalized e w x M).mp h
+   55 |     have hd : 2 ^ e ∣ 3 ^ w.length * (3 * x + 1) := by
+   56 |       have hsub :
+   57 |           3 ^ w.length * (3 * x + 1) =
+   58 |             2 ^ e * (2 ^ w.sum * M) - 2 ^ e * offset w := by omega
+   59 |       rw [hsub]
+   60 |       exact Nat.dvd_sub (dvd_mul_right _ _) (dvd_mul_right _ _)
+   61 |     have hp : Nat.Coprime (2 ^ e) (3 ^ w.length) :=
+   62 |       (show Nat.Coprime 2 3 by decide).pow e w.length
+   63 |     have hDiv : 2 ^ e ∣ 3 * x + 1 := hp.dvd_of_dvd_mul_left hd
+   64 |     obtain ⟨y, hy⟩ := hDiv
+   65 |     have hx : x % 2 = 1 := by
+   66 |       obtain ⟨k, rfl⟩ := Nat.exists_eq_succ_of_ne_zero (show e ≠ 0 by omega)
+   67 |       rw [pow_succ] at hy
+   68 |       have hEven : (3 * x + 1) % 2 = 0 := by
+   69 |         apply Nat.mod_eq_zero_of_dvd
+   70 |         refine ⟨2 ^ k * y, ?_⟩
+   71 |         rw [hy]
+   72 |         ring
+   74 |     have hTailEq : 3 ^ w.length * y + offset w = 2 ^ w.sum * M := by
+   75 |       have hmul :
+   76 |           2 ^ e * (3 ^ w.length * y + offset w) = 2 ^ e * (2 ^ w.sum * M) := by
+   77 |         rw [hy] at hEq
+   78 |         convert hEq using 1
+   79 |         ring
+   81 |     obtain ⟨hyodd, hc⟩ := ih y (fun a ha => hw a (by simp [ha])) hTailEq
+   82 |     exact ⟨hx, y, he, hx, hyodd, hy, hc⟩
+   84 | private lemma chain_to_equation {M : ℕ} :
+   85 |     ∀ (w : List ℕ) (x : ℕ), Chain w x M →
+   86 |       (∀ e ∈ w, 1 ≤ e) ∧ 3 ^ w.length * x + offset w = 2 ^ w.sum * M := by
+   87 |   intro w
+   88 |   induction w with
+   90 |     intro x h
+   91 |     change x = M at h
+   92 |     subst x
+   93 |     simp [offset]
+   94 |   | cons e w ih =>
+   95 |     intro x h
+   96 |     obtain ⟨y, he, _, _, hxy, htail⟩ := h
+   97 |     obtain ⟨hpos, heq⟩ := ih y htail
+   98 |     refine ⟨?_, (normalized e w x M).mpr ?_⟩
+   99 |     · intro a ha
+  100 |       rcases List.mem_cons.mp ha with rfl | ha
+  101 |       · exact he
+  102 |       · exact hpos a ha
+  103 |     · rw [hxy, ← heq]
+  104 |       ring
+  105 | 
+  106 | private lemma label_unique {e f y z : ℕ}
+  107 |     (heq : 2 ^ e * y = 2 ^ f * z) (hy : y % 2 = 1) (hz : z % 2 = 1) : e = f := by
+  108 |   wlog hle : e ≤ f generalizing e f y z
+  109 |   · exact (this heq.symm hz hy (by omega)).symm
+  110 |   obtain ⟨k, rfl⟩ := Nat.exists_eq_add_of_le hle
+  111 |   rw [pow_add, mul_assoc] at heq
+  112 |   have hq : y = 2 ^ k * z := Nat.eq_of_mul_eq_mul_left (by positivity) heq
+  113 |   cases k with
+  114 |   | zero => omega
+  115 |   | succ k =>
+  116 |     have hEven : y % 2 = 0 := by
+  117 |       rw [hq, pow_succ']
+  118 |       apply Nat.mod_eq_zero_of_dvd
+  119 |       exact ⟨2 ^ k * z, by ring⟩
+  120 |     omega
+  122 | private lemma chain_unique {M : ℕ}
+  123 |     (hNonperiod : ∀ w : List ℕ, w ≠ [] → (∀ e ∈ w, 1 ≤ e) →
+  124 |       3 ^ w.length * M + offset w ≠ 2 ^ w.sum * M) :
+  125 |     ∀ (w v : List ℕ) (x : ℕ), Chain w x M → Chain v x M → w = v := by
+  126 |   have hnil : ∀ w, Chain w M M → w = [] := by
+  127 |     intro w hw
+  128 |     by_contra hne
+  129 |     obtain ⟨hpos, heq⟩ := chain_to_equation w M hw
+  130 |     exact hNonperiod w hne hpos heq
+  131 |   intro w
+  132 |   induction w with
+  134 |     intro v x h1 h2
+  135 |     change x = M at h1
+  136 |     subst x
+  137 |     exact (hnil v h2).symm
+  138 |   | cons e w ih =>
+  139 |     intro v x h1 h2
+  140 |     cases v with
+  141 |     | nil =>
+  142 |       change x = M at h2
+  143 |       subst x
+  144 |       exact hnil (e :: w) h1
+  145 |     | cons f v =>
+  146 |       obtain ⟨y, _, _, hy, hxy, ht⟩ := h1
+  147 |       obtain ⟨z, _, _, hz, hxz, ht'⟩ := h2
+  148 |       have he : e = f := label_unique (hxy.symm.trans hxz) hy hz
+  149 |       subst f
+  150 |       have hz' : y = z := Nat.eq_of_mul_eq_mul_left (by positivity) (hxy.symm.trans hxz)
+  151 |       subst z
+  152 |       simp only [List.cons.injEq, true_and]
+  153 |       exact ih v y ht ht'
+  154 | 
+  155 | private def replay (acc : ℕ × Bool) (e : ℕ) : ℕ × Bool :=
+  156 |   if acc.2 ∧ acc.1 % 2 = 1 ∧ 1 ≤ e ∧ 2 ^ e ∣ (3 * acc.1 + 1)
+  157 |   then ((3 * acc.1 + 1) / 2 ^ e, true)
+  158 |   else (0, false)
+  160 | private lemma chain_replay {M : ℕ} : ∀ (w : List ℕ) (x : ℕ),
+  161 |     Chain w x M → w.foldl replay (x, true) = (M, true) := by
+  162 |   intro w
+  163 |   induction w with
+  164 |   | nil =>
+  165 |     intro x h
+  166 |     change x = M at h
+  167 |     subst x
+  168 |     rfl
+  169 |   | cons e w ih =>
+  170 |     intro x h
+  171 |     obtain ⟨y, he, hx, _, hxy, htail⟩ := h
+  172 |     have hd : 2 ^ e ∣ 3 * x + 1 := ⟨y, hxy⟩
+  173 |     have hquot : (3 * x + 1) / 2 ^ e = y := by
+  174 |       rw [hxy, Nat.mul_comm]
+  175 |       exact Nat.mul_div_cancel y (by positivity)
+  176 |     simpa [replay, hx, he, hd, hquot] using ih y htail
+  177 | 
+  178 | private def weight (w : List ℕ) : ℚ :=
+  179 |   ((3 ^ w.length : ℕ) : ℚ) / ((2 ^ w.sum : ℕ) : ℚ)
+  180 | 
+  181 | theorem exactH2 : OMA.R_CollatzConjecture_collatz_conjecture_R3_H2_R1_H3_R4_H2_R1_H2_R1.H2 := by
+  183 |   intro M j W c F _ hM _ _ _ hN hp hW
+  184 |   let source := fun w : List ℕ => (2 ^ w.sum * M - offset w) / 3 ^ w.length
+  185 |   have cert : ∀ w ∈ F, 2 ^ (j - W) ≤ source w ∧ source w < 2 ^ j ∧ Chain w (source w) M := by
+  187 |     obtain ⟨hpos, hLo, hHi, hDiv⟩ := hp w hw
+  188 |     change 3 ^ w.length * 2 ^ (j - W) + offset w ≤ 2 ^ w.sum * M at hLo
+  189 |     change 2 ^ w.sum * M < 3 ^ w.length * 2 ^ j + offset w at hHi
+  190 |     change 3 ^ w.length ∣ (2 ^ w.sum * M - offset w) at hDiv
+  191 |     have hSourceEq : 3 ^ w.length * source w + offset w = 2 ^ w.sum * M := by
+  192 |       dsimp [source]
+  193 |       rw [Nat.mul_div_cancel' hDiv, Nat.sub_add_cancel (by omega)]
+  194 |     have hPow : 0 < (3 : ℕ) ^ w.length := by positivity
+  195 |     refine ⟨?_, ?_, (equation_to_chain hM w (source w) hpos hSourceEq).2⟩
+  196 |     · by_contra! hb
+  197 |       have := Nat.mul_lt_mul_of_pos_left hb hPow
+  198 |       omega
+  199 |     · by_contra! hb
+  200 |       have := Nat.mul_le_mul_left ((3 : ℕ) ^ w.length) hb
+  201 |       omega
+  202 |   have hInjective : Set.InjOn source (↑F : Set (List ℕ)) := by
+  203 |     intro w hw v hv he
+  204 |     have hvChain := (cert v hv).2.2
+  205 |     rw [← he] at hvChain
+  206 |     exact chain_unique hN w v (source w) (cert w hw).2.2 hvChain
+  207 |   let witness := fun m : ℕ =>
+  208 |     if h : ∃ w ∈ F, source w = m then Classical.choose h else []
+  209 |   have witness_spec : ∀ w ∈ F, witness (source w) = w := by
+  211 |     have hex : ∃ v ∈ F, source v = source w := ⟨w, hw, rfl⟩
+  212 |     simp only [witness, dif_pos hex]
+  213 |     obtain ⟨hmem, hSource⟩ := Classical.choose_spec hex
+  214 |     exact hInjective hmem hw hSource
+  215 |   refine ⟨F.image source, witness, ?_, ?_⟩
+  217 |     obtain ⟨w, hw, rfl⟩ := Finset.mem_image.mp hm
+  218 |     have hc := cert w hw
+  219 |     rw [witness_spec w hw]
+  220 |     exact ⟨hc.1, hc.2.1, chain_replay w (source w) hc.2.2⟩
+  221 |   · change (1 : ℚ) ≤ (c : ℚ) * ∑ m ∈ F.image source, weight (witness m)
+  222 |     rw [Finset.sum_image (fun w hw v hv h => hInjective hw hv h)]
+  223 |     have hsum :
+  224 |         (∑ w ∈ F, weight (witness (source w))) = ∑ w ∈ F, weight w := by
+  225 |       apply Finset.sum_congr rfl
+  226 |       intro w hw
+  227 |       rw [witness_spec w hw]
+  228 |     rw [hsum]
+  229 |     exact hW
+  230 | 
+  231 | end CollatzAffineWord
+  232 | 
+  233 | theorem OMA.solution : OMA.R_CollatzConjecture_collatz_conjecture_R3_H2_R1_H3_R4_H2_R1_H2_R1.H2 :=
+  234 |   CollatzAffineWord.exactH2
