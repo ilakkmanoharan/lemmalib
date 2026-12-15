@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Environment: GitHub Codespaces, checker Mathlib Lake project
+Command: lake env lean CollatzAffineSurvivors.lean
+SHA-256: 09ddb9e26a5833a7f47199bdb6009e6c153223bbbe59f81a138718e7a8e47942
+Exit status: 0
+
+'CollatzFoundations.affine_orbit' depends on axioms: [propext]
+'CollatzFoundations.survives_affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzFoundations.contracting_prefix_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzFoundations.threshold_forces_prefix_descent' depends on axioms: [propext, Quot.sound]

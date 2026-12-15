@@ -1,0 +1,8 @@
+Verified in GitHub Codespaces with Lean 4.33.1, x86_64 Linux, Lean commit
+819816b2e0a3bf405af45ae5c7af2491d8f5bee6 and the Mathlib project environment
+from Formal Conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+
+lake env lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false /absolute/path/to/Formal/FixedHorizon.lean
+
+'CollatzRoadmap.last_window_of_bounded_descent' depends on axioms: [propext, Quot.sound]
+'CollatzRoadmap.no_bounded_descent_of_high_final_window' depends on axioms: [propext, Quot.sound]
