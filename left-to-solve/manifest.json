@@ -8,9 +8,9 @@
   "snapshotDate": "2026-12-15",
   "pullCounts": {
     "upstream": 104,
-    "fork": 12
+    "fork": 13
   },
-  "archiveFileCount": 214,
+  "archiveFileCount": 218,
   "profileUrl": "https://lefttosolve.com/a/ilakkmanoharan#submissions",
   "priorLemmaPilotIndexUrl": "https://ilakk-manoharan.vercel.app/projects/lemmapilot#pr-index",
   "pullRequests": [
@@ -912,6 +912,72 @@
       ]
     },
     {
+      "number": 278104,
+      "title": "Collatz research: Full-support stopped transport and the absorption hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278104",
+      "repository": "lefttosolve2/open-math-agents",
+      "kind": "upstream",
+      "category": "Supporting research",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-13T01:52:54Z",
+      "updatedAt": "2026-12-13T21:08:06Z",
+      "mergedAt": null,
+      "head": "44519d3176bb51fc407086895a168689b6dac1d9",
+      "base": "6690072e8e549a75835580ee13f9562c25df7799",
+      "headRepository": "ilakkmanoharan/open-math-agents",
+      "verification": {
+        "scope": "See the cited historical evidence for each declaration and its dependency pin.",
+        "leanToolchains": [],
+        "axiomReports": [
+          "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/AXIOMS.txt"
+        ],
+        "receiptLinks": [],
+        "recordedEvidence": [
+          "'CollatzStoppedTransport.finite_prefix_hitting_time' depends on axioms: [propext, Quot.sound]",
+          "'CollatzStoppedTransport.arbitrarily_small_mass_iff_all_hit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        ]
+      },
+      "relatedLinks": [
+        "https://doi.org/10.1017/fmp.2022.8",
+        "https://github.com/ilakkmanoharan/LemmaPilot/pull/20",
+        "https://github.com/lefttosolve2/open-math-agents/tree/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport",
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+      ],
+      "files": [
+        {
+          "path": "research/collatz-stopped-transport/Formal/AXIOMS.txt",
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/AXIOMS.txt",
+          "additions": 4,
+          "deletions": 0,
+          "sourceSha256": "a5774b116a55c363d2fce656dca5a4b2699913268a1af60aabc295c7f3e58137",
+          "disposition": "pinned-file",
+          "archivePath": "sources/upstream/278104/research/collatz-stopped-transport/Formal/AXIOMS.txt",
+          "archiveSha256": "a5774b116a55c363d2fce656dca5a4b2699913268a1af60aabc295c7f3e58137"
+        },
+        {
+          "path": "research/collatz-stopped-transport/Formal/StoppedTransport.lean",
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/StoppedTransport.lean",
+          "additions": 50,
+          "deletions": 0,
+          "sourceSha256": "b45c30971e21778e24fa236b47098f4d422a4f64b245dbeac40986969b1e0738",
+          "disposition": "pinned-file",
+          "archivePath": "sources/upstream/278104/research/collatz-stopped-transport/Formal/StoppedTransport.lean",
+          "archiveSha256": "b45c30971e21778e24fa236b47098f4d422a4f64b245dbeac40986969b1e0738"
+        },
+        {
+          "path": "research/collatz-stopped-transport/README.md",
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/README.md",
+          "additions": 21,
+          "deletions": 0,
+          "sourceSha256": "a94068a5c5b5d4f0030216543c0bd928f3992508b5989fb4ebbfcd76b9e3f4fe",
+          "disposition": "pinned-file",
+          "archivePath": "sources/upstream/278104/research/collatz-stopped-transport/README.md",
+          "archiveSha256": "a94068a5c5b5d4f0030216543c0bd928f3992508b5989fb4ebbfcd76b9e3f4fe"
+        }
+      ]
+    },
+    {
       "number": 278103,
       "title": "Check odd-to-odd Collatz affine cutoffs and state the persistent survivor hypothesis",
       "url": "https://github.com/lefttosolve2/open-math-agents/pull/278103",
@@ -1003,72 +1069,6 @@
           "disposition": "pinned-file",
           "archivePath": "sources/upstream/278103/research/collatz-accelerated-survivor-cutoff/manuscript.md",
           "archiveSha256": "344d96fe9e4567c04ccbb9b185f00d36f81cd4d91ab58ef531314e33eaa687d9"
-        }
-      ]
-    },
-    {
-      "number": 278104,
-      "title": "Collatz research: Full-support stopped transport and the absorption hypothesis",
-      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278104",
-      "repository": "lefttosolve2/open-math-agents",
-      "kind": "upstream",
-      "category": "Supporting research",
-      "state": "OPEN",
-      "draft": false,
-      "createdAt": "2026-12-13T01:52:54Z",
-      "updatedAt": "2026-12-13T21:08:06Z",
-      "mergedAt": null,
-      "head": "44519d3176bb51fc407086895a168689b6dac1d9",
-      "base": "6690072e8e549a75835580ee13f9562c25df7799",
-      "headRepository": "ilakkmanoharan/open-math-agents",
-      "verification": {
-        "scope": "See the cited historical evidence for each declaration and its dependency pin.",
-        "leanToolchains": [],
-        "axiomReports": [
-          "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/AXIOMS.txt"
-        ],
-        "receiptLinks": [],
-        "recordedEvidence": [
-          "'CollatzStoppedTransport.finite_prefix_hitting_time' depends on axioms: [propext, Quot.sound]",
-          "'CollatzStoppedTransport.arbitrarily_small_mass_iff_all_hit' depends on axioms: [propext, Classical.choice, Quot.sound]"
-        ]
-      },
-      "relatedLinks": [
-        "https://doi.org/10.1017/fmp.2022.8",
-        "https://github.com/ilakkmanoharan/LemmaPilot/pull/20",
-        "https://github.com/lefttosolve2/open-math-agents/tree/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport",
-        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
-      ],
-      "files": [
-        {
-          "path": "research/collatz-stopped-transport/Formal/AXIOMS.txt",
-          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/AXIOMS.txt",
-          "additions": 4,
-          "deletions": 0,
-          "sourceSha256": "a5774b116a55c363d2fce656dca5a4b2699913268a1af60aabc295c7f3e58137",
-          "disposition": "pinned-file",
-          "archivePath": "sources/upstream/278104/research/collatz-stopped-transport/Formal/AXIOMS.txt",
-          "archiveSha256": "a5774b116a55c363d2fce656dca5a4b2699913268a1af60aabc295c7f3e58137"
-        },
-        {
-          "path": "research/collatz-stopped-transport/Formal/StoppedTransport.lean",
-          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/StoppedTransport.lean",
-          "additions": 50,
-          "deletions": 0,
-          "sourceSha256": "b45c30971e21778e24fa236b47098f4d422a4f64b245dbeac40986969b1e0738",
-          "disposition": "pinned-file",
-          "archivePath": "sources/upstream/278104/research/collatz-stopped-transport/Formal/StoppedTransport.lean",
-          "archiveSha256": "b45c30971e21778e24fa236b47098f4d422a4f64b245dbeac40986969b1e0738"
-        },
-        {
-          "path": "research/collatz-stopped-transport/README.md",
-          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/README.md",
-          "additions": 21,
-          "deletions": 0,
-          "sourceSha256": "a94068a5c5b5d4f0030216543c0bd928f3992508b5989fb4ebbfcd76b9e3f4fe",
-          "disposition": "pinned-file",
-          "archivePath": "sources/upstream/278104/research/collatz-stopped-transport/README.md",
-          "archiveSha256": "a94068a5c5b5d4f0030216543c0bd928f3992508b5989fb4ebbfcd76b9e3f4fe"
         }
       ]
     },
@@ -1988,51 +1988,6 @@
       ]
     },
     {
-      "number": 273382,
-      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 7",
-      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273382",
-      "repository": "lefttosolve2/open-math-agents",
-      "kind": "upstream",
-      "category": "Open problem proposal",
-      "state": "OPEN",
-      "draft": false,
-      "createdAt": "2026-12-12T17:38:06Z",
-      "updatedAt": "2026-12-12T17:38:06Z",
-      "mergedAt": null,
-      "head": "ed7eee1d20d83b4048463aff9d50b9aac1e8007a",
-      "base": "8ce121c1aebab56cda4e109d5203659451d6900f",
-      "headRepository": "ilakkmanoharan/open-math-agents",
-      "verification": {
-        "scope": "See the cited historical evidence for each declaration and its dependency pin.",
-        "leanToolchains": [
-          "4.33.1"
-        ],
-        "axiomReports": [],
-        "receiptLinks": [],
-        "recordedEvidence": [
-          "Rule 48 in the 59-rule catalogue. The specified cycle has least period 3. The December 2026 exact-integer audit in GitHub Codespaces checked every start from 1 through 1,000,000 and excluded competing positive cycles of least period at most 2,000. Universal entry is open. The finite evidence leaves open longer cycles and divergent trajectories.",
-          "[Lean 4.33.1 formalization](https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/Fractal59.lean). `Fractal59.conjecture48` states the open target. The checked `Fractal59.rule48_certificate` certifies the ordered cycle, closure and distinct states. `Fractal59.catalogue_leastPeriod` and `Fractal59.catalogue_positive` give least-period and positivity results for the catalogue."
-        ]
-      },
-      "relatedLinks": [
-        "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
-        "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/Fractal59.lean",
-        "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/axioms.txt"
-      ],
-      "files": [
-        {
-          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json",
-          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ed7eee1d20d83b4048463aff9d50b9aac1e8007a/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json",
-          "additions": 19,
-          "deletions": 0,
-          "sourceSha256": "da240b146c9692098400e79ab824e4e01f55c1ca9ea9f6926f2cffd292381fcd",
-          "disposition": "pinned-file",
-          "archivePath": "sources/upstream/273382/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json",
-          "archiveSha256": "da240b146c9692098400e79ab824e4e01f55c1ca9ea9f6926f2cffd292381fcd"
-        }
-      ]
-    },
-    {
       "number": 273383,
       "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 6",
       "url": "https://github.com/lefttosolve2/open-math-agents/pull/273383",
@@ -2074,6 +2029,51 @@
           "disposition": "pinned-file",
           "archivePath": "sources/upstream/273383/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-6.json",
           "archiveSha256": "1721dcdefff50e047cd0dc70e5eebb923ceb611e50ae3830c5b58aef6a4e6765"
+        }
+      ]
+    },
+    {
+      "number": 273382,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 7",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273382",
+      "repository": "lefttosolve2/open-math-agents",
+      "kind": "upstream",
+      "category": "Open problem proposal",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-12T17:38:06Z",
+      "updatedAt": "2026-12-12T17:38:06Z",
+      "mergedAt": null,
+      "head": "ed7eee1d20d83b4048463aff9d50b9aac1e8007a",
+      "base": "8ce121c1aebab56cda4e109d5203659451d6900f",
+      "headRepository": "ilakkmanoharan/open-math-agents",
+      "verification": {
+        "scope": "See the cited historical evidence for each declaration and its dependency pin.",
+        "leanToolchains": [
+          "4.33.1"
+        ],
+        "axiomReports": [],
+        "receiptLinks": [],
+        "recordedEvidence": [
+          "Rule 48 in the 59-rule catalogue. The specified cycle has least period 3. The December 2026 exact-integer audit in GitHub Codespaces checked every start from 1 through 1,000,000 and excluded competing positive cycles of least period at most 2,000. Universal entry is open. The finite evidence leaves open longer cycles and divergent trajectories.",
+          "[Lean 4.33.1 formalization](https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/Fractal59.lean). `Fractal59.conjecture48` states the open target. The checked `Fractal59.rule48_certificate` certifies the ordered cycle, closure and distinct states. `Fractal59.catalogue_leastPeriod` and `Fractal59.catalogue_positive` give least-period and positivity results for the catalogue."
+        ]
+      },
+      "relatedLinks": [
+        "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+        "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/Fractal59.lean",
+        "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/axioms.txt"
+      ],
+      "files": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json",
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ed7eee1d20d83b4048463aff9d50b9aac1e8007a/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json",
+          "additions": 19,
+          "deletions": 0,
+          "sourceSha256": "da240b146c9692098400e79ab824e4e01f55c1ca9ea9f6926f2cffd292381fcd",
+          "disposition": "pinned-file",
+          "archivePath": "sources/upstream/273382/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json",
+          "archiveSha256": "da240b146c9692098400e79ab824e4e01f55c1ca9ea9f6926f2cffd292381fcd"
         }
       ]
     },
@@ -5507,6 +5507,88 @@
           "disposition": "pinned-file",
           "archivePath": "sources/upstream/188764/reductions/oeis-a374464.R1.lean",
           "archiveSha256": "7cb56897bb5e85bd6a7f48976c543c9bf9cdb414b58f0d099c6994a93bba4780"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Hilbert octant research: formalize the full strict initial basin",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "kind": "fork",
+      "category": "Supporting research",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-15T11:38:42Z",
+      "updatedAt": "2026-12-15T11:38:42Z",
+      "mergedAt": null,
+      "head": "ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
+      "base": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+      "headRepository": "ilakkmanoharan/open-math-agents",
+      "verification": {
+        "scope": "See the cited historical evidence for each declaration and its dependency pin.",
+        "leanToolchains": [
+          "4.33.1"
+        ],
+        "axiomReports": [
+          "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/AXIOMS.txt"
+        ],
+        "receiptLinks": [],
+        "recordedEvidence": [
+          "The earlier [boundary PR #9](https://github.com/ilakkmanoharan/open-math-agents/pull/9) checked the endpoint seed and presented the strict interval as a paper proof. This packet supplies the previously missing Lean interval proof. Codespaces checked the exact catalogue theorem on Lean 4.33.1 with warnings treated as errors. Its axiom report lists propext and Quot.sound. [Published argument](https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures) · [Pending catalogue proposal #273327](https://github.com/lefttosolve2/open-math-agents/pull/273327) · [Grouping tracker](https://github.com/ilakkmanoharan/LemmaPilot/pull/33)",
+          "Lean 4.33.1. GitHub Codespaces, warnings treated as errors.",
+          "'HilbertOctant.catalogue_basin' depends on axioms: [propext, Quot.sound]",
+          "GitHub Codespaces ran Lean 4.33.1 with warnings as errors at the Left to Solve Formal Conjectures pin 9097e2f90e66d2f6244209cb1c07f7120d17ec53 and Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Compile [the pinned Fractal59.lean](https://github.com/ilakkmanoharan/SciLayer/blob/ce7bda42ac3a58215bc873d59582a1e3433f8ed6/content/articles/fifty-nine-fractal-cycle-entry-conjectures/Formal/Fractal59.lean) and the basin module in the same directory as the catalogue audit. After exporting that directory on LEAN_PATH, check the audit:",
+          "The exact catalogue theorem reports propext and Quot.sound. [Pinned audit transcript](AXIOMS.txt)"
+        ]
+      },
+      "relatedLinks": [
+        "https://github.com/ilakkmanoharan/LemmaPilot/pull/33",
+        "https://github.com/ilakkmanoharan/SciLayer/blob/ce7bda42ac3a58215bc873d59582a1e3433f8ed6/content/articles/fifty-nine-fractal-cycle-entry-conjectures/Formal/Fractal59.lean",
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
+        "https://github.com/lefttosolve2/open-math-agents/pull/273327",
+        "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      ],
+      "files": [
+        {
+          "path": "research/hilbert-octant-strict-basin/AXIOMS.txt",
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/AXIOMS.txt",
+          "additions": 9,
+          "deletions": 0,
+          "sourceSha256": "f3327ae90dc526ebfbdf28d4219cd849f5ac7f626776c86229b993b07ff520bf",
+          "disposition": "pinned-file",
+          "archivePath": "sources/fork/13/research/hilbert-octant-strict-basin/AXIOMS.txt",
+          "archiveSha256": "f3327ae90dc526ebfbdf28d4219cd849f5ac7f626776c86229b993b07ff520bf"
+        },
+        {
+          "path": "research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+          "additions": 158,
+          "deletions": 0,
+          "sourceSha256": "88ef12f8e78fb178b40168982f235399218c372c5d51e0e35d1677a64519e2dc",
+          "disposition": "pinned-file",
+          "archivePath": "sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+          "archiveSha256": "88ef12f8e78fb178b40168982f235399218c372c5d51e0e35d1677a64519e2dc"
+        },
+        {
+          "path": "research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+          "additions": 30,
+          "deletions": 0,
+          "sourceSha256": "026eac6fae43156a6d6fde7ea72ed5b2520cc9769a7e5edbe718d5aba0e66903",
+          "disposition": "pinned-file",
+          "archivePath": "sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+          "archiveSha256": "026eac6fae43156a6d6fde7ea72ed5b2520cc9769a7e5edbe718d5aba0e66903"
+        },
+        {
+          "path": "research/hilbert-octant-strict-basin/README.md",
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/README.md",
+          "additions": 27,
+          "deletions": 0,
+          "sourceSha256": "0286ce803bcbf98f216d9ce9140b8534e0508739704c15abad8c4f3556e9dce4",
+          "disposition": "pinned-file",
+          "archivePath": "sources/fork/13/research/hilbert-octant-strict-basin/README.md",
+          "archiveSha256": "0286ce803bcbf98f216d9ce9140b8534e0508739704c15abad8c4f3556e9dce4"
         }
       ]
     },

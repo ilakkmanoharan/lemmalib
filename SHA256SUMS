@@ -1,6 +1,6 @@
-4d17a7ef15d1f97824eaa59698ab35f20dd719841b0e71ea90edddae205c658a  README.md
-47585e05bf48946aefbee04ab6a30dc452ea3ff9a2617775a9f847a82646dee4  left-to-solve/README.md
-0fd92e335def6a52e0ad8c51fea9d269a0f02277446a71494b08558be01d650a  left-to-solve/manifest.json
+8a09fa188c58465f122d9a1787a56a9f0320b46d5bb0683b05f2a2871638a033  README.md
+6b9019f4ee6341fdc2a452d492e2e1a5883e6823fe0021600f76a7983be7b1fc  left-to-solve/README.md
+af602221a39a4f88ac238fff095c5405247fca68efd2997b3f3556a6ea0915d3  left-to-solve/manifest.json
 b759029f4c770f503664c0c7e52d5efaffd0986ca2d9639e538d0b0b821902cc  left-to-solve/sources/fork/1/research/pnp-cook-levin-bridge/README.md
 5291f7db3ea5c8fc6f11bfff19e8a1d3e313bef522667fd09a212f65b9786745  left-to-solve/sources/fork/1/research/pnp-resolution-replay/README.md
 b45f813032a7ebddecca67129d38fa8e2ba10886a72a3b4f2e5c713b187ed399  left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatAdaptiveCache.lean
@@ -34,6 +34,10 @@ d3e4d6ee2a9dacd812d1133d839179aeae56cd29a1c779033da77877cb335db6  left-to-solve/
 685631e410e2f6faa9c10c8975ad0fb505a8a76cf5b5308cb8bc3c3f46199d3d  left-to-solve/sources/fork/12/research/collatz-residue-plateaus/AXIOMS.txt
 8aa88d03f89961a4229a64b92a083b5e6810b65d27c1e839878aab7e65af6f13  left-to-solve/sources/fork/12/research/collatz-residue-plateaus/Plateau.lean
 5370aa7a747782642df786eb144baed829a5323a0ec28341697f7e26965be082  left-to-solve/sources/fork/12/research/collatz-residue-plateaus/README.md
+f3327ae90dc526ebfbdf28d4219cd849f5ac7f626776c86229b993b07ff520bf  left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/AXIOMS.txt
+88ef12f8e78fb178b40168982f235399218c372c5d51e0e35d1677a64519e2dc  left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantBasin.lean
+026eac6fae43156a6d6fde7ea72ed5b2520cc9769a7e5edbe718d5aba0e66903  left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean
+0286ce803bcbf98f216d9ce9140b8534e0508739704c15abad8c4f3556e9dce4  left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/README.md
 b9983e181703c1210111f8794570273c994e0b8f789c580912d8c79d7cbd9c7d  left-to-solve/sources/fork/2/research/sat-witness-recovery/README.md
 d052b1374c64ed58247ccd08c7eefc67fe8c76d624f5fa5208c2f0edd921b531  left-to-solve/sources/fork/2/research/sat-witness-recovery/SatBoundary.lean
 abf50c8176fb38664bd229d6dbd10e0df19acf7a5ed586ce78f3ab3fc480b7e9  left-to-solve/sources/fork/2/research/sat-witness-recovery/SatWitnessRecovery.lean
