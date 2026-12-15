@@ -1,0 +1,59 @@
+{
+  "number": 47394,
+  "title": "feat(Algebra/Ring/GeomSum): expand affine recurrences with varying corrections",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47394",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T10:51:13Z",
+  "closed_at": "2026-12-15T12:21:46Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "2b80752a347ca9b989681c4f9f0d8054ec82ac6c",
+  "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+  "commit_shas": [
+    "2b80752a347ca9b989681c4f9f0d8054ec82ac6c"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built Mathlib.Algebra.Ring.GeomSum on Mathlib bbe0293c6cf7eabb60e77dc00eca90bfa2983483 using Lean 4.37.0-rc2. A strict check of the Hilbert specialization passed. The kernel reports propext, Classical.choice, and Quot.sound.",
+    "🤖 OpenAI Codex checked the existing API, extracted and wrote the general lemma and specialization, ran the Codespaces checks, and drafted this description. Ilakkuvaselvi Manoharan confirmed that she understands the induction and can explain it."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49522978205",
+      "head_sha": "2b80752a347ca9b989681c4f9f0d8054ec82ac6c",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Algebra/Ring/GeomSum.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/2b80752a347ca9b989681c4f9f0d8054ec82ac6c/Mathlib/Algebra/Ring/GeomSum.lean",
+      "change": "modified",
+      "added_lines": 33,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Algebra/Ring/GeomSum.L171-L203.lean.txt",
+          "head_start_line": 171,
+          "head_end_line": 203,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/2b80752a347ca9b989681c4f9f0d8054ec82ac6c/Mathlib/Algebra/Ring/GeomSum.lean#L171-L203",
+          "declarations_as_written": [
+            {
+              "kind": "lemma",
+              "name_in_source": "pow_mul_eq_pow_mul_add_weighted_sum_of_mul_succ_eq"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

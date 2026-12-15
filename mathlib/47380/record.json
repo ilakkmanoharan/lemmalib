@@ -1,0 +1,136 @@
+{
+  "number": 47380,
+  "title": "feat(Archive/Collatz): prove four-block progression rigidity",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47380",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T02:23:00Z",
+  "closed_at": "2026-12-15T12:21:44Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "b00e50905f5b57f3b437332832c651ac1b2d7ea2",
+  "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+  "commit_shas": [
+    "b00e50905f5b57f3b437332832c651ac1b2d7ea2"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Archive.Collatz.FourBlockProgressions` with Lean 4.37.0-rc2 and checked the original statements. The four declarations report `[propext, Classical.choice, Quot.sound]`.",
+    "AI disclosure. OpenAI Codex ported the source proof to the Archive, wrote the `ThreeAPFree` wrapper and replay audit, ran the Codespaces checks, and drafted this description. The contributor reviewed the proof and supplied the quoted explanation of its scope."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446272108",
+      "head_sha": "b00e50905f5b57f3b437332832c651ac1b2d7ea2",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Archive.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/b00e50905f5b57f3b437332832c651ac1b2d7ea2/Archive.lean",
+      "change": "modified",
+      "added_lines": 1,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive.L4-L4.lean.txt",
+          "head_start_line": 4,
+          "head_end_line": 4,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/b00e50905f5b57f3b437332832c651ac1b2d7ea2/Archive.lean#L4-L4",
+          "declarations_as_written": []
+        }
+      ]
+    },
+    {
+      "source_path": "Archive/Collatz/FourBlockProgressions.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/b00e50905f5b57f3b437332832c651ac1b2d7ea2/Archive/Collatz/FourBlockProgressions.lean",
+      "change": "added",
+      "added_lines": 166,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive/Collatz/FourBlockProgressions.lean",
+          "head_start_line": 1,
+          "head_end_line": 166,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/b00e50905f5b57f3b437332832c651ac1b2d7ea2/Archive/Collatz/FourBlockProgressions.lean#L1-L166",
+          "declarations_as_written": [
+            {
+              "kind": "def",
+              "name_in_source": "shortcut"
+            },
+            {
+              "kind": "def",
+              "name_in_source": "allowed"
+            },
+            {
+              "kind": "def",
+              "name_in_source": "block"
+            },
+            {
+              "kind": "def",
+              "name_in_source": "survives"
+            },
+            {
+              "kind": "def",
+              "name_in_source": "multiplier"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "shortcut_lift"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "iterate_lift"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "block_formula"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "block_values"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "allowed_odd"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "lifted_residues"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "final_gap"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "midpoint_propagates"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "surviving_progression_gap"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "no_infinite_surviving_progression"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "threeAPFree_survives"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

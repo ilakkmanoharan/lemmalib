@@ -1,0 +1,559 @@
+[
+  {
+    "number": 47363,
+    "title": "feat(Logic/Function/Iterate): add orbit entry from well-founded descent",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T22:12:22Z",
+    "closed_at": "2026-12-15T12:21:31Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49405876300",
+        "head_sha": "fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47363/record.json"
+  },
+  {
+    "number": 47365,
+    "title": "feat(Algebra/Ring/GeomSum): express affine recurrences by geometric sums",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47365",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T22:49:32Z",
+    "closed_at": "2026-12-15T12:21:32Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "a8cafc69b1ff294dc83b140695ab9c38fea02f7b",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49412827250",
+        "head_sha": "a8cafc69b1ff294dc83b140695ab9c38fea02f7b",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47365/record.json"
+  },
+  {
+    "number": 47366,
+    "title": "feat(Dynamics/PeriodicPts): prove periodicity from infinitely many finite-set visits",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47366",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T22:49:35Z",
+    "closed_at": "2026-12-15T12:21:33Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49412836520",
+        "head_sha": "1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47366/record.json"
+  },
+  {
+    "number": 47367,
+    "title": "feat(Archive): formalize a finite Collatz parity certificate",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47367",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T22:49:37Z",
+    "closed_at": "2026-12-15T12:21:34Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "ac7258e0764101a02d0e6cb1fae5acbe416df5fd",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49413971838",
+        "head_sha": "ac7258e0764101a02d0e6cb1fae5acbe416df5fd",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47367/record.json"
+  },
+  {
+    "number": 47368,
+    "title": "feat(Archive): reduce a Collatz parity window to a shifted tail hypothesis",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47368",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T22:50:34Z",
+    "closed_at": "2026-12-15T12:21:35Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "6bbe372b07432179c60029d7671dec6b0b9f45df",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49413992348",
+        "head_sha": "6bbe372b07432179c60029d7671dec6b0b9f45df",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47368/record.json"
+  },
+  {
+    "number": 47369,
+    "title": "feat(Archive): formalize the Collatz halving-block endpoint",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47369",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T23:06:19Z",
+    "closed_at": "2026-12-15T12:21:36Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "34eacfece8897366050ac423dd5803bf3e474de5",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415830932",
+        "head_sha": "34eacfece8897366050ac423dd5803bf3e474de5",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47369/record.json"
+  },
+  {
+    "number": 47370,
+    "title": "feat(Dynamics/BirkhoffSum): sum variable iterate step lengths",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47370",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T23:06:22Z",
+    "closed_at": "2026-12-15T12:21:37Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "9d84104eaaaf287f171512852799acd668552067",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415837420",
+        "head_sha": "9d84104eaaaf287f171512852799acd668552067",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47370/record.json"
+  },
+  {
+    "number": 47371,
+    "title": "feat(Dynamics/HittingTime): characterize invariance under delaying the start",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47371",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T23:06:24Z",
+    "closed_at": "2026-12-15T12:21:38Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "f588388f1d03eb371cd68cc64d937679c8a8818a",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415843142",
+        "head_sha": "f588388f1d03eb371cd68cc64d937679c8a8818a",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47371/record.json"
+  },
+  {
+    "number": 47372,
+    "title": "feat(Dynamics): recover initial congruence from orbit residues",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T23:06:27Z",
+    "closed_at": "2026-12-15T12:21:38Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "2714a908b34805f0b3e9acee325564d5e12fafc4",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415853479",
+        "head_sha": "2714a908b34805f0b3e9acee325564d5e12fafc4",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47372/record.json"
+  },
+  {
+    "number": 47373,
+    "title": "feat(Archive): formalize a ternary Collatz cycle and a sharp descent block",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47373",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-14T23:06:29Z",
+    "closed_at": "2026-12-15T12:21:39Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "fbe3d9f70d7969d16584da0ae11c0609982ee6af",
+    "base_sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415859356",
+        "head_sha": "fbe3d9f70d7969d16584da0ae11c0609982ee6af",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47373/record.json"
+  },
+  {
+    "number": 47375,
+    "title": "feat(SimpleGraph/Trails): count incident edge parity along walks",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47375",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T01:43:11Z",
+    "closed_at": "2026-12-15T12:21:40Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "34bacc68e765524e2e16fd140031d755e31ae4d3",
+    "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49440665882",
+        "head_sha": "34bacc68e765524e2e16fd140031d755e31ae4d3",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47375/record.json"
+  },
+  {
+    "number": 47376,
+    "title": "feat(SimpleGraph/Girth): bound common neighbors without four-cycles",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47376",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T01:43:11Z",
+    "closed_at": "2026-12-15T12:21:41Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "35a55e3129b6db785292d930751b4de312b6407d",
+    "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49440667332",
+        "head_sha": "35a55e3129b6db785292d930751b4de312b6407d",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47376/record.json"
+  },
+  {
+    "number": 47377,
+    "title": "feat(Data/Tree/Basic): bound the number of leaves by height",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47377",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T01:43:12Z",
+    "closed_at": "2026-12-15T12:21:42Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "c72814b4dac52ff137bf4e9a63a37ea5aa54390b",
+    "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49440667798",
+        "head_sha": "c72814b4dac52ff137bf4e9a63a37ea5aa54390b",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47377/record.json"
+  },
+  {
+    "number": 47378,
+    "title": "feat(Order/Bounds/Basic): characterize least elements of directed intersections",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47378",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T02:22:50Z",
+    "closed_at": "2026-12-15T12:21:42Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d",
+    "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446249380",
+        "head_sha": "e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47378/record.json"
+  },
+  {
+    "number": 47379,
+    "title": "feat(Archive/Collatz): certify the residue-27 shortcut parity window",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47379",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T02:22:55Z",
+    "closed_at": "2026-12-15T12:21:43Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "c9d68e1a979501700b38b1fddf3c7b6077b9dc7f",
+    "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446259775",
+        "head_sha": "c9d68e1a979501700b38b1fddf3c7b6077b9dc7f",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47379/record.json"
+  },
+  {
+    "number": 47380,
+    "title": "feat(Archive/Collatz): prove four-block progression rigidity",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47380",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T02:23:00Z",
+    "closed_at": "2026-12-15T12:21:44Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "b00e50905f5b57f3b437332832c651ac1b2d7ea2",
+    "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446272108",
+        "head_sha": "b00e50905f5b57f3b437332832c651ac1b2d7ea2",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47380/record.json"
+  },
+  {
+    "number": 47381,
+    "title": "feat(Algebra/Order/Ring/GeomSum): bound a geometric sum by its endpoints",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47381",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T02:23:06Z",
+    "closed_at": "2026-12-15T12:21:45Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "6b8840731b8a7dca26b368b49e193dbcc4060616",
+    "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446288003",
+        "head_sha": "6b8840731b8a7dca26b368b49e193dbcc4060616",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47381/record.json"
+  },
+  {
+    "number": 47393,
+    "title": "feat(Dynamics/PeriodicPts): prove injectivity at nonperiodic orbit points",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47393",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T10:47:44Z",
+    "closed_at": "2026-12-15T12:21:46Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90",
+    "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49522359881",
+        "head_sha": "aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47393/record.json"
+  },
+  {
+    "number": 47394,
+    "title": "feat(Algebra/Ring/GeomSum): expand affine recurrences with varying corrections",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47394",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T10:51:13Z",
+    "closed_at": "2026-12-15T12:21:46Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "2b80752a347ca9b989681c4f9f0d8054ec82ac6c",
+    "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49522978205",
+        "head_sha": "2b80752a347ca9b989681c4f9f0d8054ec82ac6c",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47394/record.json"
+  },
+  {
+    "number": 47395,
+    "title": "feat(Algebra/Order): preserve midpoints under bounded corrections",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47395",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T10:52:23Z",
+    "closed_at": "2026-12-15T12:21:47Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "dbb99becca71a10683bd1075b517797eca1c0ab9",
+    "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49523191695",
+        "head_sha": "dbb99becca71a10683bd1075b517797eca1c0ab9",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47395/record.json"
+  },
+  {
+    "number": 47396,
+    "title": "feat(SimpleGraph/Clique): extract infinite independent subsets",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47396",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T10:57:31Z",
+    "closed_at": "2026-12-15T12:21:48Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "e35c37500f49ac912b91fdf1c218f528bee21150",
+    "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49524100083",
+        "head_sha": "e35c37500f49ac912b91fdf1c218f528bee21150",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47396/record.json"
+  },
+  {
+    "number": 47397,
+    "title": "feat(Order/Nat): bound the final value of a finite descent trace",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47397",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T11:09:15Z",
+    "closed_at": "2026-12-15T12:21:49Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "94b84b299da3d6c95a3f03ae471dcec062b9a9a6",
+    "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49526213702",
+        "head_sha": "94b84b299da3d6c95a3f03ae471dcec062b9a9a6",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47397/record.json"
+  },
+  {
+    "number": 47398,
+    "title": "feat(Archive): formalize the Hilbert octant initial basin",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47398",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T11:38:07Z",
+    "closed_at": "2026-12-15T12:21:50Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "b71ed9ea14e774ee285e04c5d7862104b9a6c192",
+    "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49531262802",
+        "head_sha": "b71ed9ea14e774ee285e04c5d7862104b9a6c192",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47398/record.json"
+  },
+  {
+    "number": 47399,
+    "title": "feat(Archive/Collatz): formalize finite residue plateaus",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47399",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T11:39:16Z",
+    "closed_at": "2026-12-15T12:21:51Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "974b45c749f5bc4875c16d0b47515fd8dbb4d3a8",
+    "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49531460777",
+        "head_sha": "974b45c749f5bc4875c16d0b47515fd8dbb4d3a8",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post PR summary comment",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49531460495/job/152496557742",
+        "head_sha": "974b45c749f5bc4875c16d0b47515fd8dbb4d3a8",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ],
+    "record_path": "47399/record.json"
+  },
+  {
+    "number": 47400,
+    "title": "feat(Analysis/Normed/Group/AddCircle): bound escape under multiplication",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47400",
+    "state": "closed",
+    "merged_at": null,
+    "created_at": "2026-12-15T11:45:06Z",
+    "closed_at": "2026-12-15T12:21:52Z",
+    "head_repository": "ilakkmanoharan/mathlib4",
+    "head_sha": "3eae74e6a928c86b0ca67833afb8512439025c4e",
+    "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+    "upstream_ci": [
+      {
+        "name": "continuous integration (mathlib forks)",
+        "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49532414966",
+        "head_sha": "3eae74e6a928c86b0ca67833afb8512439025c4e",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "record_path": "47400/record.json"
+  }
+]

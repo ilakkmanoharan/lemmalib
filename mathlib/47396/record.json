@@ -1,0 +1,59 @@
+{
+  "number": 47396,
+  "title": "feat(SimpleGraph/Clique): extract infinite independent subsets",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47396",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T10:57:31Z",
+  "closed_at": "2026-12-15T12:21:48Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "e35c37500f49ac912b91fdf1c218f528bee21150",
+  "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+  "commit_shas": [
+    "e35c37500f49ac912b91fdf1c218f528bee21150"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built the edited `SimpleGraph.Clique` module and checked the extracted theorem with warnings treated as errors on Mathlib `bbe0293c6cf7eabb60e77dc00eca90bfa2983483` and Lean 4.37.0-rc2. The theorem reports `[propext, Classical.choice, Quot.sound]`.",
+    "OpenAI Codex searched the existing API, adapted the finite-history proof to arbitrary vertex types, ran the Codespaces checks, and drafted this description."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49524100083",
+      "head_sha": "e35c37500f49ac912b91fdf1c218f528bee21150",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/e35c37500f49ac912b91fdf1c218f528bee21150/Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+      "change": "modified",
+      "added_lines": 45,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Combinatorics/SimpleGraph/Clique.L954-L998.lean.txt",
+          "head_start_line": 954,
+          "head_end_line": 998,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/e35c37500f49ac912b91fdf1c218f528bee21150/Mathlib/Combinatorics/SimpleGraph/Clique.lean#L954-L998",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "exists_infinite_isIndepSet_subset_of_finite_neighborSet"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

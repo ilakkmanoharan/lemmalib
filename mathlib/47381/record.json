@@ -1,0 +1,61 @@
+{
+  "number": 47381,
+  "title": "feat(Algebra/Order/Ring/GeomSum): bound a geometric sum by its endpoints",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47381",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T02:23:06Z",
+  "closed_at": "2026-12-15T12:21:45Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "6b8840731b8a7dca26b368b49e193dbcc4060616",
+  "base_sha": "6111d4cc08ee82f5ff37ea57ea1340cbbdfad446",
+  "commit_shas": [
+    "6b8840731b8a7dca26b368b49e193dbcc4060616"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Algebra.Order.Ring.GeomSum` with Lean 4.37.0-rc2 and checked the rational specialization. The new lemma reports `[propext, Classical.choice, Quot.sound]`.",
+    "AI disclosure. OpenAI Codex inspected the geometric-sum API, wrote the general Lean proof and replay audit, ran the Codespaces checks, and drafted this description. The contributor reviewed the proof and supplied the quoted explanation."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446288003",
+      "head_sha": "6b8840731b8a7dca26b368b49e193dbcc4060616",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Algebra/Order/Ring/GeomSum.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/6b8840731b8a7dca26b368b49e193dbcc4060616/Mathlib/Algebra/Order/Ring/GeomSum.lean",
+      "change": "modified",
+      "added_lines": 32,
+      "deleted_lines": 1,
+      "deleted_base_line_numbers": [
+        98
+      ],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Algebra/Order/Ring/GeomSum.L98-L129.lean.txt",
+          "head_start_line": 98,
+          "head_end_line": 129,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/6b8840731b8a7dca26b368b49e193dbcc4060616/Mathlib/Algebra/Order/Ring/GeomSum.lean#L98-L129",
+          "declarations_as_written": [
+            {
+              "kind": "lemma",
+              "name_in_source": "two_mul_geom_sum_le"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

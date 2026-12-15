@@ -1,0 +1,59 @@
+{
+  "number": 47397,
+  "title": "feat(Order/Nat): bound the final value of a finite descent trace",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47397",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T11:09:15Z",
+  "closed_at": "2026-12-15T12:21:49Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "94b84b299da3d6c95a3f03ae471dcec062b9a9a6",
+  "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+  "commit_shas": [
+    "94b84b299da3d6c95a3f03ae471dcec062b9a9a6"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built the modified `Mathlib.Order.Nat` module and checked the exact specialization importing that module, with warnings treated as errors, on Mathlib `bbe0293c6cf7eabb60e77dc00eca90bfa2983483` and Lean 4.37.0-rc2. Both declarations report `[propext, Classical.choice, Quot.sound]`.",
+    "OpenAI Codex searched the existing API, wrote the generic proof and its replay, ran the Codespaces checks, and drafted this description."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49526213702",
+      "head_sha": "94b84b299da3d6c95a3f03ae471dcec062b9a9a6",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Order/Nat.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/94b84b299da3d6c95a3f03ae471dcec062b9a9a6/Mathlib/Order/Nat.lean",
+      "change": "modified",
+      "added_lines": 18,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Order/Nat.L44-L61.lean.txt",
+          "head_start_line": 44,
+          "head_end_line": 61,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/94b84b299da3d6c95a3f03ae471dcec062b9a9a6/Mathlib/Order/Nat.lean#L44-L61",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "exists_le_in_final_window_of_bounded_descent"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "number": 47399,
+  "title": "feat(Archive/Collatz): formalize finite residue plateaus",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47399",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T11:39:16Z",
+  "closed_at": "2026-12-15T12:21:51Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "974b45c749f5bc4875c16d0b47515fd8dbb4d3a8",
+  "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+  "commit_shas": [
+    "974b45c749f5bc4875c16d0b47515fd8dbb4d3a8"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built the new Archive module and replayed the exact original recurrence presentation by importing it on Mathlib `bbe0293c6cf7eabb60e77dc00eca90bfa2983483` with Lean 4.37.0-rc2 and warnings treated as errors. The three Archive declarations and the replay report `[propext, Classical.choice, Quot.sound]`."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49531460777",
+      "head_sha": "974b45c749f5bc4875c16d0b47515fd8dbb4d3a8",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post PR summary comment",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49531460495/job/152496557742",
+      "head_sha": "974b45c749f5bc4875c16d0b47515fd8dbb4d3a8",
+      "status": "completed",
+      "conclusion": "failure"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Archive.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/974b45c749f5bc4875c16d0b47515fd8dbb4d3a8/Archive.lean",
+      "change": "modified",
+      "added_lines": 1,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive.L4-L4.lean.txt",
+          "head_start_line": 4,
+          "head_end_line": 4,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/974b45c749f5bc4875c16d0b47515fd8dbb4d3a8/Archive.lean#L4-L4",
+          "declarations_as_written": []
+        }
+      ]
+    },
+    {
+      "source_path": "Archive/Collatz/ResiduePlateaus.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/974b45c749f5bc4875c16d0b47515fd8dbb4d3a8/Archive/Collatz/ResiduePlateaus.lean",
+      "change": "added",
+      "added_lines": 119,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive/Collatz/ResiduePlateaus.lean",
+          "head_start_line": 1,
+          "head_end_line": 119,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/974b45c749f5bc4875c16d0b47515fd8dbb4d3a8/Archive/Collatz/ResiduePlateaus.lean#L1-L119",
+          "declarations_as_written": [
+            {
+              "kind": "def",
+              "name_in_source": "shortcut"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "iterate_all_odd"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "le_pow_mul_iterate"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "all_odd_no_descent"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "even_depth_power_gap"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "plateau_no_descent"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "plateau_representative"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "plateau_survives"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

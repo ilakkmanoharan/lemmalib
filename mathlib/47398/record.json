@@ -1,0 +1,112 @@
+{
+  "number": 47398,
+  "title": "feat(Archive): formalize the Hilbert octant initial basin",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47398",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T11:38:07Z",
+  "closed_at": "2026-12-15T12:21:50Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "b71ed9ea14e774ee285e04c5d7862104b9a6c192",
+  "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+  "commit_shas": [
+    "b71ed9ea14e774ee285e04c5d7862104b9a6c192"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces compiled the exact module with warnings treated as errors on Mathlib bbe0293c6cf7eabb60e77dc00eca90bfa2983483 and Lean 4.37.0-rc2. A separate importing file checked the exported basin theorem and reports propext, Classical.choice, and Quot.sound.",
+    "🤖 OpenAI Codex translated the published argument into Lean, adapted it for the Archive, ran the Codespaces verification, and drafted this description. Ilakkuvaselvi Manoharan confirmed she understands the submitted proofs and can explain them."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49531262802",
+      "head_sha": "b71ed9ea14e774ee285e04c5d7862104b9a6c192",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Archive.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/b71ed9ea14e774ee285e04c5d7862104b9a6c192/Archive.lean",
+      "change": "modified",
+      "added_lines": 1,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive.L12-L12.lean.txt",
+          "head_start_line": 12,
+          "head_end_line": 12,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/b71ed9ea14e774ee285e04c5d7862104b9a6c192/Archive.lean#L12-L12",
+          "declarations_as_written": []
+        }
+      ]
+    },
+    {
+      "source_path": "Archive/HilbertOctant.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/b71ed9ea14e774ee285e04c5d7862104b9a6c192/Archive/HilbertOctant.lean",
+      "change": "added",
+      "added_lines": 158,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Archive/HilbertOctant.lean",
+          "head_start_line": 1,
+          "head_end_line": 158,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/b71ed9ea14e774ee285e04c5d7862104b9a6c192/Archive/HilbertOctant.lean#L1-L158",
+          "declarations_as_written": [
+            {
+              "kind": "def",
+              "name_in_source": "step"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "step_pos"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "iterate_pos"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "factor_eight"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "growth"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "nine_pow_mul_mod"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "return_step"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "power_gap"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "descent"
+            },
+            {
+              "kind": "theorem",
+              "name_in_source": "exists_iterate_mem_cycle_of_lt"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

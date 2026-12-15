@@ -1,0 +1,59 @@
+{
+  "number": 47393,
+  "title": "feat(Dynamics/PeriodicPts): prove injectivity at nonperiodic orbit points",
+  "url": "https://github.com/leanprover-community/mathlib4/pull/47393",
+  "credit": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "state": "closed",
+  "merged_at": null,
+  "created_at": "2026-12-15T10:47:44Z",
+  "closed_at": "2026-12-15T12:21:46Z",
+  "head_repository": "ilakkmanoharan/mathlib4",
+  "head_sha": "aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90",
+  "base_sha": "bbe0293c6cf7eabb60e77dc00eca90bfa2983483",
+  "commit_shas": [
+    "aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90"
+  ],
+  "description_path": "description.md",
+  "reported_lean_checks": [
+    "GitHub Codespaces built `Mathlib.Dynamics.PeriodicPts.Defs` and checked both applications with warnings treated as errors on Mathlib `28abb374316851c5ad0d846fde4dd78a8d818faf` and Lean 4.37.0-rc2. The new library lemma reports `[propext]`.",
+    "OpenAI Codex inspected the library API, wrote the Lean extraction and replay audit, ran the Codespaces checks, and drafted this description. The contributor confirmed she understands the proof and can explain it."
+  ],
+  "upstream_ci": [
+    {
+      "name": "continuous integration (mathlib forks)",
+      "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49522359881",
+      "head_sha": "aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "files": [
+    {
+      "source_path": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+      "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90/Mathlib/Dynamics/PeriodicPts/Defs.lean",
+      "change": "modified",
+      "added_lines": 12,
+      "deleted_lines": 0,
+      "deleted_base_line_numbers": [],
+      "contributions": [
+        {
+          "archive_path": "contributions/Mathlib/Dynamics/PeriodicPts/Defs.L210-L221.lean.txt",
+          "head_start_line": 210,
+          "head_end_line": 221,
+          "source_url": "https://github.com/ilakkmanoharan/mathlib4/blob/aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90/Mathlib/Dynamics/PeriodicPts/Defs.lean#L210-L221",
+          "declarations_as_written": [
+            {
+              "kind": "theorem",
+              "name_in_source": "iterate_injOn_notMem_periodicPts"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

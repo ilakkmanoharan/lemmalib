@@ -1,0 +1,7 @@
+For three starts in an arithmetic progression that survive `B ≥ 1` aligned shortcut blocks, the gap is divisible by `4 * 32^(B-1)`. The starts surviving every depth form a `ThreeAPFree` set. In the contributor's scope review, the obstruction is to “three seeds that all survive forever and form an arithmetic progression with a positive gap.” The universal escape conjecture for individual starts remains open. [Four-Block Progression Rigidity for Collatz](https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity) · [The 15-block minimum](https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum) · [Original Left to Solve PR #277424](https://github.com/lefttosolve2/open-math-agents/pull/277424) · [Open escape proposal](https://github.com/lefttosolve2/open-math-agents/pull/291923)
+
+Ilakkuvaselvi Manoharan · Independent Researcher, Naperville, Illinois, USA · [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416)
+
+GitHub Codespaces built `Archive.Collatz.FourBlockProgressions` with Lean 4.37.0-rc2 and checked the original statements. The four declarations report `[propext, Classical.choice, Quot.sound]`.
+
+AI disclosure. OpenAI Codex ported the source proof to the Archive, wrote the `ThreeAPFree` wrapper and replay audit, ran the Codespaces checks, and drafted this description. The contributor reviewed the proof and supplied the quoted explanation of its scope.
