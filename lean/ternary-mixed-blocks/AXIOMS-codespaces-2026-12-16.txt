@@ -1,0 +1,23 @@
+'Papers.manoharan_ternary_mixed_block_descent.prefix_affine' depends on axioms: [propext, Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.affine_of_realizes' depends on axioms: [propext, Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.endpoint_of_realizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.realizes_iff_dvd' depends on axioms: [propext, Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.existsUnique_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.eq_of_common_residue' depends on axioms: [propext]
+'Papers.manoharan_ternary_mixed_block_descent.three_expansions_descend_of_eighteen' depends on axioms: [propext,
+ Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.three_expansions_descend_iff' depends on axioms: [propext, Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.three_expansions_exception' does not depend on any axioms
+'Papers.manoharan_ternary_mixed_block_descent.three_expansion_rows_verified' depends on axioms: [propext, Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.three_expansion_rows_cover' depends on axioms: [propext]
+'Papers.manoharan_ternary_mixed_block_descent.three_expansion_endpoint_lift' depends on axioms: [propext, Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.shorter_block_descends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.manoharan_ternary_mixed_block_descent.longer_block_increases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

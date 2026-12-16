@@ -6,6 +6,7 @@ The catalogue contains 91 work records identified in the author profile, researc
 Venue links may refer to the article, a particular version, a partial Lean formalization, or a related submission.
 The online records give the scope and review status for each version.
 
+DOI links to a different registered title appear as related records. The catalogue stores the DataCite title and metadata URL.
 | Concept | Work records |
 | --- | ---: |
 | [Beal](beal.md) | 3 |

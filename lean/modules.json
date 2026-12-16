@@ -49,7 +49,9 @@
         ]
       }
     ],
-    "evidence_files": []
+    "evidence_files": [
+      "beal-normalization/AXIOMS-codespaces-2026-12-16.txt"
+    ]
   },
   {
     "package": "collatz-analytic",
@@ -113,6 +115,7 @@
       }
     ],
     "evidence_files": [
+      "collatz-finite-parity/AXIOMS-codespaces-2026-12-16.txt",
       "collatz-finite-parity/AXIOMS.txt"
     ]
   },
@@ -864,6 +867,7 @@
       }
     ],
     "evidence_files": [
+      "ternary-mixed-blocks/AXIOMS-codespaces-2026-12-16.txt",
       "ternary-mixed-blocks/AXIOMS.txt"
     ]
   },

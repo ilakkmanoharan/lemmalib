@@ -126,8 +126,13 @@
           "href": "https://ilakk-manoharan.vercel.app/books/collatz-and-the-shape-of-a-loop.html#appendix-paper-versions"
         },
         {
-          "label": "Zenodo edition DOI",
-          "href": "https://doi.org/10.5281/zenodo.25169667"
+          "label": "Related Zenodo record · Analytic Collatz Reductions and Finite Descent Certificates",
+          "href": "https://doi.org/10.5281/zenodo.25169667",
+          "checked_on": "2026-12-16",
+          "registered_title": "Analytic Collatz Reductions and Finite Descent Certificates",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25169667",
+          "current_doi_status": "registered_to_related_work",
+          "relation": "related"
         }
       ],
       "id": "collatz-and-the-shape-of-a-loop"
@@ -136,7 +141,8 @@
   "data_notes": [
     "The catalogue merges exact titles and explicitly linked SciLayer identities across sources. Other authored SciLayer works are supplemental bibliography.",
     "SciLayer dates and article status come from the author profile. CCC catalogue status reflects the public listing. An alphaXiv or Zenodo cross-link records the landing page cited by a public source or release record. Historical checks, current HTTP checks, and confirmed publication are reported separately. This does not infer peer review, independent Lean verification, or solution of a conjecture.",
-    "URLs under the explicitly private LemmaPilot repositories are tagged. Public records also include source, proof, and pull-request links when available."
+    "URLs under the explicitly private LemmaPilot repositories are tagged. Public records also include source, proof, and pull-request links when available.",
+    "DataCite titles checked December 16, 2026 distinguish a work’s own DOI from DOI links to related works. The archived ternary DOI 10.5281/zenodo.25213506 did not resolve in the current registry check."
   ],
   "papers": [
     {
@@ -182,7 +188,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25206091",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "A Lean-Checked Modulo-16 Reduction for the Fourth-Power Branch of Beal's Conjecture",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25206091",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "Exact Lean source",
@@ -313,7 +323,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25076482",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Local Residue Certificates for Mixed Beal Signatures",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25076482",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv",
@@ -459,7 +473,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25076495",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Primitive Normalization and Branch Interfaces for the Beal Conjecture",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25076495",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv",
@@ -577,7 +595,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25135110",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Formal Reductions for Strong Birch–Swinnerton–Dyer over the Rationals",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25135110",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "Pinned BSD module",
@@ -788,10 +810,10 @@
           ]
         },
         {
-          "label": "Twelve Fractal-Inspired Collatz-Type Maps",
+          "label": "Related Zenodo record · Twelve Fractal-Inspired Collatz-Type Maps",
           "href": "https://doi.org/10.5281/zenodo.25028717",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
           ],
@@ -799,7 +821,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25028717",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Twelve Fractal-Inspired Collatz-Type Maps",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25028717",
+          "current_doi_status": "registered_to_related_work"
         },
         {
           "label": "alphaXiv link in the paper version register",
@@ -1242,7 +1268,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25213317",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "A Formal Certificate Architecture for Residue-Affine Descent",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25213317",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv AI Track",
@@ -2308,7 +2338,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25206084",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "A Shorter Lean Proof of Syracuse Inverse-Word Source Injection",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25206084",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "Collatz Conjecture Challenge",
@@ -2487,7 +2521,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25213277",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25213277",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv AI Track",
@@ -3635,10 +3673,10 @@
           ]
         },
         {
-          "label": "Version DOI",
+          "label": "Related Zenodo record · Finite Wave Damping and Parity Certificates for Collatz",
           "href": "https://doi.org/10.5281/zenodo.25139702",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
           ],
@@ -3646,16 +3684,24 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25139702",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Finite Wave Damping and Parity Certificates for Collatz",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25139702",
+          "current_doi_status": "registered_to_related_work"
         },
         {
-          "label": "Version DOI",
+          "label": "Related Zenodo record · Finite parity-witness counts and a pointwise restriction for Collatz",
           "href": "https://doi.org/10.5281/zenodo.25166722",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
-          ]
+          ],
+          "checked_on": "2026-12-16",
+          "registered_title": "Finite parity-witness counts and a pointwise restriction for Collatz",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25166722",
+          "current_doi_status": "registered_to_related_work"
         },
         {
           "label": "Zenodo version DOI",
@@ -3664,7 +3710,11 @@
           "relation": "record_or_evidence",
           "observed_in": [
             "scilayer-article"
-          ]
+          ],
+          "checked_on": "2026-12-16",
+          "registered_title": "Analytic Collatz Reductions and Finite Descent Certificates",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25169667",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "CCC catalogue entry",
@@ -3825,15 +3875,6 @@
           ]
         },
         {
-          "label": "lefttosolve2/open-math-agents #288015",
-          "href": "https://github.com/lefttosolve2/open-math-agents/pull/288015",
-          "kind": "pull_request",
-          "relation": "paper_cited_by_pr",
-          "observed_in": [
-            "pull-request-inventory"
-          ]
-        },
-        {
           "label": "lefttosolve2/open-math-agents #291503",
           "href": "https://github.com/lefttosolve2/open-math-agents/pull/291503",
           "kind": "pull_request",
@@ -3969,7 +4010,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25213063",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25213063",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv AI Track",
@@ -4725,10 +4770,10 @@
           ]
         },
         {
-          "label": "Zenodo version 1",
+          "label": "Related Zenodo record · From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum",
           "href": "https://doi.org/10.5281/zenodo.25134404",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
           ],
@@ -4736,7 +4781,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25134404",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25134404",
+          "current_doi_status": "registered_to_related_work"
         },
         {
           "label": "Zenodo version 1 DOI",
@@ -4753,7 +4802,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25139713",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Arithmetic Progression Rigidity for Four Expanding Collatz Blocks",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25139713",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "pinned Lean source",
@@ -4906,7 +4959,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25014267",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25014267",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv link in the paper version register",
@@ -5142,7 +5199,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25134557",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Collatz Geometry, Parity, and Descent",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25134557",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv",
@@ -5378,10 +5439,10 @@
           ]
         },
         {
-          "label": "Zenodo DOI",
+          "label": "Related Zenodo record · Collatz Curvature and the Ternary Seven-Cycle Conjecture",
           "href": "https://doi.org/10.5281/zenodo.25014267",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
           ],
@@ -5389,13 +5450,17 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25014267",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25014267",
+          "current_doi_status": "registered_to_related_work"
         },
         {
-          "label": "Zenodo DOI",
+          "label": "Related Zenodo record · Seven Fractal-Inspired Collatz Maps",
           "href": "https://doi.org/10.5281/zenodo.25025064",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
           ],
@@ -5403,7 +5468,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25025064",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Seven Fractal-Inspired Collatz Maps",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25025064",
+          "current_doi_status": "registered_to_related_work"
         },
         {
           "label": "Zenodo archive and DOI",
@@ -5422,7 +5491,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25025763",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25025763",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv link in the paper version register",
@@ -5671,7 +5744,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25142251",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25142251",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "CCC catalogue entry",
@@ -5856,7 +5933,7 @@
           ]
         },
         {
-          "label": "Zenodo DOI",
+          "label": "Historical Zenodo record (current DOI unresolved)",
           "href": "https://doi.org/10.5281/zenodo.25213506",
           "kind": "zenodo",
           "relation": "record_or_evidence",
@@ -5866,10 +5943,12 @@
           ],
           "landing_page_check": {
             "status": "http-404"
-          }
+          },
+          "checked_on": "2026-12-16",
+          "current_doi_status": "unresolved"
         },
         {
-          "label": "Direct Zenodo version 1 record",
+          "label": "Historical Zenodo record (current DOI unresolved)",
           "href": "https://zenodo.org/records/25213506",
           "kind": "zenodo",
           "relation": "record_or_evidence",
@@ -5881,7 +5960,9 @@
             "version": 1,
             "doi": "10.5281/zenodo.25213506",
             "doi_resolution": "doi.org returned HTTP 404 on 2026-12-16"
-          }
+          },
+          "checked_on": "2026-12-16",
+          "current_doi_status": "unresolved"
         },
         {
           "label": "alphaXiv AI Track",
@@ -6653,7 +6734,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25206066",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25206066",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "Collatz Conjecture Challenge",
@@ -7257,7 +7342,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25134345",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25134345",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv",
@@ -8007,7 +8096,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25266004",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Finite Parity Words and Exact Descent Tests for Shortcut Collatz",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25266004",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "Public Zenodo record",
@@ -8022,7 +8115,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25266004",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Finite Parity Words and Exact Descent Tests for Shortcut Collatz",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25266004",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv AI Track",
@@ -8317,7 +8414,11 @@
           "relation": "record_or_evidence",
           "observed_in": [
             "scilayer-article"
-          ]
+          ],
+          "checked_on": "2026-12-16",
+          "registered_title": "Finite parity-witness counts and a pointwise restriction for Collatz",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25166722",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "CCC catalogue entry",
@@ -8571,7 +8672,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25139702",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Finite Wave Damping and Parity Certificates for Collatz",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25139702",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "CCC catalogue entry",
@@ -8793,7 +8898,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25213304",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25213304",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv AI Track",
@@ -9493,7 +9602,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25134404",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25134404",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv",
@@ -9695,7 +9808,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25142260",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25142260",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "CCC catalogue entry",
@@ -9930,7 +10047,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25213328",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25213328",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv AI Track",
@@ -10901,10 +11022,10 @@
           ]
         },
         {
-          "label": "Zenodo DOI",
+          "label": "Related Zenodo record · Collatz Curvature and the Ternary Seven-Cycle Conjecture",
           "href": "https://doi.org/10.5281/zenodo.25014267",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
           ],
@@ -10912,7 +11033,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25014267",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25014267",
+          "current_doi_status": "registered_to_related_work"
         },
         {
           "label": "Zenodo archive and DOI",
@@ -10930,16 +11055,24 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25025064",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Seven Fractal-Inspired Collatz Maps",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25025064",
+          "current_doi_status": "registered_title_matches"
         },
         {
-          "label": "Zenodo record 19005058",
+          "label": "Related Zenodo record · Collatz type cycles database",
           "href": "https://zenodo.org/records/19005058",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
-          ]
+          ],
+          "checked_on": "2026-12-16",
+          "registered_title": "Collatz type cycles database",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.19005058",
+          "current_doi_status": "registered_to_related_work"
         },
         {
           "label": "alphaXiv link in the paper version register",
@@ -11165,7 +11298,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25213279",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25213279",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv AI Track",
@@ -12691,16 +12828,24 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25143332",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25143332",
+          "current_doi_status": "registered_title_matches"
         },
         {
-          "label": "Analytic Collatz reductions · Zenodo DOI",
+          "label": "Related Zenodo record · Analytic Collatz Reductions and Finite Descent Certificates",
           "href": "https://doi.org/10.5281/zenodo.25169667",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
-          ]
+          ],
+          "checked_on": "2026-12-16",
+          "registered_title": "Analytic Collatz Reductions and Finite Descent Certificates",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25169667",
+          "current_doi_status": "registered_to_related_work"
         },
         {
           "label": "Version 1 alphaXiv AI Track",
@@ -14779,10 +14924,10 @@
           ]
         },
         {
-          "label": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+          "label": "Related Zenodo record · Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
           "href": "https://doi.org/10.5281/zenodo.25025763",
           "kind": "zenodo",
-          "relation": "record_or_evidence",
+          "relation": "related",
           "observed_in": [
             "scilayer-article"
           ],
@@ -14790,7 +14935,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25025763",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25025763",
+          "current_doi_status": "registered_to_related_work"
         },
         {
           "label": "Zenodo archive and DOI",
@@ -14809,7 +14958,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25027285",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25027285",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv link in the paper version register",
@@ -15003,7 +15156,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25028717",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Twelve Fractal-Inspired Collatz-Type Maps",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25028717",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "URL",
@@ -15017,7 +15174,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25028717",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "Twelve Fractal-Inspired Collatz-Type Maps",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25028717",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv link in the paper version register",
@@ -15185,6 +15346,15 @@
           "relation": "related",
           "observed_in": [
             "scilayer-article"
+          ]
+        },
+        {
+          "label": "lefttosolve2/open-math-agents #257417",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/257417",
+          "kind": "pull_request",
+          "relation": "paper_cited_by_pr",
+          "observed_in": [
+            "pull-request-inventory"
           ]
         }
       ],
@@ -15377,7 +15547,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25015176",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "LemmaPilot: Evolving Interfaces for Composable Proof Pieces",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25015176",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "alphaXiv",
@@ -15663,7 +15837,11 @@
             "status": "http-200",
             "final_url": "https://zenodo.org/records/25206150",
             "author_in_document": true
-          }
+          },
+          "checked_on": "2026-12-16",
+          "registered_title": "The Squarefree Members of OEIS A374464",
+          "registration_metadata": "https://api.datacite.org/dois/10.5281/zenodo.25206150",
+          "current_doi_status": "registered_title_matches"
         },
         {
           "label": "Pinned classification proof",
