@@ -1,6 +1,6 @@
 # Release verification
 
-GitHub Codespaces replayed all 11 packages on December 16, 2026. The [module inventory](modules.json) identifies 79 Lean source files by SHA-256 and lists their toolchains. The [package provenance](package-inventory.json) connects the exact source to the original papers and filings.
+GitHub Codespaces replayed all 11 packages on December 16, 2026. The [original module inventory](https://github.com/ilakkmanoharan/lemmalib/blob/4a67367ec79a6e82581c59f3a0f2cc7c241a4e2a/lean/modules.json) identifies 79 Lean source files by SHA-256 and lists their toolchains. The [package provenance](package-inventory.json) connects the exact source to the original papers and filings.
 
 | Package | Fresh Codespaces check |
 | --- | --- |

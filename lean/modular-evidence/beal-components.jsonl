@@ -1,0 +1,77 @@
+LEAN_AUDIT	{"name": "BealResearch.Admissible", "axioms": ["propext"], "baseline_declaration": "BealResearch.Admissible"}
+LEAN_AUDIT	{"name": "BealResearch.admissible_gt_two", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.admissible_gt_two"}
+LEAN_AUDIT	{"name": "BealResearch.exists_admissible_dvd", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.exists_admissible_dvd"}
+LEAN_AUDIT	{"name": "BealResearch.common_exponent_shadow", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.common_exponent_shadow"}
+LEAN_AUDIT	{"name": "BealResearch.prime_dvd_all_of_dvd_left_pair", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.prime_dvd_all_of_dvd_left_pair"}
+LEAN_AUDIT	{"name": "BealResearch.prime_dvd_all_of_dvd_outer_pair", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.prime_dvd_all_of_dvd_outer_pair"}
+LEAN_AUDIT	{"name": "BealResearch.power_shadow", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.power_shadow"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.positive_finset_gcd", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "BealResearch.common_prime_iff_gcd_gt_one", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.common_prime_iff_gcd_gt_one"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.coprime_of_no_shared_prime", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "BealResearch.pairwise_of_primitive_power_sum", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.pairwise_of_primitive_power_sum"}
+LEAN_AUDIT	{"name": "BealResearch.NormalizedBeal", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.NormalizedBeal"}
+LEAN_AUDIT	{"name": "BealResearch.normalized_beal_iff", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.normalized_beal_iff"}
+LEAN_AUDIT	{"name": "BealResearch.NormalizedPrimitiveExclusion", "axioms": ["propext"], "baseline_declaration": "BealResearch.NormalizedPrimitiveExclusion"}
+LEAN_AUDIT	{"name": "BealResearch.primitive_exclusion_iff_beal", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.primitive_exclusion_iff_beal"}
+LEAN_AUDIT	{"name": "BealResearch.NoPrimitiveCounterexample", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.NoPrimitiveCounterexample"}
+LEAN_AUDIT	{"name": "BealResearch.beal_of_signature_branches", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.beal_of_signature_branches"}
+LEAN_AUDIT	{"name": "BealResearch.fourth_power_pair_of_four_two", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.fourth_power_pair_of_four_two"}
+LEAN_AUDIT	{"name": "BealResearch.square_progression_of_darmon_merel", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.square_progression_of_darmon_merel"}
+LEAN_AUDIT	{"name": "BealResearch.absorb_two_power_coefficient", "axioms": ["propext"], "baseline_declaration": "BealResearch.absorb_two_power_coefficient"}
+LEAN_AUDIT	{"name": "BealResearch.SignedExclusion", "axioms": [], "baseline_declaration": "BealResearch.SignedExclusion"}
+LEAN_AUDIT	{"name": "BealResearch.SignedQuarticExclusion", "axioms": [], "baseline_declaration": "BealResearch.SignedQuarticExclusion"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.int_odd_power_neg", "axioms": ["propext"]}
+LEAN_AUDIT	{"name": "BealResearch.Internal.cast_power_sum", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.positive_placements_of_signed", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.positive_placements_of_signed"}
+LEAN_AUDIT	{"name": "BealResearch.quartic_placements_of_signed", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.quartic_placements_of_signed"}
+LEAN_AUDIT	{"name": "BealResearch.fourth_right_of_equal_power_square", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.fourth_right_of_equal_power_square"}
+LEAN_AUDIT	{"name": "BealResearch.fourth_left_of_equal_power_square", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.fourth_left_of_equal_power_square"}
+LEAN_AUDIT	{"name": "BealResearch.all_bases_gt_one_of_catalan", "axioms": ["Classical.choice", "Quot.sound", "propext"], "baseline_declaration": "BealResearch.all_bases_gt_one_of_catalan"}
+LEAN_AUDIT	{"name": "BealResearch.primitive_residues_every_modulus", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.primitive_residues_every_modulus"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.residue_sum", "axioms": ["propext"]}
+LEAN_AUDIT	{"name": "BealResearch.Internal.no_sum31_cubic_quintic", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.signature_3_5_11_mod31", "axioms": ["propext"], "baseline_declaration": "BealResearch.signature_3_5_11_mod31"}
+LEAN_AUDIT	{"name": "BealResearch.signature_3_5_4_mod31", "axioms": ["propext"], "baseline_declaration": "BealResearch.signature_3_5_4_mod31"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.no_sum67_cubic_eleventh", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.signature_3_11_5_mod67", "axioms": ["propext"], "baseline_declaration": "BealResearch.signature_3_11_5_mod67"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.nonzero_residue_of_coprime", "axioms": ["Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "BealResearch.Internal.zero_sum31_cubic_quintic", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.signature_3_5_11_cubic_residue_of_mod31_zero", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.signature_3_5_11_cubic_residue_of_mod31_zero"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.zero_sum31_quintic_eleventh", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.signature_5_11_3_quintic_residue_of_mod31_zero", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.signature_5_11_3_quintic_residue_of_mod31_zero"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.fourth_mod16_table", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.fourth_mod16", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.fourth_mod16"}
+LEAN_AUDIT	{"name": "BealResearch.high_even_base_power_mod16", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.high_even_base_power_mod16"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.odd_exponent_residue_table", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.odd_base_power_period_mod16", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.odd_base_power_period_mod16"}
+LEAN_AUDIT	{"name": "BealResearch.odd_power_reflects_square_one_mod16", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.odd_power_reflects_square_one_mod16"}
+LEAN_AUDIT	{"name": "BealResearch.odd_power_reflects_unit_sign_mod16", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.odd_power_reflects_unit_sign_mod16"}
+LEAN_AUDIT	{"name": "BealResearch.fourth_right_odd_base_mod16_of_left_even", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.fourth_right_odd_base_mod16_of_left_even"}
+LEAN_AUDIT	{"name": "BealResearch.fourth_left_odd_base_mod16_of_right_even", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.fourth_left_odd_base_mod16_of_right_even"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.cubic_table_mod16", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.cubic_mod16_of_two_mod_four", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.cubic_mod16_of_two_mod_four"}
+LEAN_AUDIT	{"name": "BealResearch.mixed_fourth_cubic_mod16_of_two_mod_four", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.mixed_fourth_cubic_mod16_of_two_mod_four"}
+LEAN_AUDIT	{"name": "BealResearch.Internal.odd_pair_mod16_table", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.mixed_fourth_mod16_of_even_fourth_base", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "BealResearch.mixed_fourth_mod16_of_even_fourth_base"}
+LEAN_AUDIT	{"name": "BealResearch.HasPrimitiveUnitResidueWitness", "axioms": [], "baseline_declaration": "BealResearch.HasPrimitiveUnitResidueWitness"}
+LEAN_AUDIT	{"name": "BealResearch.signature_3_5_11_all_placements_pass_combined_sieve", "axioms": [], "baseline_declaration": "BealResearch.signature_3_5_11_all_placements_pass_combined_sieve"}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1.H1", "axioms": ["propext"]}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.cubic_even_table", "axioms": ["propext"]}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.cubic_even_mod16", "axioms": ["Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.odd_summand_residue", "axioms": ["Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.odd_pair_mod16_table", "axioms": ["propext"]}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.even_fourth_base_residue", "axioms": ["Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H1", "axioms": ["propext"], "baseline_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H1"}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H2", "axioms": ["propext"], "baseline_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H2"}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H3", "axioms": ["propext"], "baseline_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H3"}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.main", "axioms": ["Quot.sound", "propext"], "baseline_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.main"}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H2", "axioms": ["propext"]}
+LEAN_AUDIT	{"name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H3", "axioms": ["propext"]}
+LEAN_AUDIT	{"name": "BealResearch.RepeatedSignatureExclusion", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "BealResearch.DistinctFourthSignatureExclusion", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "BealResearch.DistinctOddPrimeSignatureExclusion", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "BealResearch.beal_of_named_branches", "axioms": ["Classical.choice", "Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "BealResearch.QuarticResidues.zero_quartic_residues_mod_5", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.QuarticResidues.registered_mod_5_exclusion", "axioms": ["Quot.sound", "propext"]}
+LEAN_AUDIT	{"name": "BealResearch.QuarticResidues.zero_quartic_residues_mod_13", "axioms": []}
+LEAN_AUDIT	{"name": "BealResearch.QuarticResidues.registered_mod_13_exclusion", "axioms": ["Quot.sound", "propext"]}

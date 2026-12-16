@@ -1,0 +1,12 @@
+import CollatzArchive.ResiduePlateaus.Shortcut
+import CollatzArchive.ResiduePlateaus.Multiplier
+import CollatzArchive.ResiduePlateaus.Value
+import CollatzArchive.ResiduePlateaus.Coefficient
+import CollatzArchive.ResiduePlateaus.AllOdd
+import CollatzArchive.ResiduePlateaus.ValueAdd
+import CollatzArchive.ResiduePlateaus.LowerAfterSteps
+import CollatzArchive.ResiduePlateaus.AllOddNoDescent
+import CollatzArchive.ResiduePlateaus.EvenDepthPowerGap
+import CollatzArchive.ResiduePlateaus.PlateauNoDescent
+import CollatzArchive.ResiduePlateaus.PlateauRepresentative
+import CollatzArchive.ResiduePlateaus.PlateauSurvives

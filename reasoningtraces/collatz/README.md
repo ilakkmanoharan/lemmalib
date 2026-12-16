@@ -1,5 +1,7 @@
 # Classical Collatz dependencies
 
+[Modular source, papers, PRs, and dependencies](../modular/)
+
 Research contributions by **Ilakkuvaselvi Manoharan**, Independent Researcher, Naperville, Illinois, USA. [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416)
 
 The library's root is the ordinary Collatz conjecture. Every positive seed must reach 1 under the map that halves an even input and sends an odd input to `3n + 1`. Shortcut and odd-only results carry separate clocks. The root remains unresolved in LemmaLib. [Registered target](https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture) · [Pinned statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CollatzConjecture.lean)

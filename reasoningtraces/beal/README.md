@@ -1,5 +1,7 @@
 # Beal dependencies
 
+[Modular source, papers, PRs, and dependencies](../modular/)
+
 Research contributions by **Ilakkuvaselvi Manoharan**, Independent Researcher, Naperville, Illinois, USA. [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416)
 
 The library's root requires a common prime divisor of positive bases `a`, `b`, `c` whenever `a^x + b^y = c^z` with `x`, `y`, `z > 2`. The root remains unresolved within LemmaLib. The registry ID is `BealConjecture.beal_conjecture`. The pinned upstream Lean proposition is `BealConjecture.bealConjecture`. [Registered target](https://lefttosolve.com/p/BealConjecture.beal_conjecture) · [Pinned Formal Conjectures source](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BealConjecture.lean)

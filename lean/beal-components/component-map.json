@@ -1,0 +1,3172 @@
+[
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.Admissible",
+    "path": "BealComponents/Arithmetic/Admissible.lean",
+    "kind": "definition",
+    "declaration": "BealResearch.Admissible",
+    "declarations": [
+      {
+        "name": "BealResearch.Admissible",
+        "kind": "definition"
+      }
+    ],
+    "upstream_declaration": "BealResearch.Admissible",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 7,
+    "end_line": 7,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "statement_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.AdmissibleGtTwo",
+    "path": "BealComponents/Arithmetic/AdmissibleGtTwo.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.admissible_gt_two",
+    "declarations": [
+      {
+        "name": "BealResearch.admissible_gt_two",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.admissible_gt_two",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 9,
+    "end_line": 12,
+    "imports": [
+      "BealComponents.Arithmetic.Admissible"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "admissible_gt_two"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.ExistsAdmissibleDvd",
+    "path": "BealComponents/Arithmetic/ExistsAdmissibleDvd.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.exists_admissible_dvd",
+    "declarations": [
+      {
+        "name": "BealResearch.exists_admissible_dvd",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.exists_admissible_dvd",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 14,
+    "end_line": 30,
+    "imports": [
+      "BealComponents.Arithmetic.Admissible"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "exists_admissible_dvd"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.CommonExponentShadow",
+    "path": "BealComponents/Arithmetic/CommonExponentShadow.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.common_exponent_shadow",
+    "declarations": [
+      {
+        "name": "BealResearch.common_exponent_shadow",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.common_exponent_shadow",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 32,
+    "end_line": 41,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "common_exponent_shadow"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.PrimeDvdAllOfDvdLeftPair",
+    "path": "BealComponents/Arithmetic/PrimeDvdAllOfDvdLeftPair.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.prime_dvd_all_of_dvd_left_pair",
+    "declarations": [
+      {
+        "name": "BealResearch.prime_dvd_all_of_dvd_left_pair",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.prime_dvd_all_of_dvd_left_pair",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 43,
+    "end_line": 48,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "prime_dvd_all_of_dvd_left_pair"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.PrimeDvdAllOfDvdOuterPair",
+    "path": "BealComponents/Arithmetic/PrimeDvdAllOfDvdOuterPair.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.prime_dvd_all_of_dvd_outer_pair",
+    "declarations": [
+      {
+        "name": "BealResearch.prime_dvd_all_of_dvd_outer_pair",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.prime_dvd_all_of_dvd_outer_pair",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 50,
+    "end_line": 55,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "prime_dvd_all_of_dvd_outer_pair"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.PowerShadow",
+    "path": "BealComponents/Arithmetic/PowerShadow.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.power_shadow",
+    "declarations": [
+      {
+        "name": "BealResearch.power_shadow",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.power_shadow",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 57,
+    "end_line": 60,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "power_shadow"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.PositiveFinsetGcd",
+    "path": "BealComponents/Arithmetic/PositiveFinsetGcd.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.positive_finset_gcd",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.positive_finset_gcd",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.positive_finset_gcd",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 62,
+    "end_line": 67,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.CommonPrimeIffGcdGtOne",
+    "path": "BealComponents/Arithmetic/CommonPrimeIffGcdGtOne.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.common_prime_iff_gcd_gt_one",
+    "declarations": [
+      {
+        "name": "BealResearch.common_prime_iff_gcd_gt_one",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.common_prime_iff_gcd_gt_one",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 69,
+    "end_line": 91,
+    "imports": [
+      "BealComponents.Arithmetic.PositiveFinsetGcd"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "common_prime_iff_gcd_gt_one"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.CoprimeOfNoSharedPrime",
+    "path": "BealComponents/Arithmetic/CoprimeOfNoSharedPrime.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.coprime_of_no_shared_prime",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.coprime_of_no_shared_prime",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.coprime_of_no_shared_prime",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 93,
+    "end_line": 99,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Arithmetic.PairwiseOfPrimitivePowerSum",
+    "path": "BealComponents/Arithmetic/PairwiseOfPrimitivePowerSum.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.pairwise_of_primitive_power_sum",
+    "declarations": [
+      {
+        "name": "BealResearch.pairwise_of_primitive_power_sum",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.pairwise_of_primitive_power_sum",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 101,
+    "end_line": 118,
+    "imports": [
+      "BealComponents.Arithmetic.PrimeDvdAllOfDvdLeftPair",
+      "BealComponents.Arithmetic.PrimeDvdAllOfDvdOuterPair",
+      "BealComponents.Arithmetic.CommonPrimeIffGcdGtOne",
+      "BealComponents.Arithmetic.CoprimeOfNoSharedPrime"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "pairwise_of_primitive_power_sum"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.NormalizedBeal",
+    "path": "BealComponents/SignatureAssembly/NormalizedBeal.lean",
+    "kind": "definition",
+    "declaration": "BealResearch.NormalizedBeal",
+    "declarations": [
+      {
+        "name": "BealResearch.NormalizedBeal",
+        "kind": "definition"
+      }
+    ],
+    "upstream_declaration": "BealResearch.NormalizedBeal",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 120,
+    "end_line": 123,
+    "imports": [
+      "BealComponents.Arithmetic.Admissible"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "statement_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.NormalizedBealIff",
+    "path": "BealComponents/SignatureAssembly/NormalizedBealIff.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.normalized_beal_iff",
+    "declarations": [
+      {
+        "name": "BealResearch.normalized_beal_iff",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.normalized_beal_iff",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 125,
+    "end_line": 148,
+    "imports": [
+      "BealComponents.Arithmetic.AdmissibleGtTwo",
+      "BealComponents.Arithmetic.ExistsAdmissibleDvd",
+      "BealComponents.Arithmetic.CommonPrimeIffGcdGtOne",
+      "BealComponents.SignatureAssembly.NormalizedBeal"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic",
+      "FormalConjectures.Wikipedia.BealConjecture"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "normalized_beal_iff"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.NormalizedPrimitiveExclusion",
+    "path": "BealComponents/SignatureAssembly/NormalizedPrimitiveExclusion.lean",
+    "kind": "definition",
+    "declaration": "BealResearch.NormalizedPrimitiveExclusion",
+    "declarations": [
+      {
+        "name": "BealResearch.NormalizedPrimitiveExclusion",
+        "kind": "definition"
+      }
+    ],
+    "upstream_declaration": "BealResearch.NormalizedPrimitiveExclusion",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 150,
+    "end_line": 153,
+    "imports": [
+      "BealComponents.Arithmetic.Admissible"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "statement_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.PrimitiveExclusionIffBeal",
+    "path": "BealComponents/SignatureAssembly/PrimitiveExclusionIffBeal.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.primitive_exclusion_iff_beal",
+    "declarations": [
+      {
+        "name": "BealResearch.primitive_exclusion_iff_beal",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.primitive_exclusion_iff_beal",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 155,
+    "end_line": 174,
+    "imports": [
+      "BealComponents.Arithmetic.AdmissibleGtTwo",
+      "BealComponents.Arithmetic.PositiveFinsetGcd",
+      "BealComponents.Arithmetic.CommonPrimeIffGcdGtOne",
+      "BealComponents.Arithmetic.PairwiseOfPrimitivePowerSum",
+      "BealComponents.SignatureAssembly.NormalizedBealIff",
+      "BealComponents.SignatureAssembly.NormalizedPrimitiveExclusion"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic",
+      "FormalConjectures.Wikipedia.BealConjecture"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "primitive_exclusion_iff_beal"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.NoPrimitiveCounterexample",
+    "path": "BealComponents/SignatureAssembly/NoPrimitiveCounterexample.lean",
+    "kind": "definition",
+    "declaration": "BealResearch.NoPrimitiveCounterexample",
+    "declarations": [
+      {
+        "name": "BealResearch.NoPrimitiveCounterexample",
+        "kind": "definition"
+      }
+    ],
+    "upstream_declaration": "BealResearch.NoPrimitiveCounterexample",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 176,
+    "end_line": 178,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "statement_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.BealOfSignatureBranches",
+    "path": "BealComponents/SignatureAssembly/BealOfSignatureBranches.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.beal_of_signature_branches",
+    "declarations": [
+      {
+        "name": "BealResearch.beal_of_signature_branches",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.beal_of_signature_branches",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 180,
+    "end_line": 205,
+    "imports": [
+      "BealComponents.Arithmetic.Admissible",
+      "BealComponents.SignatureAssembly.NormalizedBealIff",
+      "BealComponents.SignatureAssembly.NoPrimitiveCounterexample"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic",
+      "FormalConjectures.Wikipedia.BealConjecture"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "beal_of_signature_branches"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.FourthPowerPairOfFourTwo",
+    "path": "BealComponents/Bridges/FourthPowerPairOfFourTwo.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.fourth_power_pair_of_four_two",
+    "declarations": [
+      {
+        "name": "BealResearch.fourth_power_pair_of_four_two",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.fourth_power_pair_of_four_two",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 6,
+    "end_line": 14,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "fourth_power_pair_of_four_two"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.SquareProgressionOfDarmonMerel",
+    "path": "BealComponents/Bridges/SquareProgressionOfDarmonMerel.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.square_progression_of_darmon_merel",
+    "declarations": [
+      {
+        "name": "BealResearch.square_progression_of_darmon_merel",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.square_progression_of_darmon_merel",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 16,
+    "end_line": 28,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "square_progression_of_darmon_merel"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.AbsorbTwoPowerCoefficient",
+    "path": "BealComponents/Bridges/AbsorbTwoPowerCoefficient.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.absorb_two_power_coefficient",
+    "declarations": [
+      {
+        "name": "BealResearch.absorb_two_power_coefficient",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.absorb_two_power_coefficient",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 30,
+    "end_line": 32,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "absorb_two_power_coefficient"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.SignedExclusion",
+    "path": "BealComponents/Bridges/SignedExclusion.lean",
+    "kind": "hypothesis",
+    "declaration": "BealResearch.SignedExclusion",
+    "declarations": [
+      {
+        "name": "BealResearch.SignedExclusion",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "BealResearch.SignedExclusion",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 34,
+    "end_line": 37,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "explicit_premise_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.SignedQuarticExclusion",
+    "path": "BealComponents/Bridges/SignedQuarticExclusion.lean",
+    "kind": "hypothesis",
+    "declaration": "BealResearch.SignedQuarticExclusion",
+    "declarations": [
+      {
+        "name": "BealResearch.SignedQuarticExclusion",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "BealResearch.SignedQuarticExclusion",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 39,
+    "end_line": 39,
+    "imports": [
+      "BealComponents.Bridges.SignedExclusion"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "explicit_premise_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.IntOddPowerNeg",
+    "path": "BealComponents/Bridges/IntOddPowerNeg.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.Internal.int_odd_power_neg",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.int_odd_power_neg",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.int_odd_power_neg",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 41,
+    "end_line": 44,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.CastPowerSum",
+    "path": "BealComponents/Bridges/CastPowerSum.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.Internal.cast_power_sum",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.cast_power_sum",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.cast_power_sum",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 46,
+    "end_line": 49,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.PositivePlacementsOfSigned",
+    "path": "BealComponents/Bridges/PositivePlacementsOfSigned.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.positive_placements_of_signed",
+    "declarations": [
+      {
+        "name": "BealResearch.positive_placements_of_signed",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.positive_placements_of_signed",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 51,
+    "end_line": 78,
+    "imports": [
+      "BealComponents.Bridges.SignedExclusion",
+      "BealComponents.Bridges.IntOddPowerNeg",
+      "BealComponents.Bridges.CastPowerSum"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "positive_placements_of_signed"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.QuarticPlacementsOfSigned",
+    "path": "BealComponents/Bridges/QuarticPlacementsOfSigned.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.quartic_placements_of_signed",
+    "declarations": [
+      {
+        "name": "BealResearch.quartic_placements_of_signed",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.quartic_placements_of_signed",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 80,
+    "end_line": 85,
+    "imports": [
+      "BealComponents.Bridges.SignedQuarticExclusion",
+      "BealComponents.Bridges.PositivePlacementsOfSigned"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "quartic_placements_of_signed"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.FourthRightOfEqualPowerSquare",
+    "path": "BealComponents/Bridges/FourthRightOfEqualPowerSquare.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.fourth_right_of_equal_power_square",
+    "declarations": [
+      {
+        "name": "BealResearch.fourth_right_of_equal_power_square",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.fourth_right_of_equal_power_square",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 87,
+    "end_line": 96,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "fourth_right_of_equal_power_square"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.FourthLeftOfEqualPowerSquare",
+    "path": "BealComponents/Bridges/FourthLeftOfEqualPowerSquare.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.fourth_left_of_equal_power_square",
+    "declarations": [
+      {
+        "name": "BealResearch.fourth_left_of_equal_power_square",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.fourth_left_of_equal_power_square",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 98,
+    "end_line": 116,
+    "imports": [
+      "BealComponents.Bridges.IntOddPowerNeg",
+      "BealComponents.Bridges.CastPowerSum"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "fourth_left_of_equal_power_square"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Bridges.AllBasesGtOneOfCatalan",
+    "path": "BealComponents/Bridges/AllBasesGtOneOfCatalan.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.all_bases_gt_one_of_catalan",
+    "declarations": [
+      {
+        "name": "BealResearch.all_bases_gt_one_of_catalan",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.all_bases_gt_one_of_catalan",
+    "source": "lean/beal-normalization/DiophantineBridges.lean",
+    "start_line": 118,
+    "end_line": 148,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Int.Pow"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "all_bases_gt_one_of_catalan"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Obstructions.PrimitiveResiduesEveryModulus",
+    "path": "BealComponents/Obstructions/PrimitiveResiduesEveryModulus.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.primitive_residues_every_modulus",
+    "declarations": [
+      {
+        "name": "BealResearch.primitive_residues_every_modulus",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.primitive_residues_every_modulus",
+    "source": "lean/beal-local/LocalObstructions.lean",
+    "start_line": 5,
+    "end_line": 14,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "primitive_residues_every_modulus"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "4a7f9d55c1c69815f90e6518990f47139c91289f248d1687abd33d7ca5dadb0a"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.ResidueSum",
+    "path": "BealComponents/Residues/ResidueSum.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.residue_sum",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.residue_sum",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.residue_sum",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 6,
+    "end_line": 13,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo31.NoSum31CubicQuintic",
+    "path": "BealComponents/Residues/Modulo31/NoSum31CubicQuintic.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.no_sum31_cubic_quintic",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.no_sum31_cubic_quintic",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.no_sum31_cubic_quintic",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 15,
+    "end_line": 17,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo31.Signature3511Mod31",
+    "path": "BealComponents/Residues/Modulo31/Signature3511Mod31.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.signature_3_5_11_mod31",
+    "declarations": [
+      {
+        "name": "BealResearch.signature_3_5_11_mod31",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.signature_3_5_11_mod31",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 19,
+    "end_line": 32,
+    "imports": [
+      "BealComponents.Residues.ResidueSum",
+      "BealComponents.Residues.Modulo31.NoSum31CubicQuintic"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "signature_3_5_11_mod31"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo31.Signature354Mod31",
+    "path": "BealComponents/Residues/Modulo31/Signature354Mod31.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.signature_3_5_4_mod31",
+    "declarations": [
+      {
+        "name": "BealResearch.signature_3_5_4_mod31",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.signature_3_5_4_mod31",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 34,
+    "end_line": 47,
+    "imports": [
+      "BealComponents.Residues.ResidueSum",
+      "BealComponents.Residues.Modulo31.NoSum31CubicQuintic"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "signature_3_5_4_mod31"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo67.NoSum67CubicEleventh",
+    "path": "BealComponents/Residues/Modulo67/NoSum67CubicEleventh.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.no_sum67_cubic_eleventh",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.no_sum67_cubic_eleventh",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.no_sum67_cubic_eleventh",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 49,
+    "end_line": 53,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo67.Signature3115Mod67",
+    "path": "BealComponents/Residues/Modulo67/Signature3115Mod67.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.signature_3_11_5_mod67",
+    "declarations": [
+      {
+        "name": "BealResearch.signature_3_11_5_mod67",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.signature_3_11_5_mod67",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 55,
+    "end_line": 62,
+    "imports": [
+      "BealComponents.Residues.ResidueSum",
+      "BealComponents.Residues.Modulo67.NoSum67CubicEleventh"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "signature_3_11_5_mod67"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.NonzeroResidueOfCoprime",
+    "path": "BealComponents/Residues/NonzeroResidueOfCoprime.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.nonzero_residue_of_coprime",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.nonzero_residue_of_coprime",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.nonzero_residue_of_coprime",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 64,
+    "end_line": 71,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo31.ZeroSum31CubicQuintic",
+    "path": "BealComponents/Residues/Modulo31/ZeroSum31CubicQuintic.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.zero_sum31_cubic_quintic",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.zero_sum31_cubic_quintic",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.zero_sum31_cubic_quintic",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 73,
+    "end_line": 75,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo31.Signature3511CubicResidueOfMod31Zero",
+    "path": "BealComponents/Residues/Modulo31/Signature3511CubicResidueOfMod31Zero.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.signature_3_5_11_cubic_residue_of_mod31_zero",
+    "declarations": [
+      {
+        "name": "BealResearch.signature_3_5_11_cubic_residue_of_mod31_zero",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.signature_3_5_11_cubic_residue_of_mod31_zero",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 77,
+    "end_line": 86,
+    "imports": [
+      "BealComponents.Residues.ResidueSum",
+      "BealComponents.Residues.NonzeroResidueOfCoprime",
+      "BealComponents.Residues.Modulo31.ZeroSum31CubicQuintic"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "signature_3_5_11_cubic_residue_of_mod31_zero"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo31.ZeroSum31QuinticEleventh",
+    "path": "BealComponents/Residues/Modulo31/ZeroSum31QuinticEleventh.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.zero_sum31_quintic_eleventh",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.zero_sum31_quintic_eleventh",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.zero_sum31_quintic_eleventh",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 88,
+    "end_line": 91,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo31.Signature5113QuinticResidueOfMod31Zero",
+    "path": "BealComponents/Residues/Modulo31/Signature5113QuinticResidueOfMod31Zero.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.signature_5_11_3_quintic_residue_of_mod31_zero",
+    "declarations": [
+      {
+        "name": "BealResearch.signature_5_11_3_quintic_residue_of_mod31_zero",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.signature_5_11_3_quintic_residue_of_mod31_zero",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 93,
+    "end_line": 104,
+    "imports": [
+      "BealComponents.Residues.ResidueSum",
+      "BealComponents.Residues.NonzeroResidueOfCoprime",
+      "BealComponents.Residues.Modulo31.ZeroSum31QuinticEleventh"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "signature_5_11_3_quintic_residue_of_mod31_zero"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.FourthMod16Table",
+    "path": "BealComponents/Residues/Modulo16/FourthMod16Table.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.fourth_mod16_table",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.fourth_mod16_table",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.fourth_mod16_table",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 106,
+    "end_line": 107,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482",
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24",
+    "also_used_in": [
+      {
+        "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+        "start_line": 11,
+        "end_line": 12,
+        "relationship": "same_statement_and_proof_in_registered_revision"
+      }
+    ]
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.FourthMod16",
+    "path": "BealComponents/Residues/Modulo16/FourthMod16.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.fourth_mod16",
+    "declarations": [
+      {
+        "name": "BealResearch.fourth_mod16",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.fourth_mod16",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 109,
+    "end_line": 113,
+    "imports": [
+      "BealComponents.Residues.Modulo16.FourthMod16Table"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482",
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "fourth_mod16"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24",
+    "also_used_in": [
+      {
+        "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+        "start_line": 14,
+        "end_line": 18,
+        "relationship": "same_statement_and_proof_in_registered_revision"
+      }
+    ]
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.HighEvenBasePowerMod16",
+    "path": "BealComponents/Residues/Modulo16/HighEvenBasePowerMod16.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.high_even_base_power_mod16",
+    "declarations": [
+      {
+        "name": "BealResearch.high_even_base_power_mod16",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.high_even_base_power_mod16",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 115,
+    "end_line": 121,
+    "imports": [
+      "BealComponents.Residues.Modulo16.FourthMod16"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482",
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "high_even_base_power_mod16"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24",
+    "also_used_in": [
+      {
+        "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+        "start_line": 20,
+        "end_line": 26,
+        "relationship": "same_statement_and_proof_in_registered_revision"
+      }
+    ]
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.OddExponentResidueTable",
+    "path": "BealComponents/Residues/Modulo16/OddExponentResidueTable.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.odd_exponent_residue_table",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.odd_exponent_residue_table",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.odd_exponent_residue_table",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 123,
+    "end_line": 126,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482",
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24",
+    "also_used_in": [
+      {
+        "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+        "start_line": 28,
+        "end_line": 31,
+        "relationship": "same_statement_and_proof_in_registered_revision"
+      }
+    ]
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.OddBasePowerPeriodMod16",
+    "path": "BealComponents/Residues/Modulo16/OddBasePowerPeriodMod16.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.odd_base_power_period_mod16",
+    "declarations": [
+      {
+        "name": "BealResearch.odd_base_power_period_mod16",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.odd_base_power_period_mod16",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 128,
+    "end_line": 138,
+    "imports": [
+      "BealComponents.Residues.Modulo16.FourthMod16"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482",
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "odd_base_power_period_mod16"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24",
+    "also_used_in": [
+      {
+        "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+        "start_line": 33,
+        "end_line": 43,
+        "relationship": "same_statement_and_proof_in_registered_revision"
+      }
+    ]
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.OddPowerReflectsSquareOneMod16",
+    "path": "BealComponents/Residues/Modulo16/OddPowerReflectsSquareOneMod16.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.odd_power_reflects_square_one_mod16",
+    "declarations": [
+      {
+        "name": "BealResearch.odd_power_reflects_square_one_mod16",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.odd_power_reflects_square_one_mod16",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 140,
+    "end_line": 148,
+    "imports": [
+      "BealComponents.Residues.Modulo16.OddExponentResidueTable",
+      "BealComponents.Residues.Modulo16.OddBasePowerPeriodMod16"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482",
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "odd_power_reflects_square_one_mod16"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24",
+    "also_used_in": [
+      {
+        "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+        "start_line": 45,
+        "end_line": 53,
+        "relationship": "same_statement_and_proof_in_registered_revision"
+      }
+    ]
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.OddPowerReflectsUnitSignMod16",
+    "path": "BealComponents/Residues/Modulo16/OddPowerReflectsUnitSignMod16.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.odd_power_reflects_unit_sign_mod16",
+    "declarations": [
+      {
+        "name": "BealResearch.odd_power_reflects_unit_sign_mod16",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.odd_power_reflects_unit_sign_mod16",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 150,
+    "end_line": 154,
+    "imports": [
+      "BealComponents.Residues.Modulo16.OddPowerReflectsSquareOneMod16"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "odd_power_reflects_unit_sign_mod16"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.FourthRightOddBaseMod16OfLeftEven",
+    "path": "BealComponents/Residues/Modulo16/FourthRightOddBaseMod16OfLeftEven.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.fourth_right_odd_base_mod16_of_left_even",
+    "declarations": [
+      {
+        "name": "BealResearch.fourth_right_odd_base_mod16_of_left_even",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.fourth_right_odd_base_mod16_of_left_even",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 156,
+    "end_line": 163,
+    "imports": [
+      "BealComponents.Residues.Modulo16.FourthMod16",
+      "BealComponents.Residues.Modulo16.HighEvenBasePowerMod16",
+      "BealComponents.Residues.Modulo16.OddPowerReflectsUnitSignMod16"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "fourth_right_odd_base_mod16_of_left_even"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.FourthLeftOddBaseMod16OfRightEven",
+    "path": "BealComponents/Residues/Modulo16/FourthLeftOddBaseMod16OfRightEven.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.fourth_left_odd_base_mod16_of_right_even",
+    "declarations": [
+      {
+        "name": "BealResearch.fourth_left_odd_base_mod16_of_right_even",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.fourth_left_odd_base_mod16_of_right_even",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 165,
+    "end_line": 172,
+    "imports": [
+      "BealComponents.Residues.Modulo16.FourthMod16",
+      "BealComponents.Residues.Modulo16.HighEvenBasePowerMod16",
+      "BealComponents.Residues.Modulo16.OddPowerReflectsUnitSignMod16"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "fourth_left_odd_base_mod16_of_right_even"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.CubicTableMod16",
+    "path": "BealComponents/Residues/Modulo16/CubicTableMod16.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.cubic_table_mod16",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.cubic_table_mod16",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.cubic_table_mod16",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 174,
+    "end_line": 175,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.CubicMod16OfTwoModFour",
+    "path": "BealComponents/Residues/Modulo16/CubicMod16OfTwoModFour.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.cubic_mod16_of_two_mod_four",
+    "declarations": [
+      {
+        "name": "BealResearch.cubic_mod16_of_two_mod_four",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.cubic_mod16_of_two_mod_four",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 177,
+    "end_line": 181,
+    "imports": [
+      "BealComponents.Residues.Modulo16.CubicTableMod16"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "cubic_mod16_of_two_mod_four"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.MixedFourthCubicMod16OfTwoModFour",
+    "path": "BealComponents/Residues/Modulo16/MixedFourthCubicMod16OfTwoModFour.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.mixed_fourth_cubic_mod16_of_two_mod_four",
+    "declarations": [
+      {
+        "name": "BealResearch.mixed_fourth_cubic_mod16_of_two_mod_four",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.mixed_fourth_cubic_mod16_of_two_mod_four",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 183,
+    "end_line": 199,
+    "imports": [
+      "BealComponents.Residues.Modulo16.FourthMod16",
+      "BealComponents.Residues.Modulo16.OddPowerReflectsSquareOneMod16",
+      "BealComponents.Residues.Modulo16.CubicMod16OfTwoModFour"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "mixed_fourth_cubic_mod16_of_two_mod_four"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.OddPairMod16Table",
+    "path": "BealComponents/Residues/Modulo16/OddPairMod16Table.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.Internal.odd_pair_mod16_table",
+    "declarations": [
+      {
+        "name": "BealResearch.Internal.odd_pair_mod16_table",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.odd_pair_mod16_table",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 201,
+    "end_line": 209,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Modulo16.MixedFourthMod16OfEvenFourthBase",
+    "path": "BealComponents/Residues/Modulo16/MixedFourthMod16OfEvenFourthBase.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.mixed_fourth_mod16_of_even_fourth_base",
+    "declarations": [
+      {
+        "name": "BealResearch.mixed_fourth_mod16_of_even_fourth_base",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.mixed_fourth_mod16_of_even_fourth_base",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 211,
+    "end_line": 236,
+    "imports": [
+      "BealComponents.Residues.Modulo16.FourthMod16",
+      "BealComponents.Residues.Modulo16.OddBasePowerPeriodMod16",
+      "BealComponents.Residues.Modulo16.OddPairMod16Table"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "mixed_fourth_mod16_of_even_fourth_base"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.HasPrimitiveUnitResidueWitness",
+    "path": "BealComponents/Residues/HasPrimitiveUnitResidueWitness.lean",
+    "kind": "definition",
+    "declaration": "BealResearch.HasPrimitiveUnitResidueWitness",
+    "declarations": [
+      {
+        "name": "BealResearch.HasPrimitiveUnitResidueWitness",
+        "kind": "definition"
+      }
+    ],
+    "upstream_declaration": "BealResearch.HasPrimitiveUnitResidueWitness",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 238,
+    "end_line": 242,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "statement_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Residues.Signature3511AllPlacementsPassCombinedSieve",
+    "path": "BealComponents/Residues/Signature3511AllPlacementsPassCombinedSieve.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.signature_3_5_11_all_placements_pass_combined_sieve",
+    "declarations": [
+      {
+        "name": "BealResearch.signature_3_5_11_all_placements_pass_combined_sieve",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "BealResearch.signature_3_5_11_all_placements_pass_combined_sieve",
+    "source": "lean/beal-local/SignatureFilters.lean",
+    "start_line": 244,
+    "end_line": 248,
+    "imports": [
+      "BealComponents.Residues.HasPrimitiveUnitResidueWitness"
+    ],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "signature_3_5_11_all_placements_pass_combined_sieve"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "source_sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.ParentModulo16.H1",
+    "path": "BealComponents/Registered/ParentModulo16/H1.lean",
+    "kind": "hypothesis",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1.H1",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1.H1",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1.H1",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.lean",
+    "start_line": 64,
+    "end_line": 72,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1"
+    ],
+    "status": "open_hypothesis_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "937796563864f9de12babc8940681e2d508dc3c9e51df4d09e545e88bdeccb26"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Modulo16.CubicEvenTable",
+    "path": "BealComponents/Registered/Modulo16/CubicEvenTable.lean",
+    "kind": "proof",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.cubic_even_table",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.cubic_even_table",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.cubic_even_table",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+    "start_line": 55,
+    "end_line": 56,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Modulo16.CubicEvenMod16",
+    "path": "BealComponents/Registered/Modulo16/CubicEvenMod16.lean",
+    "kind": "proof",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.cubic_even_mod16",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.cubic_even_mod16",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.cubic_even_mod16",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+    "start_line": 58,
+    "end_line": 64,
+    "imports": [
+      "BealComponents.Registered.Modulo16.CubicEvenTable"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Modulo16.OddSummandResidue",
+    "path": "BealComponents/Registered/Modulo16/OddSummandResidue.lean",
+    "kind": "proof",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.odd_summand_residue",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.odd_summand_residue",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.odd_summand_residue",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+    "start_line": 66,
+    "end_line": 85,
+    "imports": [
+      "BealComponents.Residues.Modulo16.FourthMod16",
+      "BealComponents.Residues.Modulo16.HighEvenBasePowerMod16",
+      "BealComponents.Residues.Modulo16.OddPowerReflectsSquareOneMod16",
+      "BealComponents.Registered.Modulo16.CubicEvenMod16"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Modulo16.OddPairMod16Table",
+    "path": "BealComponents/Registered/Modulo16/OddPairMod16Table.lean",
+    "kind": "proof",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.odd_pair_mod16_table",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.odd_pair_mod16_table",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.odd_pair_mod16_table",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+    "start_line": 87,
+    "end_line": 93,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Modulo16.EvenFourthBaseResidue",
+    "path": "BealComponents/Registered/Modulo16/EvenFourthBaseResidue.lean",
+    "kind": "proof",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.even_fourth_base_residue",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.even_fourth_base_residue",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.even_fourth_base_residue",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+    "start_line": 95,
+    "end_line": 107,
+    "imports": [
+      "BealComponents.Residues.Modulo16.OddBasePowerPeriodMod16",
+      "BealComponents.Registered.Modulo16.OddPairMod16Table"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Modulo16.H1",
+    "path": "BealComponents/Registered/Modulo16/H1.lean",
+    "kind": "hypothesis",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H1",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H1",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H1",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+    "start_line": 109,
+    "end_line": 116,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H1"
+    ],
+    "status": "open_hypothesis_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Modulo16.H2",
+    "path": "BealComponents/Registered/Modulo16/H2.lean",
+    "kind": "hypothesis",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H2",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H2",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H2",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+    "start_line": 118,
+    "end_line": 125,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H2"
+    ],
+    "status": "open_hypothesis_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Modulo16.H3",
+    "path": "BealComponents/Registered/Modulo16/H3.lean",
+    "kind": "hypothesis",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H3",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H3",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H3",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+    "start_line": 127,
+    "end_line": 134,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H3"
+    ],
+    "status": "open_hypothesis_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Modulo16.Main",
+    "path": "BealComponents/Registered/Modulo16/Main.lean",
+    "kind": "reduction",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.main",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.main",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.main",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/cb00cb6bdcc9cbf177526b42c837dad2ce459191/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+    "start_line": 136,
+    "end_line": 150,
+    "imports": [
+      "BealComponents.Registered.Modulo16.OddSummandResidue",
+      "BealComponents.Registered.Modulo16.EvenFourthBaseResidue",
+      "BealComponents.Registered.Modulo16.H1",
+      "BealComponents.Registered.Modulo16.H2",
+      "BealComponents.Registered.Modulo16.H3",
+      "BealComponents.Registered.ParentModulo16.H1"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+      "https://doi.org/10.5281/zenodo.25206091",
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.ParentQuartic.H2",
+    "path": "BealComponents/Registered/ParentQuartic/H2.lean",
+    "kind": "hypothesis",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H2",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H2",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H2",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/973535cf90fa1477ceb6a87a09a221021a578579/reductions/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.lean",
+    "start_line": 20,
+    "end_line": 22,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456"
+    ],
+    "graph_ids": [],
+    "status": "registered_hypothesis_with_merged_author_proof",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "15667830cc78596cc90b4cfa3fbc8400f72b1ccc5fdc1b117eb0d11f071b2932",
+    "registered_resolution": "https://github.com/lefttosolve2/open-math-agents/pull/248456"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.ParentQuartic.H3",
+    "path": "BealComponents/Registered/ParentQuartic/H3.lean",
+    "kind": "hypothesis",
+    "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H3",
+    "declarations": [
+      {
+        "name": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H3",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H3",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/973535cf90fa1477ceb6a87a09a221021a578579/reductions/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.lean",
+    "start_line": 24,
+    "end_line": 26,
+    "imports": [],
+    "external_imports": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.NumberTheory.FLT.Basic"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456"
+    ],
+    "graph_ids": [],
+    "status": "registered_hypothesis_with_merged_external_proof",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)"
+    ],
+    "source_sha256": "15667830cc78596cc90b4cfa3fbc8400f72b1ccc5fdc1b117eb0d11f071b2932",
+    "registered_resolution": "https://github.com/lefttosolve2/open-math-agents/pull/264578"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.Hypotheses.RepeatedSignatureExclusion",
+    "path": "BealComponents/SignatureAssembly/Hypotheses/RepeatedSignatureExclusion.lean",
+    "kind": "hypothesis",
+    "declaration": "BealResearch.RepeatedSignatureExclusion",
+    "declarations": [
+      {
+        "name": "BealResearch.RepeatedSignatureExclusion",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "BealResearch.beal_of_signature_branches::repeated",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 180,
+    "end_line": 190,
+    "imports": [
+      "BealComponents.Arithmetic.Admissible",
+      "BealComponents.SignatureAssembly.NoPrimitiveCounterexample"
+    ],
+    "external_imports": [],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "repeated"
+    ],
+    "status": "open_hypothesis_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.Hypotheses.DistinctFourthSignatureExclusion",
+    "path": "BealComponents/SignatureAssembly/Hypotheses/DistinctFourthSignatureExclusion.lean",
+    "kind": "hypothesis",
+    "declaration": "BealResearch.DistinctFourthSignatureExclusion",
+    "declarations": [
+      {
+        "name": "BealResearch.DistinctFourthSignatureExclusion",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "BealResearch.beal_of_signature_branches::withFour",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 180,
+    "end_line": 190,
+    "imports": [
+      "BealComponents.Arithmetic.Admissible",
+      "BealComponents.SignatureAssembly.NoPrimitiveCounterexample"
+    ],
+    "external_imports": [],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "distinct_four"
+    ],
+    "status": "open_hypothesis_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.Hypotheses.DistinctOddPrimeSignatureExclusion",
+    "path": "BealComponents/SignatureAssembly/Hypotheses/DistinctOddPrimeSignatureExclusion.lean",
+    "kind": "hypothesis",
+    "declaration": "BealResearch.DistinctOddPrimeSignatureExclusion",
+    "declarations": [
+      {
+        "name": "BealResearch.DistinctOddPrimeSignatureExclusion",
+        "kind": "hypothesis"
+      }
+    ],
+    "upstream_declaration": "BealResearch.beal_of_signature_branches::oddPrimes",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 180,
+    "end_line": 190,
+    "imports": [
+      "BealComponents.Arithmetic.Admissible",
+      "BealComponents.SignatureAssembly.NoPrimitiveCounterexample"
+    ],
+    "external_imports": [],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "distinct_odd_primes"
+    ],
+    "status": "open_hypothesis_definition",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.SignatureAssembly.BealOfNamedBranches",
+    "path": "BealComponents/SignatureAssembly/BealOfNamedBranches.lean",
+    "kind": "reduction",
+    "declaration": "BealResearch.beal_of_named_branches",
+    "declarations": [
+      {
+        "name": "BealResearch.beal_of_named_branches",
+        "kind": "reduction"
+      }
+    ],
+    "upstream_declaration": "BealResearch.beal_of_signature_branches",
+    "source": "lean/beal-normalization/BealPieces.lean",
+    "start_line": 180,
+    "end_line": 205,
+    "imports": [
+      "BealComponents.SignatureAssembly.BealOfSignatureBranches",
+      "BealComponents.SignatureAssembly.Hypotheses.RepeatedSignatureExclusion",
+      "BealComponents.SignatureAssembly.Hypotheses.DistinctFourthSignatureExclusion",
+      "BealComponents.SignatureAssembly.Hypotheses.DistinctOddPrimeSignatureExclusion"
+    ],
+    "external_imports": [],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+      "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces",
+      "https://doi.org/10.5281/zenodo.25076495"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "graph_ids": [
+      "beal_of_signature_branches"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Quartic.ResiduesMod5",
+    "path": "BealComponents/Registered/Quartic/ResiduesMod5.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.QuarticResidues.zero_quartic_residues_mod_5",
+    "declarations": [
+      {
+        "name": "BealResearch.QuarticResidues.zero_quartic_residues_mod_5",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "OMA.solution (finite subclaim)",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/973535cf90fa1477ceb6a87a09a221021a578579/proofs/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2.lean",
+    "start_line": 7,
+    "end_line": 8,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456"
+    ],
+    "graph_ids": [
+      "quartic_residue_replacement_mod_5"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (original proof)",
+      "Ilakkuvaselvi Manoharan (shorter replacement)"
+    ],
+    "source_sha256": "443154b9b5668c1bff1d7ec2ece621927184cb20bba35fde6cf45c3e76d3f187"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Quartic.ExactExclusionMod5",
+    "path": "BealComponents/Registered/Quartic/ExactExclusionMod5.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.QuarticResidues.registered_mod_5_exclusion",
+    "declarations": [
+      {
+        "name": "BealResearch.QuarticResidues.registered_mod_5_exclusion",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "OMA.solution",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/973535cf90fa1477ceb6a87a09a221021a578579/proofs/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2.lean",
+    "start_line": 4,
+    "end_line": 12,
+    "imports": [
+      "BealComponents.Registered.ParentQuartic.H2",
+      "BealComponents.Registered.Quartic.ResiduesMod5"
+    ],
+    "external_imports": [],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456"
+    ],
+    "graph_ids": [
+      "quartic_residue_replacement_mod_5"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (original proof)",
+      "Ilakkuvaselvi Manoharan (shorter replacement)"
+    ],
+    "source_sha256": "443154b9b5668c1bff1d7ec2ece621927184cb20bba35fde6cf45c3e76d3f187"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Quartic.ResiduesMod13",
+    "path": "BealComponents/Registered/Quartic/ResiduesMod13.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.QuarticResidues.zero_quartic_residues_mod_13",
+    "declarations": [
+      {
+        "name": "BealResearch.QuarticResidues.zero_quartic_residues_mod_13",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "OMA.solution (finite subclaim)",
+    "source": "lean/beal-components/provenance/mod13-alternate-source.lean.txt",
+    "start_line": 6,
+    "end_line": 7,
+    "imports": [],
+    "external_imports": [
+      "Init.Data.Nat.Coprime",
+      "Init.Data.Fin.Lemmas"
+    ],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456"
+    ],
+    "graph_ids": [
+      "quartic_residue_replacement_mod_13"
+    ],
+    "status": "proof_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)",
+      "Ilakkuvaselvi Manoharan (alternate candidate)"
+    ],
+    "source_sha256": "584f97da703b64bde1a8a2fdf6d888e4f4d1e4b2663af1652ca8a461bfcd1fc3"
+  },
+  {
+    "package": "beal-components",
+    "module": "BealComponents.Registered.Quartic.ExactExclusionMod13",
+    "path": "BealComponents/Registered/Quartic/ExactExclusionMod13.lean",
+    "kind": "proof",
+    "declaration": "BealResearch.QuarticResidues.registered_mod_13_exclusion",
+    "declarations": [
+      {
+        "name": "BealResearch.QuarticResidues.registered_mod_13_exclusion",
+        "kind": "proof"
+      }
+    ],
+    "upstream_declaration": "OMA.solution",
+    "source": "lean/beal-components/provenance/mod13-alternate-source.lean.txt",
+    "start_line": 3,
+    "end_line": 11,
+    "imports": [
+      "BealComponents.Registered.ParentQuartic.H3",
+      "BealComponents.Registered.Quartic.ResiduesMod13"
+    ],
+    "external_imports": [],
+    "papers": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+      "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates",
+      "https://doi.org/10.5281/zenodo.25076482"
+    ],
+    "pull_requests": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456"
+    ],
+    "graph_ids": [
+      "quartic_residue_replacement_mod_13"
+    ],
+    "status": "alternate_candidate_pending_fresh_replay",
+    "author": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416",
+    "contributors": [
+      "njridings (parent reduction)",
+      "Ilakkuvaselvi Manoharan (alternate candidate)"
+    ],
+    "source_sha256": "584f97da703b64bde1a8a2fdf6d888e4f4d1e4b2663af1652ca8a461bfcd1fc3"
+  }
+]
