@@ -1,0 +1,11 @@
+import CollatzArchive.TernaryMaps.ClassicalStep
+import CollatzArchive.TernaryMaps.ShortcutStep
+import CollatzArchive.TernaryMaps.TernaryStep
+import CollatzArchive.TernaryMaps.Orbit
+import CollatzArchive.TernaryMaps.ClassicalConjecture
+import CollatzArchive.TernaryMaps.TernaryEntryConjecture
+import CollatzArchive.TernaryMaps.OrbitAdd
+import CollatzArchive.TernaryMaps.ClassicalStepPos
+import CollatzArchive.TernaryMaps.TernaryStepPos
+import CollatzArchive.TernaryMaps.OrbitPos
+import CollatzArchive.TernaryMaps.ClassicalSimulatesShortcut

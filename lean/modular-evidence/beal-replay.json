@@ -1,0 +1,325 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "formal_conjectures_path": "FormalConjectures/Wikipedia/BealConjecture.lean",
+  "formal_conjectures_check": "exact proposition definition from pinned source",
+  "proof_modules": 77,
+  "declarations": {
+    "BealResearch.Admissible": [
+      "propext"
+    ],
+    "BealResearch.admissible_gt_two": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.exists_admissible_dvd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.common_exponent_shadow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.prime_dvd_all_of_dvd_left_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.prime_dvd_all_of_dvd_outer_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.power_shadow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.Internal.positive_finset_gcd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.common_prime_iff_gcd_gt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.Internal.coprime_of_no_shared_prime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.pairwise_of_primitive_power_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.NormalizedBeal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.normalized_beal_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.NormalizedPrimitiveExclusion": [
+      "propext"
+    ],
+    "BealResearch.primitive_exclusion_iff_beal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.NoPrimitiveCounterexample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.beal_of_signature_branches": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.fourth_power_pair_of_four_two": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.square_progression_of_darmon_merel": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.absorb_two_power_coefficient": [
+      "propext"
+    ],
+    "BealResearch.SignedExclusion": [],
+    "BealResearch.SignedQuarticExclusion": [],
+    "BealResearch.Internal.int_odd_power_neg": [
+      "propext"
+    ],
+    "BealResearch.Internal.cast_power_sum": [],
+    "BealResearch.positive_placements_of_signed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.quartic_placements_of_signed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.fourth_right_of_equal_power_square": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.fourth_left_of_equal_power_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.all_bases_gt_one_of_catalan": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.primitive_residues_every_modulus": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.Internal.residue_sum": [
+      "propext"
+    ],
+    "BealResearch.Internal.no_sum31_cubic_quintic": [],
+    "BealResearch.signature_3_5_11_mod31": [
+      "propext"
+    ],
+    "BealResearch.signature_3_5_4_mod31": [
+      "propext"
+    ],
+    "BealResearch.Internal.no_sum67_cubic_eleventh": [],
+    "BealResearch.signature_3_11_5_mod67": [
+      "propext"
+    ],
+    "BealResearch.Internal.nonzero_residue_of_coprime": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.Internal.zero_sum31_cubic_quintic": [],
+    "BealResearch.signature_3_5_11_cubic_residue_of_mod31_zero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.Internal.zero_sum31_quintic_eleventh": [],
+    "BealResearch.signature_5_11_3_quintic_residue_of_mod31_zero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.Internal.fourth_mod16_table": [],
+    "BealResearch.fourth_mod16": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.high_even_base_power_mod16": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.Internal.odd_exponent_residue_table": [],
+    "BealResearch.odd_base_power_period_mod16": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.odd_power_reflects_square_one_mod16": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.odd_power_reflects_unit_sign_mod16": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.fourth_right_odd_base_mod16_of_left_even": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.fourth_left_odd_base_mod16_of_right_even": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.Internal.cubic_table_mod16": [],
+    "BealResearch.cubic_mod16_of_two_mod_four": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.mixed_fourth_cubic_mod16_of_two_mod_four": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.Internal.odd_pair_mod16_table": [],
+    "BealResearch.mixed_fourth_mod16_of_even_fourth_base": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.HasPrimitiveUnitResidueWitness": [],
+    "BealResearch.signature_3_5_11_all_placements_pass_combined_sieve": [],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1.H1": [
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.cubic_even_table": [
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.cubic_even_mod16": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.odd_summand_residue": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.odd_pair_mod16_table": [
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.Internal.even_fourth_base_residue": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H1": [
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H2": [
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H3": [
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.main": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H2": [
+      "propext"
+    ],
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R1_H1_R1.H3": [
+      "propext"
+    ],
+    "BealResearch.RepeatedSignatureExclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.DistinctFourthSignatureExclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.DistinctOddPrimeSignatureExclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.beal_of_named_branches": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.QuarticResidues.zero_quartic_residues_mod_5": [],
+    "BealResearch.QuarticResidues.registered_mod_5_exclusion": [
+      "Quot.sound",
+      "propext"
+    ],
+    "BealResearch.QuarticResidues.zero_quartic_residues_mod_13": [],
+    "BealResearch.QuarticResidues.registered_mod_13_exclusion": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "baseline_signature_comparison": [
+    "BealResearch.primitive_residues_every_modulus",
+    "BealResearch.signature_3_5_11_mod31",
+    "BealResearch.signature_3_5_4_mod31",
+    "BealResearch.signature_3_11_5_mod67",
+    "BealResearch.signature_3_5_11_cubic_residue_of_mod31_zero",
+    "BealResearch.signature_5_11_3_quintic_residue_of_mod31_zero",
+    "BealResearch.fourth_mod16",
+    "BealResearch.high_even_base_power_mod16",
+    "BealResearch.odd_base_power_period_mod16",
+    "BealResearch.odd_power_reflects_square_one_mod16",
+    "BealResearch.odd_power_reflects_unit_sign_mod16",
+    "BealResearch.fourth_right_odd_base_mod16_of_left_even",
+    "BealResearch.fourth_left_odd_base_mod16_of_right_even",
+    "BealResearch.cubic_mod16_of_two_mod_four",
+    "BealResearch.mixed_fourth_cubic_mod16_of_two_mod_four",
+    "BealResearch.mixed_fourth_mod16_of_even_fourth_base",
+    "BealResearch.HasPrimitiveUnitResidueWitness",
+    "BealResearch.signature_3_5_11_all_placements_pass_combined_sieve",
+    "BealResearch.Admissible",
+    "BealResearch.admissible_gt_two",
+    "BealResearch.exists_admissible_dvd",
+    "BealResearch.common_exponent_shadow",
+    "BealResearch.prime_dvd_all_of_dvd_left_pair",
+    "BealResearch.prime_dvd_all_of_dvd_outer_pair",
+    "BealResearch.power_shadow",
+    "BealResearch.common_prime_iff_gcd_gt_one",
+    "BealResearch.pairwise_of_primitive_power_sum",
+    "BealResearch.NormalizedBeal",
+    "BealResearch.normalized_beal_iff",
+    "BealResearch.NormalizedPrimitiveExclusion",
+    "BealResearch.primitive_exclusion_iff_beal",
+    "BealResearch.NoPrimitiveCounterexample",
+    "BealResearch.beal_of_signature_branches",
+    "BealResearch.fourth_power_pair_of_four_two",
+    "BealResearch.square_progression_of_darmon_merel",
+    "BealResearch.absorb_two_power_coefficient",
+    "BealResearch.SignedExclusion",
+    "BealResearch.SignedQuarticExclusion",
+    "BealResearch.positive_placements_of_signed",
+    "BealResearch.quartic_placements_of_signed",
+    "BealResearch.fourth_right_of_equal_power_square",
+    "BealResearch.fourth_left_of_equal_power_square",
+    "BealResearch.all_bases_gt_one_of_catalan",
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H1",
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H2",
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.H3",
+    "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1_H1_R1.main"
+  ]
+}

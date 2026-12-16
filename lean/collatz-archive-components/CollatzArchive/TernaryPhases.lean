@@ -1,0 +1,13 @@
+import CollatzArchive.TernaryPhases.EvenPhase
+import CollatzArchive.TernaryPhases.OddPhase
+import CollatzArchive.TernaryPhases.PhaseCycles
+import CollatzArchive.TernaryPhases.Block
+import CollatzArchive.TernaryPhases.BlockExact
+import CollatzArchive.TernaryPhases.BlockItinerary
+import CollatzArchive.TernaryPhases.BlockPhase
+import CollatzArchive.TernaryPhases.BlockGrowth
+import CollatzArchive.TernaryPhases.Run
+import CollatzArchive.TernaryPhases.Shift
+import CollatzArchive.TernaryPhases.Append
+import CollatzArchive.TernaryPhases.PowerInverse
+import CollatzArchive.TernaryPhases.ArbitraryFiveStepBlocks

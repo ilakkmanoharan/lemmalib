@@ -1,0 +1,14 @@
+import Lean
+
+/-!
+Ilakkuvaselvi Manoharan · Independent Researcher, Naperville, Illinois, USA.
+ORCID 0009-0008-8073-5416.
+
+Source: https://github.com/ilakkmanoharan/open-math-agents/blob/6090887bb610625a82901e3498ab79ace88a5f53/research/collatz-orbit-intersection/CollatzOrbitIntersection.lean#L233-L234
+-/
+
+namespace CollatzOrbitIntersection
+
+def survivors : List Nat := [31, 91, 103, 127, 167, 239, 283, 347, 415, 511, 559, 583, 667, 671, 679, 703, 743, 751, 763, 799, 815, 859, 871, 959, 1051, 1135, 1183, 1255, 1279, 1327, 1351, 1447, 1471, 1519, 1531, 1535, 1567, 1607, 1627, 1639, 1663, 1787, 1819, 1823, 1895, 1951, 2047, 2075, 2095, 2119, 2203, 2215, 2239, 2287, 2299, 2335, 2395, 2407, 2471, 2543, 2587, 2651, 2671, 2687, 2719, 2791, 2815, 2863, 2887, 2975, 2983, 3007, 3055, 3067, 3103, 3119, 3163, 3175, 3199, 3227, 3263, 3355, 3487, 3583, 3631, 3655, 3695, 3739, 3751, 3775, 3823, 3835, 3839, 3871, 3911, 3931, 3943, 4091, 4123, 4127, 4199, 4207, 4255, 4327, 4351, 4379, 4399, 4423, 4519, 4543, 4591, 4603]
+
+end CollatzOrbitIntersection

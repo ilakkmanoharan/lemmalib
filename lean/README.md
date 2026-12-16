@@ -22,6 +22,9 @@ The [module inventory](modules.json) records implementation modules, import edge
 
 ## Replay in GitHub Codespaces
 
+For Collatz and Beal, browse the [modular catalogue](../reasoningtraces/modular/) and [the Codespaces replay record](modular-verification.md).
+
+
 Open a Codespace on LemmaLib with [Lean and elan](https://lean-lang.org/install/) available. Run the relevant package command below inside its directory. Build logs and dependency caches belong in the Codespace. A clean replay can install more than one toolchain.
 
 - Run `sh check.sh` in the SAT package for trust-zero replay and the kernel audit.

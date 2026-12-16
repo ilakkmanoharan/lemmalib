@@ -9,6 +9,7 @@ A catalogue and Lean library for mathematical contributions by Ilakkuvaselvi Man
 | [Lean](lean/) | Independently replayable packages, historical source, and declaration-level evidence |
 | [Papers](papers/) | Author publications by concept, with venue records, PDFs where available, and associated PRs |
 | [Reasoning traces](reasoningtraces/) | Authored proof outlines, dependency graphs, and open obligations |
+| [Modular Collatz and Beal](reasoningtraces/modular/) | 522 reusable Lean modules with paper and PR provenance and verified declaration reports |
 | [Pull requests](reasoningtraces/pull-requests/) | Left to Solve, Mathlib, Tau Ceti, LemmaPilot, and the backup inventory |
 | [Progress](reasoningtraces/progress.md) | Explicit milestone denominators and exact conjecture status |
 
