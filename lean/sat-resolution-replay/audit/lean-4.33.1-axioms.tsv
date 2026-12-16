@@ -1,0 +1,1831 @@
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.conflictFirstUnits	propext,Quot.sound
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.mergedRowBranches.eq_1	
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.mergedRowBranches.eq_2	
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.mergedRowBranches.eq_def	
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.mergedRowBranches_exact	propext,Quot.sound
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.mergedRowBranches_exact._proof_1_4	propext,Quot.sound
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.relabelHoles	
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.restrictAnyHole	propext,Classical.choice,Quot.sound
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.restrictGrid	propext,Classical.choice,Quot.sound
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.swapHole._proof_1	propext
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.swapHole.eq_1	propext
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.swapHole_involutive	propext
+AUDIT	SatAdaptiveCache	SatAdaptiveCache.zeroHoleConflict	propext
+AUDIT	SatAdaptiveCache	_private.SatAdaptiveCache.0.SatAdaptiveCache.mergedRowBranches.match_1.eq_1	
+AUDIT	SatAdaptiveCache	_private.SatAdaptiveCache.0.SatAdaptiveCache.mergedRowBranches.match_1.eq_2	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.compare.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.compare.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.compare.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.fuel.eq_1	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.fuel.eq_2	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.fuel.eq_3	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.lookup.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.lookup.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.lookup.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.numeral.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.numeral.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.numeral.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.width.eq_1	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.width.eq_2	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.CallBudget.width.eq_3	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Halted.mk.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Halted.mk.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Halted.mk.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Instruction.read.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Instruction.read.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Instruction.read.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Instruction.stop.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Instruction.stop.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Instruction.stop.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Instruction.write.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Instruction.write.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.Instruction.write.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.MatchPC.compare.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.MatchPC.compare.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.MatchPC.compare.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.MatchPC.no.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.MatchPC.yes.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.NatPC.accept.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.NatPC.digit.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.NatPC.emitOne.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.NatPC.emitZero.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.NatPC.reject.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.NatPC.tag.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.TriePC.answer.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.TriePC.answer.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.TriePC.answer.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.TriePC.at.inj	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.TriePC.at.injEq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.TriePC.at.sizeOf_spec	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.dispatchFuel.eq_1	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.dispatchFuel_le	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.dispatchFuel_le._proof_1_10	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.dispatchFuel_le._proof_1_11	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.dispatchFuel_le._proof_1_9	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.eqBits_eq	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.fromRev.eq_1	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.instDecidableEqHalted.decEq._proof_1	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.instDecidableEqHalted.decEq._proof_2	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.instDecidableEqHalted.decEq._proof_3	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.instDecidableEqHalted.decEq._proof_4	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.machineCheck_eq	propext,Classical.choice,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.machineDecode.eq_1	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.machineDecode_eq	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.machineLookup_eq	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.machineNat_eq	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.machineTable.eq_1	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.machineTable.eq_2	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.machineTable.eq_def	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.machineTable_eq	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.match_sim	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.match_sim._proof_1_1	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.match_sim._proof_1_2	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.match_sim._proof_1_3	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.member_eq	propext,Classical.choice,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.member_eq._simp_1_1	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.member_eq._simp_1_2	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.member_eq._simp_1_3	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.natResult.eq_1	
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.numeral_sim	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.numeral_tape_sim	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.numeral_tape_sim._proof_1_3	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.numeral_tape_sim._proof_1_4	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.numeral_tape_sim._proof_1_5	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.numeral_tape_sim._proof_1_6	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.numeral_tape_sim._proof_1_7	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.numeral_tape_sim._unary	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.parseDigits._sparseCasesOn_3.else_eq	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.parseDigits.eq_1	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.parseDigits.eq_2	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.parseDigits.eq_3	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.parseDigits.eq_def	propext
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.parseDigits_value	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.stagedRun.eq_1	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.stagedRun_eq	propext,Classical.choice,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.trie_lookup_sim	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.trie_lookup_sim._proof_1_1	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.BitMachine.trie_lookup_sim._proof_1_2	propext,Quot.sound
+AUDIT	SatBitMachine	SatLogWidth.Encoded.run.eq_1	propext,Quot.sound
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.CallBudget.width.match_1.eq_1	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.CallBudget.width.match_1.eq_2	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.CallBudget.width.match_1.eq_3	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.checkTreeUsing.eq_1	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.checkTreeUsing.eq_2	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.checkTreeUsing.eq_def	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.checkTreeUsing.match_1.eq_1	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.checkTreeUsing.match_1.eq_2	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.checkTreeUsing_eq	propext,Classical.choice,Quot.sound
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.clauseBEq_eq	propext,Classical.choice,Quot.sound
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.clauseBEq_eq._simp_1_1	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.clauseBits_injective	propext,Classical.choice,Quot.sound
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.fromRev_append	propext,Quot.sound
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.parseDigits.match_1.eq_1	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.parseDigits.match_3.eq_1	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.parseDigits.match_3.eq_2	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.parseDigits.match_3.eq_3	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.putNat_injective	propext,Classical.choice,Quot.sound
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree._sparseCasesOn_7.else_eq	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.eq_1	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.eq_2	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.eq_3	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.eq_def	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.match_1.eq_1	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.match_3.eq_1	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.match_5.eq_1	
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.match_7.eq_1	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.match_7.eq_2	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree.match_7.eq_3	propext
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.readTree_eq	propext,Quot.sound
+AUDIT	SatBitMachine	_private.SatBitMachine.0.SatLogWidth.BitMachine.tapeResult.eq_1	
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.dense_boundary	
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.equality_block_delays_merge	
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.equality_block_merges_at_end	
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.full_expansion_leaves	propext
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.leaves.eq_1	
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.leaves.eq_2	
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.leaves.eq_def	
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.set_pure_literal	propext
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.split_on_chosen_variable	
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.xor_one_choice_stalls	
+AUDIT	SatBoundary	SatBoundary.AdaptiveOrdering.xor_two_choices_merge	
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.binaryConflict.eq_1	
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.binaryConflict_unsat	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.cached_unsat_after_learning	
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.distinct_progress_budget	
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.hiddenUnit_merge_after_learning	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.hiddenUnit_same_models	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.learn_preserves_models	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mapImages.eq_1	
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mapImages.eq_2	
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mapImages.eq_def	
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mapImages_length	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mem_mapImages	propext,Classical.choice,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mem_mapImages._simp_1_4	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mem_mapImages._simp_1_5	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mem_mapImages._simp_1_6	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mem_mapImages._simp_1_7	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mem_mapImages._simp_1_8	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.merge_via_learned_subsumption	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.mutual_subsumption_sound	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.positive_clause_cannot_drop_variable	propext,Classical.choice,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.prune_by_learned_clause	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.prune_by_renamed_cache	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.sameModels_false_iff_unsat	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.same_models_after_learning	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.satisfies_rename_iff	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.subsumesCNF_sound	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.unitCacheHit._sparseCasesOn_1.else_eq	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.unitCacheHit._sparseCasesOn_2.else_eq	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.unitCacheHit._sparseCasesOn_3.else_eq	propext
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.unitCacheHit_iff	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ConflictCaching.unitCacheHit_unsat	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.andGate.inj	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.andGate.injEq	propext
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.andGate.sizeOf_spec	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.brecOn.eq	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.eval.eq_1	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.eval.eq_2	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.eval.eq_3	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.eval.eq_4	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.eval.eq_def	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.gates.eq_1	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.gates.eq_2	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.gates.eq_3	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.gates.eq_4	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.gates.eq_def	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.input.inj	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.input.injEq	propext
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.input.sizeOf_spec	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.orGate.inj	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.orGate.injEq	propext
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.orGate.sizeOf_spec	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.Circuit.zero.sizeOf_spec	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.compilePairs.eq_1	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.compilePairs.eq_2	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.compilePairs.eq_def	
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.compilePairs_correct	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.compilePairs_gates	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.compilePairs_gates._proof_1_9	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.HiddenSelectors.eliminate_selectors	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.Path.brecOn	
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.cycle_unsat	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.flip.eq_1	
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.hiddenChain.eq_1	
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.hiddenChain_unsat	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.hiddenChain_unsat._proof_1_2	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.hiddenChain_unsat._proof_1_3	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.learn_binary_conflict_from_padded	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.learn_common_clause	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.learn_common_clause._simp_1_1	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.learn_common_clause._simp_1_2	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.learn_resolvent	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.learn_resolvent._simp_1_1	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.learn_resolvent._simp_1_2	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.learned_path_conflict	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.matched_feature_scores	
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.normalized_clause_codes	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.padded_binary_conflict_unsat	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.padded_binary_conflict_unsat._simp_1_1	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.padded_binary_conflict_unsat._simp_1_2	propext
+AUDIT	SatBoundary	SatBoundary.ImplicationCache.path_sound	propext
+AUDIT	SatBoundary	SatBoundary.InputCache.fixed_key_width_lower_bound	propext,Classical.choice,Quot.sound
+AUDIT	SatBoundary	SatBoundary.InputCache.keys.eq_1	
+AUDIT	SatBoundary	SatBoundary.InputCache.keys.eq_2	
+AUDIT	SatBoundary	SatBoundary.InputCache.keys.eq_def	
+AUDIT	SatBoundary	SatBoundary.InputCache.keys_length	propext
+AUDIT	SatBoundary	SatBoundary.InputCache.keys_nodup	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.InputCache.mem_keys_iff	propext,Classical.choice,Quot.sound
+AUDIT	SatBoundary	SatBoundary.InputCache.mem_keys_iff._simp_1_4	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ResidualCache.distinct_residual_keys	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.ResidualCache.residualKey.eq_1	
+AUDIT	SatBoundary	SatBoundary.ResidualCache.residualKey.eq_2	
+AUDIT	SatBoundary	SatBoundary.ResidualCache.residualKey.eq_def	
+AUDIT	SatBoundary	SatBoundary.ResidualCache.residualKey_injective	propext
+AUDIT	SatBoundary	SatBoundary.ResidualSubsumption.discard_entailed_branch	
+AUDIT	SatBoundary	SatBoundary.ResidualSubsumption.entails_of_clause_subsumption	
+AUDIT	SatBoundary	SatBoundary.ResidualSubsumption.patterns_eq_of_entails	Quot.sound
+AUDIT	SatBoundary	SatBoundary.SharedCircuits.factor_independent_constraint	propext
+AUDIT	SatBoundary	SatBoundary.SharedCircuits.factor_shared_guard	
+AUDIT	SatBoundary	SatBoundary.SharedCircuits.gated_group_is_true	
+AUDIT	SatBoundary	SatBoundary.SharedCircuits.input_cannot_share_both_values	
+AUDIT	SatBoundary	SatBoundary.SharedCircuits.one_value_for_both_iff	
+AUDIT	SatBoundary	SatBoundary.SharedCircuits.shared_choice_is_necessary	
+AUDIT	SatBoundary	SatBoundary.SharedCircuits.split_bool	
+AUDIT	SatBoundary	SatBoundary.SharedVariableExample.delayed_merge	
+AUDIT	SatBoundary	SatBoundary.SharedVariableExample.matching_pair_merges	
+AUDIT	SatBoundary	SatBoundary.SharedVariableExample.mismatching_pair_is_contradictory	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.SharedVariableExample.x_false	
+AUDIT	SatBoundary	SatBoundary.SharedVariableExample.x_true	
+AUDIT	SatBoundary	SatBoundary.SharedVariableExample.z_false	
+AUDIT	SatBoundary	SatBoundary.SharedVariableExample.z_true	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pair.eq_1	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pairAssignment.eq_1	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pairMask.eq_1	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pairTasks.eq_1	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pairTasks.eq_2	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pairTasks.eq_def	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pair_step	propext,Classical.choice,Quot.sound
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pair_step._proof_1_1	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pair_step._proof_1_2	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pairs.eq_1	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pairs.eq_2	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.pairs.eq_def	
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.total_tasks	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.total_tasks._proof_1_4	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.ungate	propext,Classical.choice,Quot.sound
+AUDIT	SatBoundary	SatBoundary.SharedVariableFamily.ungate._proof_1_1	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.TaskBound.children.eq_1	
+AUDIT	SatBoundary	SatBoundary.TaskBound.fixed_order_task_bound	propext,Classical.choice,Quot.sound
+AUDIT	SatBoundary	SatBoundary.TaskBound.fixed_order_task_bound._proof_1	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.TaskBound.fixed_order_task_bound._simp_1_1	propext
+AUDIT	SatBoundary	SatBoundary.TaskBound.frontier_length_le	propext,Classical.choice,Quot.sound
+AUDIT	SatBoundary	SatBoundary.residual.eq_1	
+AUDIT	SatBoundary	SatBoundary.residual_eq_of_agree_on_boundary	propext,Quot.sound
+AUDIT	SatBoundary	SatBoundary.restrictClause.eq_1	
+AUDIT	SatBoundary	_private.SatBoundary.0.List.filterMap.match_1.eq_1	
+AUDIT	SatBoundary	_private.SatBoundary.0.List.filterMap.match_1.eq_2	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.AdaptiveOrdering.leaves.match_1.eq_1	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.AdaptiveOrdering.leaves.match_1.eq_2	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.ConflictCaching.length_flatMap_constant	propext
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.ConflictCaching.unitCacheHit.match_1.eq_1	propext
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.ConflictCaching.unitCacheHit.match_1.eq_2	propext
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.HiddenSelectors.Circuit.eval.match_1.eq_1	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.HiddenSelectors.Circuit.eval.match_1.eq_2	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.HiddenSelectors.Circuit.eval.match_1.eq_3	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.HiddenSelectors.Circuit.eval.match_1.eq_4	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.HiddenSelectors.compilePairs.match_1.eq_1	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.HiddenSelectors.compilePairs.match_1.eq_2	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.ResidualCache.residualKey.match_1.eq_1	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.ResidualCache.residualKey.match_1.eq_2	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.SharedVariableFamily.filterMap_eq_self	propext
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.SharedVariableFamily.pair_vars	propext,Quot.sound
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.SharedVariableFamily.pair_vars._proof_1_6	propext,Quot.sound
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.SharedVariableFamily.pair_vars._simp_1_4	propext
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.SharedVariableFamily.pairs.match_1.eq_1	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.SharedVariableFamily.pairs.match_1.eq_2	
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.SharedVariableFamily.restrict_none_assigned	propext
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.TaskBound.children_length	propext,Quot.sound
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.TaskBound.children_length._proof_1_2	propext,Quot.sound
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.TaskBound.mem_keys_of_length	propext,Quot.sound
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.TaskBound.sum_le_length_mul	propext,Quot.sound
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.TaskBound.sum_le_length_mul._proof_1_1	propext,Quot.sound
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.any_eq_of_agree	propext
+AUDIT	SatBoundary	_private.SatBoundary.0.SatBoundary.filterMap_eq_of_agree	propext,Quot.sound
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.brecOn.eq	
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.frontier.eq_1	
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.frontier.eq_2	
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.frontier.eq_def	
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.frontier_length	propext,Quot.sound
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.frontier_length._proof_1_4	propext,Quot.sound
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.leaf.inj	
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.leaf.injEq	propext
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.leaf.sizeOf_spec	
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.split.inj	
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.split.injEq	propext
+AUDIT	SatCacheFrontier	SatCacheFrontier.FullPrefix.split.sizeOf_spec	
+AUDIT	SatCacheFrontier	SatCacheFrontier.frontierCacheLowerBound	propext,Classical.choice,Quot.sound
+AUDIT	SatCacheFrontier	_private.SatCacheFrontier.0.SatCacheFrontier.FullPrefix.frontier.match_1.eq_1	
+AUDIT	SatCacheFrontier	_private.SatCacheFrontier.0.SatCacheFrontier.FullPrefix.frontier.match_1.eq_2	
+AUDIT	SatCheckerCost	SatLogWidth.checkerSlots_le	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.checkerSlots_le._proof_1_1	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.checkerSlots_le._proof_1_2	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.checkerSlots_le._proof_1_3	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.checkerSlots_le._proof_1_4	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.checkerSlots_le._proof_1_5	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.checker_bit_bound	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.clauseCount_le_cells	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.clauseCount_le_cells._proof_1_4	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.cnfCells.eq_1	
+AUDIT	SatCheckerCost	SatLogWidth.cnfCells.eq_2	
+AUDIT	SatCheckerCost	SatLogWidth.cnfCells.eq_def	
+AUDIT	SatCheckerCost	SatLogWidth.cnfCells_append	propext
+AUDIT	SatCheckerCost	SatLogWidth.literalCount_le_cells	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.literalCount_le_cells._proof_1_4	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.literalCount_le_cells._proof_1_5	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.memberVisits.eq_1	
+AUDIT	SatCheckerCost	SatLogWidth.memberVisits.eq_2	
+AUDIT	SatCheckerCost	SatLogWidth.memberVisits.eq_def	
+AUDIT	SatCheckerCost	SatLogWidth.memberVisits_le	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.memberVisits_le._proof_1_4	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.memberVisits_le._proof_1_5	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.nodeSlots_le	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.nodeSlots_le._proof_1_1	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.nodeSlots_le._proof_1_2	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.nodeSlots_le._proof_1_3	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.nodeSlots_le._proof_1_4	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.nodeSlots_le._proof_1_5	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.nodeSlots_le._proof_1_6	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.nodeSlots_le._proof_1_7	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.nodeSlots_le._proof_1_8	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.overlapSlots_le	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.overlapSlots_le._proof_1_1	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.permutationCharge_le	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.permutationCharge_le._proof_1_1	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.permutationCharge_le._proof_1_2	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.permutationVisits.eq_1	
+AUDIT	SatCheckerCost	SatLogWidth.permutationVisits.eq_2	
+AUDIT	SatCheckerCost	SatLogWidth.permutationVisits.eq_def	
+AUDIT	SatCheckerCost	SatLogWidth.permutationVisits_le	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.permutationVisits_le._proof_1_4	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.permutationVisits_le._proof_1_5	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.placedCells_le	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.placedCells_le._proof_1_4	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.support_le_cells	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.support_le_cells._proof_1_4	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.treeCells.eq_1	
+AUDIT	SatCheckerCost	SatLogWidth.treeCells.eq_2	
+AUDIT	SatCheckerCost	SatLogWidth.treeCells.eq_def	
+AUDIT	SatCheckerCost	SatLogWidth.treeCheckSlots.eq_1	
+AUDIT	SatCheckerCost	SatLogWidth.treeCheckSlots.eq_2	
+AUDIT	SatCheckerCost	SatLogWidth.treeCheckSlots.eq_def	
+AUDIT	SatCheckerCost	SatLogWidth.treeCheckSlots_le	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.treeCheckSlots_le._proof_1_10	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.treeCheckSlots_le._proof_1_11	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.treeCheckSlots_le._proof_1_7	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.treeCheckSlots_le._proof_1_8	propext,Quot.sound
+AUDIT	SatCheckerCost	SatLogWidth.treeCheckSlots_le._proof_1_9	propext,Quot.sound
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.bagCells	propext,Quot.sound
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.bagCells._proof_1_4	propext,Quot.sound
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.cnfCells.match_1.eq_1	
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.cnfCells.match_1.eq_2	
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.memberVisits.match_1.eq_1	
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.memberVisits.match_1.eq_2	
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.permutationVisits.match_1.eq_1	
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.permutationVisits.match_1.eq_2	
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.treeCells.match_1.eq_1	
+AUDIT	SatCheckerCost	_private.SatCheckerCost.0.SatLogWidth.treeCells.match_1.eq_2	
+AUDIT	SatDecompositionChecker	SatLogWidth.checkCovered.eq_1	
+AUDIT	SatDecompositionChecker	SatLogWidth.checkCovered_spec	propext,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkCovered_spec._simp_1_2	propext,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkDecomposition.eq_1	
+AUDIT	SatDecompositionChecker	SatLogWidth.checkDecomposition_spec	propext,Classical.choice,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkDecomposition_spec._simp_1_2	propext,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkDecomposition_spec._simp_1_3	propext,Classical.choice,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkDecomposition_spec._simp_1_4	propext
+AUDIT	SatDecompositionChecker	SatLogWidth.checkOverlap.eq_1	
+AUDIT	SatDecompositionChecker	SatLogWidth.checkOverlap_spec	propext,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkOverlap_spec._simp_1_2	propext,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkTree.eq_1	
+AUDIT	SatDecompositionChecker	SatLogWidth.checkTree.eq_2	
+AUDIT	SatDecompositionChecker	SatLogWidth.checkTree.eq_def	
+AUDIT	SatDecompositionChecker	SatLogWidth.checkTree_spec	propext,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkTree_spec._simp_1_7	propext,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkTree_spec._simp_1_8	propext,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.checkTree_spec._simp_1_9	propext
+AUDIT	SatDecompositionChecker	SatLogWidth.checkedSAT_spec	propext,Classical.choice,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.overlapKey.eq_1	
+AUDIT	SatDecompositionChecker	SatLogWidth.overlapKey_spec	propext,Quot.sound
+AUDIT	SatDecompositionChecker	SatLogWidth.overlapKey_spec._simp_1_2	propext
+AUDIT	SatDecompositionChecker	SatLogWidth.valid.eq_1	
+AUDIT	SatDecompositionChecker	SatLogWidth.valid.eq_2	
+AUDIT	SatDecompositionChecker	SatLogWidth.valid.eq_def	
+AUDIT	SatDecompositionChecker	_private.SatDecompositionChecker.0.SatLogWidth.bag.match_1.eq_1	
+AUDIT	SatDecompositionChecker	_private.SatDecompositionChecker.0.SatLogWidth.bag.match_1.eq_2	
+AUDIT	SatDecompositionChecker	_private.SatDecompositionChecker.0.SatLogWidth.checkTree.match_1.eq_1	
+AUDIT	SatDecompositionChecker	_private.SatDecompositionChecker.0.SatLogWidth.checkTree.match_1.eq_2	
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.Packet.mk.inj	
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.Packet.mk.injEq	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.Packet.mk.sizeOf_spec	
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.cnfBits_ge	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.decode.eq_1	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.decode_canonical	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.decode_canonical._simp_1_3	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.decode_encode	propext,Classical.choice,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.decode_encode._proof_1_2	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.decode_encode._proof_1_3	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.encode.eq_1	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getList._sparseCasesOn_5.else_eq	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getList.eq_1	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getList.eq_2	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getList.eq_3	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getList.eq_def	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getList_put	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getLit.eq_1	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getLit.eq_2	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getLit_put	propext,Classical.choice,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getNat._sparseCasesOn_3.else_eq	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getNat.eq_1	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getNat.eq_2	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getNat.eq_3	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getNat.eq_def	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getNat_put	propext,Classical.choice,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getNat_put._proof_1_2	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getNat_put._proof_1_7	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getNat_put._unary	propext,Classical.choice,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree.eq_1	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree.eq_2	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree.eq_3	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree.eq_def	propext
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree_put	propext,Classical.choice,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree_put._proof_1_1	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree_put._proof_1_2	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree_put._proof_1_3	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree_put._proof_1_4	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree_put._proof_1_5	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.getTree_put._proof_1_6	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.packet_bit_bound	propext,Classical.choice,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.packet_bit_bound._proof_1_1	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.packet_bit_bound._proof_1_2	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.packet_bit_bound._proof_1_3	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.packet_bit_bound._proof_1_4	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.packet_bit_bound._proof_1_6	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.packet_bit_bound._proof_1_7	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.packet_bit_bound._proof_1_8	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.packet_bit_bound._proof_1_9	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putList.eq_1	
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putList.eq_2	
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putList.eq_def	
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putLit.eq_1	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putNat._proof_1	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putNat.eq_1	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putNat.eq_def	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putTree.eq_1	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putTree.eq_2	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.putTree.eq_def	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.run_encode	propext,Classical.choice,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.run_sound	propext,Classical.choice,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.treeBits_ge	propext,Quot.sound
+AUDIT	SatEncodedCost	SatLogWidth.Encoded.treeBits_ge._proof_1_4	propext,Quot.sound
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.Option.bind.match_1.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.Option.bind.match_1.eq_2	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.cnfCells_eq	propext
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getCNF_put	propext,Classical.choice,Quot.sound
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getList.match_1.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getList.match_3.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getList.match_5.eq_1	propext
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getList.match_5.eq_2	propext
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getList.match_5.eq_3	propext
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getLit.match_1.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getLit.match_1.eq_2	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getNat.match_1.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getNat.match_3.eq_1	propext
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getNat.match_3.eq_2	propext
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getNat.match_3.eq_3	propext
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getTree.match_1.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getTree.match_3.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.getTree.match_5.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.nodes_le_cells	propext,Quot.sound
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.nodes_le_cells._proof_1_1	propext,Quot.sound
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.putList.match_1.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.putList.match_1.eq_2	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.putList_count_le	propext,Quot.sound
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.putList_count_le._proof_1_4	propext,Quot.sound
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.putList_length_ge	propext,Quot.sound
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.putList_length_ge._proof_1_4	propext,Quot.sound
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.putTree.match_1.eq_1	
+AUDIT	SatEncodedCost	_private.SatEncodedCost.0.SatLogWidth.Encoded.putTree.match_1.eq_2	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.brecOn.eq	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.build.eq_1	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.build.eq_2	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.build.eq_def	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.contains.eq_1	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.contains.eq_2	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.contains.eq_3	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.contains.eq_4	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.contains.eq_def	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.contains_build	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.contains_build._simp_1_10	propext
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.contains_build._simp_1_9	propext
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.contains_insert	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.empty.sizeOf_spec	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insert.eq_1	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insert.eq_2	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insert.eq_3	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insert.eq_4	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insert.eq_5	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insert.eq_6	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insert.eq_def	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insertSteps.eq_1	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insertSteps.eq_2	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insertSteps.eq_def	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insertSteps_eq	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.insertSteps_eq._proof_1_4	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.lookupSteps.eq_1	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.lookupSteps.eq_2	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.lookupSteps.eq_3	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.lookupSteps.eq_4	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.lookupSteps.eq_def	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.lookupSteps_le	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.lookupSteps_le._proof_1_6	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.node.inj	
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.node.injEq	propext
+AUDIT	SatIndexedJoin	SatLogWidth.BitTrie.node.sizeOf_spec	
+AUDIT	SatIndexedJoin	SatLogWidth.checkedIndexedSAT.eq_1	
+AUDIT	SatIndexedJoin	SatLogWidth.checkedIndexedSAT_eq	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.checkedSAT.eq_1	
+AUDIT	SatIndexedJoin	SatLogWidth.indexedSlots.eq_1	
+AUDIT	SatIndexedJoin	SatLogWidth.indexedSlots.eq_2	
+AUDIT	SatIndexedJoin	SatLogWidth.indexedSlots.eq_def	
+AUDIT	SatIndexedJoin	SatLogWidth.indexedSlots_le	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.indexedSlots_le._proof_1_4	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.indexedSlots_le._proof_1_6	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.indexedSlots_le._simp_1_5	propext
+AUDIT	SatIndexedJoin	SatLogWidth.indexedTable.eq_1	
+AUDIT	SatIndexedJoin	SatLogWidth.indexedTable.eq_2	
+AUDIT	SatIndexedJoin	SatLogWidth.indexedTable.eq_def	
+AUDIT	SatIndexedJoin	SatLogWidth.indexedTable_eq	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.indexed_log_width_work	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.indexed_log_width_work._proof_1_1	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.indexed_log_width_work._proof_1_2	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.indexed_match	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.indexed_match._simp_1_1	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.indexed_match._simp_1_2	propext,Quot.sound
+AUDIT	SatIndexedJoin	SatLogWidth.overlapKey_length_le	propext
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.build.match_1.eq_1	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.build.match_1.eq_2	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.contains.match_1.eq_1	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.contains.match_1.eq_2	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.contains.match_1.eq_3	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.contains.match_1.eq_4	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.insert.match_1.eq_1	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.insert.match_1.eq_2	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.insert.match_3.eq_1	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.insert.match_3.eq_2	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.insert.match_3.eq_3	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.insertSteps.match_1.eq_1	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.BitTrie.insertSteps.match_1.eq_2	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.bag_le_width	propext
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.indexedTable.match_1.eq_1	
+AUDIT	SatIndexedJoin	_private.SatIndexedJoin.0.SatLogWidth.indexedTable.match_1.eq_2	
+AUDIT	SatLogWidth	SatLogWidth.Tree.brecOn.eq	
+AUDIT	SatLogWidth	SatLogWidth.Tree.empty.sizeOf_spec	
+AUDIT	SatLogWidth	SatLogWidth.Tree.node.inj	
+AUDIT	SatLogWidth	SatLogWidth.Tree.node.injEq	propext
+AUDIT	SatLogWidth	SatLogWidth.Tree.node.sizeOf_spec	
+AUDIT	SatLogWidth	SatLogWidth.agrees.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.bag.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.bag.eq_2	
+AUDIT	SatLogWidth	SatLogWidth.compatible.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.compatible_spec	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.compatible_spec._simp_1_2	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.covered.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.decideSAT.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.decideSAT_spec	propext,Classical.choice,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.extendible.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.formula.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.formula.eq_2	
+AUDIT	SatLogWidth	SatLogWidth.formula.eq_def	
+AUDIT	SatLogWidth	SatLogWidth.holds.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.key_sound	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.log_width_work	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.log_width_work._proof_1_1	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.log_width_work._proof_1_2	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.nodes.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.nodes.eq_2	
+AUDIT	SatLogWidth	SatLogWidth.nodes.eq_def	
+AUDIT	SatLogWidth	SatLogWidth.readback.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.readback_spec	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.readback_spec._simp_1_3	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.readback_spec._simp_1_4	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.rows.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.rows.eq_2	
+AUDIT	SatLogWidth	SatLogWidth.rows.eq_def	
+AUDIT	SatLogWidth	SatLogWidth.rows_cover	propext,Classical.choice,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.rows_cover._simp_1_5	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.rows_length	propext
+AUDIT	SatLogWidth	SatLogWidth.slots.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.slots.eq_2	
+AUDIT	SatLogWidth	SatLogWidth.slots.eq_def	
+AUDIT	SatLogWidth	SatLogWidth.slots_le	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.slots_le._proof_1_14	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.slots_le._proof_1_15	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.slots_le._proof_1_16	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.slots_le._proof_1_7	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.slots_le._simp_1_11	propext
+AUDIT	SatLogWidth	SatLogWidth.support.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.support.eq_2	
+AUDIT	SatLogWidth	SatLogWidth.support.eq_def	
+AUDIT	SatLogWidth	SatLogWidth.table.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.table.eq_2	
+AUDIT	SatLogWidth	SatLogWidth.table.eq_def	
+AUDIT	SatLogWidth	SatLogWidth.table_length_le	propext
+AUDIT	SatLogWidth	SatLogWidth.table_spec	propext,Classical.choice,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.table_spec._simp_1_15	propext
+AUDIT	SatLogWidth	SatLogWidth.table_spec._simp_1_16	propext,Quot.sound
+AUDIT	SatLogWidth	SatLogWidth.table_spec._simp_1_17	propext
+AUDIT	SatLogWidth	SatLogWidth.width.eq_1	
+AUDIT	SatLogWidth	SatLogWidth.width.eq_2	
+AUDIT	SatLogWidth	SatLogWidth.width.eq_def	
+AUDIT	SatLogWidth	_private.SatLogWidth.0.SatLogWidth.agrees_of_map_eq	propext,Quot.sound
+AUDIT	SatLogWidth	_private.SatLogWidth.0.SatLogWidth.bag.match_1.eq_1	
+AUDIT	SatLogWidth	_private.SatLogWidth.0.SatLogWidth.bag.match_1.eq_2	
+AUDIT	SatLogWidth	_private.SatLogWidth.0.SatLogWidth.formula_covered	propext,Quot.sound
+AUDIT	SatLogWidth	_private.SatLogWidth.0.SatLogWidth.formula_covered._simp_1_5	propext
+AUDIT	SatLogWidth	_private.SatLogWidth.0.SatLogWidth.holds_transport	
+AUDIT	SatLogWidth	_private.SatLogWidth.0.SatLogWidth.rows.match_1.eq_1	
+AUDIT	SatLogWidth	_private.SatLogWidth.0.SatLogWidth.rows.match_1.eq_2	
+AUDIT	SatLogWidth	_private.SatLogWidth.0.SatLogWidth.sum_twos	propext
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.accounting	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.accounting._proof_1_1	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.accounting._proof_1_2	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.accounting._proof_1_3	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.accounting._proof_1_4	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.accounting._proof_1_5	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.accounting._proof_1_6	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.brecOn	
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.totalWork	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.CacheRun.totalWork._proof_1_1	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.ClosedCache.hasRoot	
+AUDIT	SatNeuralCache	SatNeuralCache.ClosedCache.successors	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.conflictA.sizeOf_spec	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.conflictB.sizeOf_spec	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.left.inj	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.left.injEq	propext
+AUDIT	SatNeuralCache	SatNeuralCache.Var.left.sizeOf_spec	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.right.inj	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.right.injEq	propext
+AUDIT	SatNeuralCache	SatNeuralCache.Var.right.sizeOf_spec	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.selector.inj	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.selector.injEq	propext
+AUDIT	SatNeuralCache	SatNeuralCache.Var.selector.sizeOf_spec	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.shared.inj	
+AUDIT	SatNeuralCache	SatNeuralCache.Var.shared.injEq	propext
+AUDIT	SatNeuralCache	SatNeuralCache.Var.shared.sizeOf_spec	
+AUDIT	SatNeuralCache	SatNeuralCache.assigned._sparseCasesOn_1.else_eq	propext
+AUDIT	SatNeuralCache	SatNeuralCache.assigned.eq_1	propext
+AUDIT	SatNeuralCache	SatNeuralCache.assigned.eq_2	propext
+AUDIT	SatNeuralCache	SatNeuralCache.block.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.block.eq_2	
+AUDIT	SatNeuralCache	SatNeuralCache.boundedWidthCacheWork	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.codePool.eq_1	propext
+AUDIT	SatNeuralCache	SatNeuralCache.codePoolSize	propext
+AUDIT	SatNeuralCache	SatNeuralCache.complete.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.core.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.exponentialCacheWork	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.exponentialKeys	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_1	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_10	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_11	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_12	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_13	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_14	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_15	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_16	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_17	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_18	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_19	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_2	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_20	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_21	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_22	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_23	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_24	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_25	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_26	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_27	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_28	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_29	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_3	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_30	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_31	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_32	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_33	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_34	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_35	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_36	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_37	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_38	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_39	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_4	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_40	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_5	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_6	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_7	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_8	
+AUDIT	SatNeuralCache	SatNeuralCache.instDecidableEqVar.decEq._proof_9	
+AUDIT	SatNeuralCache	SatNeuralCache.marker.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.markerMem	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.neg.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.noPolynomialKeyBound	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.noPolynomialKeyBound._proof_1_1	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.noPolynomialKeyBound._proof_1_2	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.openSlots.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.pos.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.reachesComplete	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.reachesUnderPolicy	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.residual.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.residual_injective	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.residual_is_restriction	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.residual_unsat	propext
+AUDIT	SatNeuralCache	SatNeuralCache.residual_width	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.restrictClause.eq_1	propext
+AUDIT	SatNeuralCache	SatNeuralCache.root.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.rootInputSize	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.rootInputSize._proof_1_10	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.rootInputSize._proof_1_11	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.rootInputSize._proof_1_12	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.rootInputSize._proof_1_13	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.rootInputSize._proof_1_14	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.rootInputSize._proof_1_15	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.rootInputSize._proof_1_8	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.rootInputSize._proof_1_9	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.root_size	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.root_size._proof_1_1	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.setBit.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex.eq_1	
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex.eq_2	
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex.eq_3	
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex.eq_4	
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex.eq_5	
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex.eq_6	
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_10	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_12	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_14	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_16	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_18	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_20	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_22	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_24	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_26	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_28	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_30	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_32	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_34	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_36	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_38	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_40	propext,Quot.sound
+AUDIT	SatNeuralCache	SatNeuralCache.varIndex_injective._proof_1_8	propext,Quot.sound
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.assigned.match_1.eq_1	propext
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.assigned.match_1.eq_2	propext
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.block.match_1.eq_1	
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.block.match_1.eq_2	
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.fewerSlots	propext,Classical.choice,Quot.sound
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.fewerSlots._simp_1_1	propext
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.markerEq	propext
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.mem_openSlots	propext
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.mem_openSlots._simp_1_2	propext
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.setAgrees	propext
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.sumBound	propext,Quot.sound
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.sumBound._proof_1_1	propext,Quot.sound
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.varIndex.match_1.eq_1	
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.varIndex.match_1.eq_2	
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.varIndex.match_1.eq_3	
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.varIndex.match_1.eq_4	
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.varIndex.match_1.eq_5	
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.varIndex.match_1.eq_6	
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.whereEveryProbeCosts	propext,Quot.sound
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.whereEveryProbeCosts._proof_1_1	propext,Quot.sound
+AUDIT	SatNeuralCache	_private.SatNeuralCache.0.SatNeuralCache.whereEveryProbeCosts._proof_1_2	propext,Quot.sound
+AUDIT	SatNeuralReduction	SatNeuralReduction.Run.mk.inj	
+AUDIT	SatNeuralReduction	SatNeuralReduction.Run.mk.injEq	propext
+AUDIT	SatNeuralReduction	SatNeuralReduction.Run.mk.sizeOf_spec	
+AUDIT	SatNeuralReduction	SatNeuralReduction.checked_reduction	propext,Quot.sound
+AUDIT	SatNeuralReduction	SatNeuralReduction.phase_work_model	propext,Quot.sound
+AUDIT	SatNeuralReduction	SatNeuralReduction.probes_from_expanded_misses	propext,Quot.sound
+AUDIT	SatNeuralReduction	SatNeuralReduction.probes_from_expanded_misses._proof_1_1	propext,Quot.sound
+AUDIT	SatNeuralReduction	SatNeuralReduction.sum_le_count_mul	propext,Quot.sound
+AUDIT	SatNeuralReduction	SatNeuralReduction.sum_le_count_mul._proof_1_1	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.ClausePermutations.brecOn	
+AUDIT	SatRenamingCache	SatRenamingCache.ClosedRenamedCache.initial	
+AUDIT	SatRenamingCache	SatRenamingCache.ClosedRenamedCache.successors	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.anchor.inj	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.anchor.injEq	propext
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.anchor.sizeOf_spec	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.conflictA.sizeOf_spec	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.conflictB.sizeOf_spec	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.hub.sizeOf_spec	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.marker.inj	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.marker.injEq	propext
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.marker.sizeOf_spec	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.selector.inj	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.selector.injEq	propext
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.selector.sizeOf_spec	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.tag.inj	
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.tag.injEq	propext
+AUDIT	SatRenamingCache	SatRenamingCache.Vertex.tag.sizeOf_spec	
+AUDIT	SatRenamingCache	SatRenamingCache.actualResidual	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.assigned._sparseCasesOn_1.else_eq	propext
+AUDIT	SatRenamingCache	SatRenamingCache.assigned.eq_1	propext
+AUDIT	SatRenamingCache	SatRenamingCache.assigned.eq_2	propext
+AUDIT	SatRenamingCache	SatRenamingCache.block.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.bridge.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.choice.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.choice.eq_2	
+AUDIT	SatRenamingCache	SatRenamingCache.componentSatisfiable	propext,Classical.choice,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.connected	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.connectedResidualsClauseBound	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.connectedResidualsClauseBound._proof_1_10	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.connectedResidualsClauseBound._proof_1_7	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.connectedResidualsClauseBound._proof_1_8	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.connectedResidualsClauseBound._proof_1_9	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.core.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.degree.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.exponentialRenamedKeys	propext,Classical.choice,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.exponentialRenamedProbes	propext,Classical.choice,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.formulaRenamingPreservesOccurrences	propext
+AUDIT	SatRenamingCache	SatRenamingCache.formulaRenamingSatisfiable	propext,Classical.choice,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_1	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_10	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_11	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_12	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_13	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_14	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_15	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_16	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_17	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_18	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_19	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_2	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_20	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_21	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_22	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_23	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_24	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_25	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_26	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_27	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_28	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_29	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_3	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_30	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_31	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_32	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_33	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_34	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_35	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_36	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_37	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_38	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_39	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_4	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_40	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_41	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_42	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_43	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_44	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_45	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_46	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_47	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_48	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_49	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_5	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_50	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_51	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_52	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_53	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_54	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_6	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_7	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_8	
+AUDIT	SatRenamingCache	SatRenamingCache.instDecidableEqVertex.decEq._proof_9	
+AUDIT	SatRenamingCache	SatRenamingCache.markerClause.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.neg.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.pos.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.residual.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.residualWidth	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.residualsDistinctUnderRenaming	propext,Classical.choice,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.residualsDistinctUnderRenaming._proof_1_3	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.residualsDistinctUnderRenaming._proof_1_4	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.residualsDistinctUnderRenaming._proof_1_5	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.residualsDistinctUnderRenaming._proof_1_6	propext,Quot.sound
+AUDIT	SatRenamingCache	SatRenamingCache.restrictClause.eq_1	propext
+AUDIT	SatRenamingCache	SatRenamingCache.stem.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.tagCount.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.tags.eq_1	
+AUDIT	SatRenamingCache	SatRenamingCache.unsatisfiable	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.anchorNeg	propext,Quot.sound
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.anchorNeg._simp_1_6	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.anchorPos	propext,Quot.sound
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.anchorPos._simp_1_6	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.assigned.match_1.eq_1	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.assigned.match_1.eq_2	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.blockAnchorPosDegree	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.blockNegDegree	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.choice.match_1.eq_1	
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.choice.match_1.eq_2	
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.degreeAppend	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.degreeCons	
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.degreeFlatMap	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraNeg._sparseCasesOn_1.else_eq	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraNeg._sparseCasesOn_2.else_eq	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraNeg.eq_1	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraNeg.eq_2	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraNeg.match_1.eq_1	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraNeg.match_1.eq_2	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraPos._sparseCasesOn_1.else_eq	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraPos.eq_1	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraPos.eq_2	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraPos.match_1.eq_1	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.extraPos.match_1.eq_2	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.innerPermFlatten	
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.innerPermSatisfies	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.mapCount	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.mapCount._simp_1_1	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.notAnchorSmall	propext,Quot.sound
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.notAnchorSmall._simp_1_6	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.permFlatten	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.permFlatten._simp_1_1	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.sumSingle	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.sumZeros	
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.tagAnchorPosDegree	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.tagNegDegree	propext
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.tailNegBound	propext,Quot.sound
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.undecided.eq_1	
+AUDIT	SatRenamingCache	_private.SatRenamingCache.0.SatRenamingCache.undecided.eq_2	
+AUDIT	SatResolutionCache	SatResolutionCache.Derives.brecOn	
+AUDIT	SatResolutionCache	SatResolutionCache.expandCache	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.expandInputs	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.expandInputs._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.expandInputs._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.learnFromCache	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.liftGuard	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.liftGuard._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.liftGuard._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.liftGuard._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.liftRefutation	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.liftRestrictedRefutation	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.renameClause.eq_1	
+AUDIT	SatResolutionCache	SatResolutionCache.restrict_covered	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.splitRefutation	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.splitRefutation._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.transport	propext,Quot.sound
+AUDIT	SatResolutionCache	SatResolutionCache.transport_refutation	propext,Quot.sound
+AUDIT	SatResolutionCache	_private.SatResolutionCache.0.SatResolutionCache.rename_subset	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.Has.mono	
+AUDIT	SatResolutionCook	SatResolutionCook.Has.ofMem	
+AUDIT	SatResolutionCook	SatResolutionCook.Inputs.gate	
+AUDIT	SatResolutionCook	SatResolutionCook.Inputs.mono	
+AUDIT	SatResolutionCook	SatResolutionCook.Inputs.oldCollision	
+AUDIT	SatResolutionCook	SatResolutionCook.Inputs.oldRow	
+AUDIT	SatResolutionCook	SatResolutionCook.UnitPlan.addList	propext
+AUDIT	SatResolutionCook	SatResolutionCook.UnitPlan.addReason	propext
+AUDIT	SatResolutionCook	SatResolutionCook.UnitPlan.brecOn	
+AUDIT	SatResolutionCook	SatResolutionCook.UnitPlan.finish	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.UnitPlan.normalize	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.addCollisions	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.addGates	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.addRows	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.additionCount.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.additionCount.eq_2	
+AUDIT	SatResolutionCook	SatResolutionCook.additionCount.eq_def	
+AUDIT	SatResolutionCook	SatResolutionCook.additionCountClosed	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.additionCountClosed._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.additionCountQuartic	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.additionCountQuartic._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.additionCountQuartic._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.collision.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.collisionAid.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.collisionJobs.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.collisionJobsValid	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.collisionsBlock.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.flip_neg	
+AUDIT	SatResolutionCook	SatResolutionCook.flip_pos	
+AUDIT	SatResolutionCook	SatResolutionCook.gateBlock.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.gridFormula.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.nativeFormula	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.neg.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.pigeonholeDrat	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.pos.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid._proof_1_10	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid._proof_1_11	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid._proof_1_12	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid._proof_1_5	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid._proof_1_6	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid._proof_1_7	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid._proof_1_8	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.reduceGrid._proof_1_9	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.refuteGrid	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.roundCost.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.roundCostExact	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.roundCostExact._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionCook	SatResolutionCook.row.eq_1	
+AUDIT	SatResolutionCook	SatResolutionCook.shift.eq_1	
+AUDIT	SatResolutionCook	SatResolutionDrat.cookGate.eq_1	
+AUDIT	SatResolutionCook	SatResolutionPigeonhole.collisionClauses.eq_1	
+AUDIT	SatResolutionCook	SatResolutionRup.rejected.eq_1	
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.addRejected	
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.additionCount.match_1.eq_1	
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.additionCount.match_1.eq_2	
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionAidRup	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionAidRup._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionAidRup._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionAidRup._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionAidRup._proof_1_8	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionAidRup._proof_1_9	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionAidRup._simp_1_5	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionJobMem	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup._proof_1_10	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup._proof_1_11	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup._proof_1_12	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup._proof_1_13	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup._proof_1_14	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup._proof_1_15	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup._simp_1_3	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup._simp_1_4	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.collisionRup._simp_1_5	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.gateFresh	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.gateMember	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.gridFresh	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.gridFresh._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.oldCollisions	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.oldCollisions._simp_1_2	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.oldRows	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.oldVarBound	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.pairBounds	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rejectedAppend	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rejectsGuard	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rejectsUnit	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rowMember	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rowStep	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rowStep._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rowStep._proof_1_5	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rowStep._proof_1_6	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rowStep._proof_1_7	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rowStep._proof_1_8	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.rowStep._simp_1_10	propext
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.twicePairs	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.twicePairs._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCook	_private.SatResolutionCook.0.SatResolutionCook.twicePairs._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.Critical.injective	
+AUDIT	SatResolutionCritical	SatResolutionCritical.Critical.omittedAt	
+AUDIT	SatResolutionCritical	SatResolutionCritical.Critical.omittedInRange	
+AUDIT	SatResolutionCritical	SatResolutionCritical.Critical.onto	
+AUDIT	SatResolutionCritical	SatResolutionCritical.Critical.placed	
+AUDIT	SatResolutionCritical	SatResolutionCritical.Critical.swapOmitted	propext
+AUDIT	SatResolutionCritical	SatResolutionCritical.Hits.eq_1	
+AUDIT	SatResolutionCritical	SatResolutionCritical.RestrictedHits.eq_1	
+AUDIT	SatResolutionCritical	SatResolutionCritical.RestrictedHits.eq_2	
+AUDIT	SatResolutionCritical	SatResolutionCritical.allEdges	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.badCountResolution	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.badResolution	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.badRows.eq_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.bottleneck	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.bottleneck._proof_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.bottleneck._proof_1_2	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_10	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_11	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_5	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_6	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_7	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_8	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.criticalExists._proof_1_9	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.divModVar	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.divModVar._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.edgeOfSwap	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.edgeOfSwap._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.emptyBad	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.expandLiteral.eq_1	
+AUDIT	SatResolutionCritical	SatResolutionCritical.expandLiteral_correct	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.expandLiteral_correct._proof_1_7	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.expandLiteral_correct._proof_1_8	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.expandLiteral_correct._simp_1_6	propext
+AUDIT	SatResolutionCritical	SatResolutionCritical.expand_correct	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.goodRows.eq_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyEdge	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyEdge._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyEdge._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyEdge._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyEdge._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyEdge._proof_1_5	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyEdge._proof_1_6	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyEdge._simp_1_7	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyRestriction	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyRestriction._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyRestriction._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.greedyRestriction._proof_1_5	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.incidence._proof_1	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.incidence.eq_1	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.initialBadCount	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.literalTrue.eq_1	
+AUDIT	SatResolutionCritical	SatResolutionCritical.mem_badRows	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.mem_badRows._simp_1_2	propext
+AUDIT	SatResolutionCritical	SatResolutionCritical.mem_goodRows	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.mem_goodRows._simp_1_2	propext
+AUDIT	SatResolutionCritical	SatResolutionCritical.pigeonholeWideLine	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.pigeonholeWideLine._proof_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.pigeonholeWideLine._proof_1_2	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.resolutionSound	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.restrictEdges.eq_1	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.restrictEdges_correct	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.restrictEdges_correct._proof_1_10	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.restrictEdges_correct._proof_1_9	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.rows_partition	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.rows_partition._proof_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.rows_partition._proof_1_2	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.standard.eq_1	
+AUDIT	SatResolutionCritical	SatResolutionCritical.supportedWidth.eq_1	propext,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.swap.eq_1	
+AUDIT	SatResolutionCritical	SatResolutionCritical.widthFromBadRows	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionCritical.widthFromBadRows._proof_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	SatResolutionPigeonhole.pairs.eq_1	
+AUDIT	SatResolutionCritical	SatResolutionPigeonhole.pairs.eq_2	
+AUDIT	SatResolutionCritical	SatResolutionPigeonhole.pairs.eq_def	
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.RestrictedHits.match_1.eq_1	
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.RestrictedHits.match_1.eq_2	
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.badCount.eq_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.doubleCount	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.emptyBadCount	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.emptyBadCount._simp_1_1	propext
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.initialBad	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.initialBad._proof_1_12	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.initialBad._proof_1_13	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.initialBad._simp_1_1	propext
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.picked.eq_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.picked_spec	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.sumIndicators	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.sumIndicators._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.sumLower	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.sumLower._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.sumMapAdd	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.sumMapAdd._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.sumUpper	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionCritical.sumUpper._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionPigeonhole.pairs.match_1.eq_1	
+AUDIT	SatResolutionCritical	_private.SatResolutionCritical.0.SatResolutionPigeonhole.pairs.match_1.eq_2	
+AUDIT	SatResolutionDag	SatResolutionDag.CacheRun.brecOn	
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.assignment.eq_1	
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.assignments.eq_1	propext
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.assignments.eq_2	propext
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.assignments.eq_def	propext
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.assignments_length	propext
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.assignments_nodup	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.conflict.eq_1	
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.containsFalse	propext
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.exponentialGuards	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.isAssigned.eq_1	
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.oneLine	propext
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.replay	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.GuardFamily.subset_iff	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.PlainTrace.brecOn	
+AUDIT	SatResolutionDag	SatResolutionDag.Step.mono	
+AUDIT	SatResolutionDag	SatResolutionDag.Trace.append	propext
+AUDIT	SatResolutionDag	SatResolutionDag.Trace.boundBySupport	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.Trace.brecOn	
+AUDIT	SatResolutionDag	SatResolutionDag.Trace.removeDuplicates	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.Trace.removeSubsumed	propext
+AUDIT	SatResolutionDag	SatResolutionDag.Trace.removeSubsumedRefutation	propext
+AUDIT	SatResolutionDag	SatResolutionDag.Trace.toPlain	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.Trace.toPlain._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.Trace.toPlain._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.cacheBlock	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.compile	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.compile._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.compilePlainRefutation	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.compileRefutation	propext,Quot.sound
+AUDIT	SatResolutionDag	SatResolutionDag.translateTrace	propext,Quot.sound
+AUDIT	SatResolutionDag	_private.SatResolutionDag.0.SatResolutionDag.GuardFamily.assignments.match_1.eq_1	
+AUDIT	SatResolutionDag	_private.SatResolutionDag.0.SatResolutionDag.GuardFamily.assignments.match_1.eq_2	
+AUDIT	SatResolutionDag	_private.SatResolutionDag.0.SatResolutionDag.GuardFamily.coversConflict	propext,Quot.sound
+AUDIT	SatResolutionDag	_private.SatResolutionDag.0.SatResolutionDag.resolve_subset	propext,Quot.sound
+AUDIT	SatResolutionDag	_private.SatResolutionDag.0.SatResolutionDag.restrictionCovers	propext,Quot.sound
+AUDIT	SatResolutionDag	_private.SatResolutionDag.0.SatResolutionDag.translateStep	propext,Quot.sound
+AUDIT	SatResolutionDag	_private.SatResolutionDag.0.SatResolutionDag.translated_subset	propext,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.DratTrace.brecOn	
+AUDIT	SatResolutionDrat	SatResolutionDrat.ExtendedTrace.brecOn	
+AUDIT	SatResolutionDrat	SatResolutionDrat.asymmetric.eq_1	
+AUDIT	SatResolutionDrat	SatResolutionDrat.dratPreservesSatisfiability	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.extendedResolutionToDrat	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.freshPivotBreaksProjection	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.freshPivotBreaksProjection._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.introduceAnd	propext,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.introduceCookGate	propext,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.pigeonholeDratUpperOfExtended	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.projectRatOn	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.projectRup	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.ratPreservesSatisfiability	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.repair.eq_1	
+AUDIT	SatResolutionDrat	SatResolutionDrat.resolventRup	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.rupSound	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionDrat	SatResolutionDrat.vacuousRat	
+AUDIT	SatResolutionDrat	_private.SatResolutionDrat.0.SatResolutionDrat.asymmetricBlocked	propext,Quot.sound
+AUDIT	SatResolutionDrat	_private.SatResolutionDrat.0.SatResolutionDrat.asymmetricSurvives	propext
+AUDIT	SatResolutionDrat	_private.SatResolutionDrat.0.SatResolutionDrat.extensionRat	propext
+AUDIT	SatResolutionDrat	_private.SatResolutionDrat.0.SatResolutionDrat.falsifiesCons	propext
+AUDIT	SatResolutionDrat	_private.SatResolutionDrat.0.SatResolutionDrat.flipFalse	propext
+AUDIT	SatResolutionDrat	_private.SatResolutionDrat.0.SatResolutionDrat.keepAsymmetric	propext
+AUDIT	SatResolutionDrat	_private.SatResolutionDrat.0.SatResolutionDrat.pivotAbsent	
+AUDIT	SatResolutionDrat	_private.SatResolutionDrat.0.SatResolutionDrat.propagationSound	propext
+AUDIT	SatResolutionDrat	_private.SatResolutionDrat.0.SatResolutionDrat.repairOnlyLosesComplement	propext
+AUDIT	SatResolutionParameters	SatResolutionCache.restrict.eq_1	
+AUDIT	SatResolutionParameters	SatResolutionDag.translated.eq_1	
+AUDIT	SatResolutionParameters	SatResolutionParameters.allTrueResidual	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.cachePrefix	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.cachePrefix._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.cachePrefix._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.cachePrefix._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.cachePrefix._proof_1_6	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.cacheRefutation	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.excludesFixedBudgets	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.excludesFixedBudgets._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.fixedHitFootprint	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.formula.eq_1	
+AUDIT	SatResolutionParameters	SatResolutionParameters.negative.eq_1	
+AUDIT	SatResolutionParameters	SatResolutionParameters.ordinaryPrefix	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.ordinaryPrefix._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.ordinaryPrefix._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.ordinaryPrefix._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.ordinaryRefutation	propext,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.pureExact	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.pureLowerBound	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.replayTradeoff	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	SatResolutionParameters.singleHitRefutation	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.Shape.next	propext,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.Shape.next._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.assignedBelow.eq_1	
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.baseShape	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.filter_ne_length	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.keepNextNegative	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.negative_nodup	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.negative_only	propext,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.negative_succ	propext
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.prefixAssigned	propext,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.rename_id	propext
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.resolventShape	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.resolventShape._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.resolventShape._simp_1_1	propext
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.traceShape	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionParameters	_private.SatResolutionParameters.0.SatResolutionParameters.trimmedStepGuard	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.flatMap_length	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.flatMap_length._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.formula.eq_1	
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.holes.eq_1	
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.inputSize	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.inputSize._proof_1_6	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.pair_mem	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.pigeons.eq_1	
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.positiveClauses.eq_1	
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.size.eq_1	
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.superpolynomialReplay	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.superpolynomialReplay._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.superpolynomialReplay._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.superpolynomialReplay._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.transfer	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.transfer._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.unsatisfiable	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.unsatisfiable._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.var.eq_1	
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.var_injective_on_holes	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.var_injective_on_holes._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	SatResolutionPigeonhole.var_injective_on_holes._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	_private.SatResolutionPigeonhole.0.SatResolutionPigeonhole.flattened_length	propext,Quot.sound
+AUDIT	SatResolutionPigeonhole	_private.SatResolutionPigeonhole.0.SatResolutionPigeonhole.flattened_length._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Dag.add	propext
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.DagWith.brecOn	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.apply.eq_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.apply.eq_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.apply.eq_def	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.brecOn.eq	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.empty	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.matchPair.congr_simp	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.matchPair.inj	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.matchPair.injEq	propext
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.matchPair.sizeOf_spec	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Plan.nil.sizeOf_spec	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.dag	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.empty	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.good	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.mk.congr_simp	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.mk.inj	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.mk.injEq	propext
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.mk.sizeOf_spec	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.restrict._proof_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.restrict._proof_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.restrict._proof_3	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.restrict._proof_4	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Refutation.wf	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.Rejects.eq_1	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.WellFormed.eq_1	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagGridWideLine	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagGridWideLine._proof_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagGridWideLine._proof_1_5	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagGridWideLine._proof_1_6	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagGridWideLine._proof_1_7	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagWideLine	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagWideLine._proof_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagWideLine._proof_1_2	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagWideLine._proof_1_6	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.dagWideLine._proof_1_7	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.discardBlock.eq_1	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.discardBlockPositive	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.discardBlockPositive._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.discardBlockPositive._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.expandWellFormed	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.expandWellFormed._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.fromPigeonhole._proof_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.fromPigeonhole._proof_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.fromPigeonhole._proof_3	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.fromPigeonhole.eq_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.fromPure	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.grid.eq_1	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.gridLength	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.gridNodup	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.initialBaseGood	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.initialBaseGood._proof_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.lift.eq_1	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.liftCritical	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.liftCritical._simp_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.mem_grid	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.pigeonholeExponential	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.pigeonholeExponentialOfLe	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.pigeonholeExponentialOfLe._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.pigeonholeReplayExponential	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.pigeonholeSuperpolynomialReplay	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.pigeonholeSuperpolynomialResolution	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.pigeonholeSuperpolynomialResolution._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.polynomialVsExponential	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.polynomialVsExponential._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.polynomialVsExponential._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.polynomialVsExponential._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.polynomialVsExponential._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.polynomialVsExponential._proof_1_5	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.polynomialVsExponential._proof_1_6	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.pureRefutationRestricts	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.reduce.eq_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.reduce.eq_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.reduceEdge.eq_1	
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.reduceTruth	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.reduceTruth._proof_1_7	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.reduceWellFormed	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.refutationExponential	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.refutationExponentialWith	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.refutationExponentialWith._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.refutationExponentialWith._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.restrictBase	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.restrictDag	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.restrictRefutation	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.restrictRepeated	propext,Quot.sound
+AUDIT	SatResolutionRestriction	SatResolutionRestriction.wideLines.eq_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.Plan.apply.match_1.eq_1	
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.Plan.apply.match_1.eq_2	
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.badList.eq_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.badList.eq_2	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.badListInference	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.badListInference._simp_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.badListNodup	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.baseSmall	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.countAfterRestriction	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.countPositive	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.countPositive._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.countPositive._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.countPositive._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.countPositive._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.countPositive._proof_1_5	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.dagBottleneck	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.dagBottleneck._proof_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.delete_insert	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.delete_insert._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.delete_insert._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.delete_lt	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.delete_lt._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.delete_lt._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.exponentialCount	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.exponentialCount._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.exponentialCount._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.greedyStep	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.greedyStep._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.greedyStep._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.greedyStep._proof_1_5	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.greedyStep._proof_1_7	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.greedyStep._proof_1_8	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.insert_delete	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.insert_delete._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.insert_delete._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.insert_lt	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.insert_lt._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.insert_lt._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.insert_ne	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.insert_ne._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.insert_ne._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.lePowerTwo	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.lePowerTwo._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.mem_badList	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.nodupMap	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.pairsQuadratic	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.pairsQuadratic._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.parentCount	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.parentCount._proof_1_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.reduce.match_1.eq_1	
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.reduce.match_1.eq_2	
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.reduceTo	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.reduceTo._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.reduceTo._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.reduceWidth	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.reject_some	
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.runGreedy	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.runGreedy._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.runGreedy._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.runGreedy._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.sizeCubic	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.sizeCubic._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.sizeCubic._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.sizeCubic._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.sizeCubic._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.squareLePowerTwo	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.squareLePowerTwo._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.squareLePowerTwo._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.squareLePowerTwo._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.squareLePowerTwo._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.wideLines_length	propext,Quot.sound
+AUDIT	SatResolutionRestriction	_private.SatResolutionRestriction.0.SatResolutionRestriction.wideMem	propext,Quot.sound
+AUDIT	SatResolutionRup	SatResolutionRup.Propagates.brecOn	
+AUDIT	SatResolutionRup	SatResolutionRup.Propagates.consistent	propext
+AUDIT	SatResolutionRup	SatResolutionRup.RupTrace.brecOn	
+AUDIT	SatResolutionRup	SatResolutionRup.Tautological.eq_1	
+AUDIT	SatResolutionRup	SatResolutionRup.compile	propext,Quot.sound
+AUDIT	SatResolutionRup	SatResolutionRup.compileRefutation	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRup	SatResolutionRup.coveredByPivot	propext,Quot.sound
+AUDIT	SatResolutionRup	SatResolutionRup.equalBudget	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRup	SatResolutionRup.flip.eq_1	
+AUDIT	SatResolutionRup	SatResolutionRup.flip_flip	
+AUDIT	SatResolutionRup	SatResolutionRup.fromPure	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRup	SatResolutionRup.pigeonholeRupExponential	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRup	SatResolutionRup.pigeonholeRupSuperpolynomial	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRup	SatResolutionRup.unwind	propext,Quot.sound
+AUDIT	SatResolutionRup	SatResolutionRup.unwind._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRup	_private.SatResolutionRup.0.SatResolutionRup.consistentCons	propext
+AUDIT	SatResolutionRup	_private.SatResolutionRup.0.SatResolutionRup.learnResolvent	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRup	_private.SatResolutionRup.0.SatResolutionRup.notTautOfSubset	
+AUDIT	SatResolutionRup	_private.SatResolutionRup.0.SatResolutionRup.represented	
+AUDIT	SatResolutionRup	_private.SatResolutionRup.0.SatResolutionRup.resolveRejected	propext
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.AddTrace.brecOn	
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.Survives.eq_1	
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.keep.eq_1	
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.keepTautological	propext
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.mem_keep	propext
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.pigeonholeAdditionExponential	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.pigeonholeAdditionExponential._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.pigeonholeAdditionExponential._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.pigeonholeAdditionExponential._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.pigeonholeAdditionExponential._proof_1_4	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.pigeonholeAdditionExponential._proof_1_5	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.pigeonholeAdditionProduct	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.project.eq_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectCNF.eq_1	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectConflict	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectPigeonhole	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectPigeonhole._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectPropagation	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectPropagation._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectTrace	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectTrace._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectWitness	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.projectedPropagationBudget	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	SatResolutionRupAdditions.vocabulary.eq_1	
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.dropCons	propext
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.keepCons	propext
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.keepNonTautological	propext
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.keepSubset	propext
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.pairEndpoints	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.pigeonholeLiteralBound	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.projectedMem	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.propagatedInRange	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.propagatedVariablesNodup	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.rejectProjection	propext
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.squareStep	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.squareStep._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.survivalSubset	
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.survivesCons	propext
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.varInRange	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.vocabularyGrowth	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.vocabularyGrowth._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.vocabularyGrowth._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionRupAdditions	_private.SatResolutionRupAdditions.0.SatResolutionRupAdditions.vocabularyGrowth._proof_1_3	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.BoundedReplay.brecOn	
+AUDIT	SatResolutionSlice	SatResolutionSlice.BoundedReplay.traceAndSupport	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.PureTrace.brecOn	
+AUDIT	SatResolutionSlice	SatResolutionSlice.boundedReplayPure	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.boundedReplay_refutation	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.linePool_length	propext
+AUDIT	SatResolutionSlice	SatResolutionSlice.linePool_mem	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.lowerBoundTransfers	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.paddedHitsCollapse	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.relevantGuard.eq_1	
+AUDIT	SatResolutionSlice	SatResolutionSlice.relevantGuard_false	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.removeWeakening	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.removeWeakening._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.removeWeakeningRefutation	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.replayRelevant	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.replaySliced	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.resolvent.eq_1	
+AUDIT	SatResolutionSlice	SatResolutionSlice.slice	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.sliceRefutation	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.sublist_mem	propext,Quot.sound
+AUDIT	SatResolutionSlice	SatResolutionSlice.sublists.eq_1	
+AUDIT	SatResolutionSlice	SatResolutionSlice.sublists.eq_2	
+AUDIT	SatResolutionSlice	SatResolutionSlice.sublists.eq_def	
+AUDIT	SatResolutionSlice	SatResolutionSlice.sublists_length	propext
+AUDIT	SatResolutionSlice	SatResolutionSlice.unassignedWitnesses	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionSlice	_private.SatResolutionSlice.0.SatResolutionSlice.Step.dependencies	propext,Quot.sound
+AUDIT	SatResolutionSlice	_private.SatResolutionSlice.0.SatResolutionSlice.filterCover	propext,Quot.sound
+AUDIT	SatResolutionSlice	_private.SatResolutionSlice.0.SatResolutionSlice.pivotAbsent	propext
+AUDIT	SatResolutionSlice	_private.SatResolutionSlice.0.SatResolutionSlice.stripPivot	propext,Quot.sound
+AUDIT	SatResolutionSlice	_private.SatResolutionSlice.0.SatResolutionSlice.sublists.match_1.eq_1	
+AUDIT	SatResolutionSlice	_private.SatResolutionSlice.0.SatResolutionSlice.sublists.match_1.eq_2	
+AUDIT	SatResolutionStrong	SatResolutionStrong.ClauseDagWith.addBoolean	propext,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.ClauseDagWith.brecOn	
+AUDIT	SatResolutionStrong	SatResolutionStrong.baseWithExtras	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.criticalOfBoolean	propext,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.expandDag	propext,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.functionalOntoExponential	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.functionalOntoExponentialWith	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.functionalityValid	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.growingFanInExponential	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.holesForFanIn_cubic	propext,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.holesForFanIn_cubic._proof_1_1	propext,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.holesForFanIn_cubic._proof_1_2	propext,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.ontoValid	propext,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.strongerExponential	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.strongerExponentialWith	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionStrong	SatResolutionStrong.unboundedFanInOneLine	propext,Classical.choice,Quot.sound
+AUDIT	SatResolutionStrong	_private.SatResolutionStrong.0.SatResolutionStrong.distinctPair	propext,Quot.sound
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.alignmentClassBound	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.alignmentDefect	propext,Quot.sound
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.exterior.eq_1	
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.exteriorBitsFromExpansion	propext,Quot.sound
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.fruchtAlignmentDefect	propext
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.fruchtConnectedPaths	
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.fruchtDifferentCuts	
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.fruchtLabelInjective	propext
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.fruchtNoPropagation	
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.fruchtSameCanonicalResidual	propext
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.fruchtSortedClausePerm	
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.fruchtSortedLiteralPerm	
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.hiddenEncodingSound	propext
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.labelledDeletionDetermined	propext
+AUDIT	SatTseitinAlignment	SatTseitinAlignment.visible.eq_1	
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.filterCountUnion	propext,Quot.sound
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.filterCountUnion._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.filterCountUnion._proof_1_2	propext,Quot.sound
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.filterCountUnion._proof_1_3	propext,Quot.sound
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.filterCountUnion._proof_1_4	propext,Quot.sound
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.filterCountUnion._proof_1_5	propext,Quot.sound
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.filterCountUnion._proof_1_6	propext,Quot.sound
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.insertOrdered.eq_1	
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.insertOrdered.eq_2	
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.insertOrdered.eq_def	
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.insertOrdered.match_1.eq_1	
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.insertOrdered.match_1.eq_2	
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.insertOrdered_perm	
+AUDIT	SatTseitinAlignment	_private.SatTseitinAlignment.0.SatTseitinAlignment.orderBy_perm	
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.EmbeddingTrace.brecOn	propext
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.RestrictedStep.mk.inj	
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.RestrictedStep.mk.injEq	propext
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.RestrictedStep.mk.sizeOf_spec	
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.actualSupportPasses	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.afterParent.eq_1	
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.alignmentsOnSupport	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.anchorCandidate	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.anchoredInjectiveBound	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.annotatedTrace	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.atAnchor.eq_1	
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.candidates.eq_1	propext
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.candidatesBound	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.commonNeighborUnique	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.extensions.eq_1	propext
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.extensions.eq_2	propext
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.extensions.eq_def	propext
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.extensionsBound	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.feasibleSupportBound	propext,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.fixtureNeighbors._proof_1	propext
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.fixtureSmallAlignment	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.fixtureSmallSupports	propext
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.fixtureTableCorrect	propext
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.forcedByOccupiedNeighbors	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.forcedByTwoAnchors	
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.passesB_complete	propext,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.predecessorCandidate	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.traceIncluded	propext,Quot.sound
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.withPredecessors.eq_1	
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.withPredecessors.eq_2	
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.withPredecessors.eq_def	
+AUDIT	SatTseitinBoundarySupports	SatTseitinBoundarySupports.withPredecessors_length	propext
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.commonListUnique	propext,Quot.sound
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.commonListUnique._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.extensions.match_1.eq_1	
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.extensions.match_1.eq_2	
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.fixtureIntersection	propext
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.sumCompare	propext,Quot.sound
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.sumCompare._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.sumLe	propext,Quot.sound
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.sumLe._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.withPredecessors.match_1.eq_1	
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.withPredecessors.match_1.eq_2	
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.withPredecessors.match_3.eq_1	
+AUDIT	SatTseitinBoundarySupports	_private.SatTseitinBoundarySupports.0.SatTseitinBoundarySupports.withPredecessors.match_3.eq_2	
+AUDIT	SatTseitinCache	SatTseitinCache.PivotOrder.brecOn	
+AUDIT	SatTseitinCache	SatTseitinCache.PivotOrder.congr_simp	Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.ReachFromThree.brecOn	propext
+AUDIT	SatTseitinCache	SatTseitinCache.allBits.eq_1	
+AUDIT	SatTseitinCache	SatTseitinCache.chargeAfter.congr_simp	Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.chargeAfter.eq_1	
+AUDIT	SatTseitinCache	SatTseitinCache.explored._proof_1	propext
+AUDIT	SatTseitinCache	SatTseitinCache.explored.eq_1	propext
+AUDIT	SatTseitinCache	SatTseitinCache.explored.eq_2	propext
+AUDIT	SatTseitinCache	SatTseitinCache.explored.eq_def	propext
+AUDIT	SatTseitinCache	SatTseitinCache.fruchtCNFCollision	
+AUDIT	SatTseitinCache	SatTseitinCache.fruchtRemainingConnected	propext,Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.fruchtRigid	propext,Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.fruchtRigid._proof_1_4	propext,Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.fruchtRigid._proof_1_5	propext,Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.fruchtRigid._simp_1_2	propext,Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.fruchtRigid._simp_1_3	propext
+AUDIT	SatTseitinCache	SatTseitinCache.hit.congr_simp	Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.hit.eq_1	
+AUDIT	SatTseitinCache	SatTseitinCache.inTriangle.eq_1	
+AUDIT	SatTseitinCache	SatTseitinCache.labelledCharges.eq_1	propext
+AUDIT	SatTseitinCache	SatTseitinCache.labelledCharges_count	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.leafPropagates	propext
+AUDIT	SatTseitinCache	SatTseitinCache.neighborHas.eq_1	
+AUDIT	SatTseitinCache	SatTseitinCache.noResidualUnitsOrConflict	
+AUDIT	SatTseitinCache	SatTseitinCache.parity.congr_simp	Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.parity.eq_1	
+AUDIT	SatTseitinCache	SatTseitinCache.parity_append	propext
+AUDIT	SatTseitinCache	SatTseitinCache.pivotOrder_injective	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.restrictParity	propext,Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.triangle_cache_collision	propext,Quot.sound
+AUDIT	SatTseitinCache	SatTseitinCache.triangle_zero	propext
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.baseColors	propext
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.connectedCertificate	propext
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.distinctFinalColors	propext
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.explored.match_1.eq_1	
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.explored.match_1.eq_2	
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.explored_sound	propext,Quot.sound
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.explored_sound._simp_1_4	propext,Quot.sound
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.explored_sound._simp_1_5	propext
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.foldAbsent	propext
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.parity_zero	propext
+AUDIT	SatTseitinCache	_private.SatTseitinCache.0.SatTseitinCache.refinementCertificate	propext
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.brecOn.eq	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.forkCounts.eq_1	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.forkCounts.eq_2	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.forkCounts.eq_3	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.forkCounts.eq_def	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.keepBoth.inj	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.keepBoth.injEq	propext
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.keepBoth.sizeOf_spec	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.keepOne.inj	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.keepOne.injEq	propext
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.keepOne.sizeOf_spec	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.leaf.sizeOf_spec	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.leaves.eq_1	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.leaves.eq_2	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.leaves.eq_3	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.leaves.eq_def	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.leavesLower	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.leavesLower._proof_1_9	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.minForks.eq_1	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.minForks.eq_2	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.minForks.eq_3	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.minForks.eq_def	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.minForks_mem	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.HistoryPrefix.minForks_mem._proof_1_9	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.boundaries.eq_1	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.collisionBudget	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.exponentAfterMerging	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.exponentialHistoriesFromPartitions	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.giantExists	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.historiesBeforeCaching	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.historiesBeforeCaching._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.keepOddAcrossBridge	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.keepOddAcrossNonbridge	
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.nonbridgeDeletionBudget	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.nonbridgeDeletionBudget._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.nonbridgeDeletionBudget._proof_1_2	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.outsideBudget	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.outsideBudget._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinExpansion	SatTseitinExpansion.vertices.eq_1	
+AUDIT	SatTseitinExpansion	_private.SatTseitinExpansion.0.SatTseitinExpansion.HistoryPrefix.leaves.match_1.eq_1	
+AUDIT	SatTseitinExpansion	_private.SatTseitinExpansion.0.SatTseitinExpansion.HistoryPrefix.leaves.match_1.eq_2	
+AUDIT	SatTseitinExpansion	_private.SatTseitinExpansion.0.SatTseitinExpansion.HistoryPrefix.leaves.match_1.eq_3	
+AUDIT	SatTseitinExpansion	_private.SatTseitinExpansion.0.SatTseitinExpansion.cutSum	propext,Quot.sound
+AUDIT	SatTseitinExpansion	_private.SatTseitinExpansion.0.SatTseitinExpansion.cutSum._proof_1_2	propext,Quot.sound
+AUDIT	SatTseitinExpansion	_private.SatTseitinExpansion.0.SatTseitinExpansion.expansionSum	propext,Quot.sound
+AUDIT	SatTseitinExpansion	_private.SatTseitinExpansion.0.SatTseitinExpansion.expansionSum._proof_1_3	propext,Quot.sound
+AUDIT	SatTseitinExpansion	_private.SatTseitinExpansion.0.SatTseitinExpansion.sumBound	propext,Quot.sound
+AUDIT	SatTseitinExpansion	_private.SatTseitinExpansion.0.SatTseitinExpansion.sumBound._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinFibers	SatTseitinFibers.IndependentOn.congr_simp	Quot.sound
+AUDIT	SatTseitinFibers	SatTseitinFibers.RetainedPivots.brecOn	
+AUDIT	SatTseitinFibers	SatTseitinFibers.alignedFiberBound	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinFibers	SatTseitinFibers.assignmentsComplete	propext,Quot.sound
+AUDIT	SatTseitinFibers	SatTseitinFibers.canonicalFiberBound	propext,Quot.sound
+AUDIT	SatTseitinFibers	SatTseitinFibers.chargeFor.eq_1	
+AUDIT	SatTseitinFibers	SatTseitinFibers.collapsedCharge	propext
+AUDIT	SatTseitinFibers	SatTseitinFibers.keyCountFromAlignedCovers	propext,Quot.sound
+AUDIT	SatTseitinFibers	SatTseitinFibers.recoverSelected	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinFibers	SatTseitinFibers.retainedPivots_independent	propext
+AUDIT	SatTseitinFibers	_private.SatTseitinFibers.0.SatTseitinFibers.bucketSumBound	propext,Quot.sound
+AUDIT	SatTseitinFibers	_private.SatTseitinFibers.0.SatTseitinFibers.bucketSumBound._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinFibers	_private.SatTseitinFibers.0.SatTseitinFibers.noHitParity	propext
+AUDIT	SatTseitinFibers	_private.SatTseitinFibers.0.SatTseitinFibers.xorSum_add	
+AUDIT	SatTseitinFibers	_private.SatTseitinFibers.0.SatTseitinFibers.xorSum_single	propext
+AUDIT	SatTseitinFibers	_private.SatTseitinFibers.0.SatTseitinFibers.xorSum_zero	
+AUDIT	SatTseitinGirth	SatTseitinGirth.below_distance_count	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinGirth	SatTseitinGirth.below_distance_injective	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinGirth	SatTseitinGirth.below_distance_injective._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinGirth	SatTseitinGirth.charge_collision_iff	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinGirth	SatTseitinGirth.closed_walk_even	propext
+AUDIT	SatTseitinGirth	SatTseitinGirth.collision_requires_distance	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinGirth	SatTseitinGirth.disagreement._sparseCasesOn_1.else_eq	propext
+AUDIT	SatTseitinGirth	SatTseitinGirth.disagreement.eq_1	propext
+AUDIT	SatTseitinGirth	SatTseitinGirth.disagreement.eq_2	propext
+AUDIT	SatTseitinGirth	SatTseitinGirth.disagreement.eq_def	propext
+AUDIT	SatTseitinGirth	SatTseitinGirth.disagreement_empty	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinGirth	SatTseitinGirth.disagreement_parity	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinGirth	SatTseitinGirth.disagreement_sublist	propext,Quot.sound
+AUDIT	SatTseitinGirth	SatTseitinGirth.fixtureCNFCollision	
+AUDIT	SatTseitinGirth	SatTseitinGirth.fixtureResidualStable	
+AUDIT	SatTseitinGirth	SatTseitinGirth.walk_boundary	
+AUDIT	SatTseitinGirth	_private.SatTseitinGirth.0.SatTseitinGirth.disagreement.match_1.eq_1	propext
+AUDIT	SatTseitinGirth	_private.SatTseitinGirth.0.SatTseitinGirth.disagreement.match_1.eq_2	propext
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.AnchoredOrder.brecOn	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.AnchoredOrder.congr_simp	Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.actualAlignmentBound	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.alignmentAndDeletionBound	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.anchoredLength	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.anchoredLength._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.anchoredOrderExists	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.anchoredOrderExists._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.connectedResidualAlignmentBound	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.connectedResidualAlignmentBound._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.cubicEstimateLimit	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.cubicEstimateLimit._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.extensions.eq_1	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.extensions.eq_2	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.extensions.eq_def	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.extensionsBound	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.extensionsCover	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.extensionsCover._simp_1_4	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.fixedSupportBound	propext,Classical.choice,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.keysWithRobustAlignmentBudget	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.smallSupports.eq_1	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.smallSupports.eq_2	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.smallSupports.eq_3	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.smallSupports.eq_def	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.smallSupportsCover	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.smallSupportsCover._proof_1_5	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.smallSupportsSound	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportFromDefect	propext
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportFromResidual	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportWeight.eq_1	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportWeight.eq_2	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportWeight.eq_3	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportWeight.eq_def	
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportWeightCount	propext
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportWeightLower	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportWeightLower._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.supportWeightLower._proof_1_2	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.writeLabel.congr_simp	Quot.sound
+AUDIT	SatTseitinRobustAlignment	SatTseitinRobustAlignment.writeLabel.eq_1	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.extensions.match_1.eq_1	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.extensions.match_1.eq_2	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.extensions.match_3.eq_1	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.extensions.match_3.eq_2	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.factorWeight	propext
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.smallSupports.match_1.eq_1	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.smallSupports.match_1.eq_2	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.smallSupports.match_1.eq_3	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.sumCompare	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.sumCompare._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.sumLengths	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.sumLengths._proof_1_1	propext,Quot.sound
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.supportWeight.match_1.eq_1	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.supportWeight.match_1.eq_2	
+AUDIT	SatTseitinRobustAlignment	_private.SatTseitinRobustAlignment.0.SatTseitinRobustAlignment.supportWeight.match_1.eq_3	

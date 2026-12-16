@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Descent.lean",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations/Descent.lean",
+    "blob": "f950683b45d24f77e6161db472c72a8a2737f3c4"
+  },
+  {
+    "file": "FOUNDATIONS-AXIOMS.txt",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations/FOUNDATIONS-AXIOMS.txt",
+    "blob": "e4655c5a52f526fa835db3888152dbc36dc8d1af"
+  },
+  {
+    "file": "RepeatedResidue.lean",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/a47cece6a9dbeb56246a1bb09023f5aa5865212c/research/residue-affine-repeated-factors/Formal/RepeatedResidue.lean",
+    "blob": "7f9249b8b1b99b81fabd9f862f55f3014e989e6e"
+  },
+  {
+    "file": "REPEATED-RESIDUE-AXIOMS.txt",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/a47cece6a9dbeb56246a1bb09023f5aa5865212c/research/residue-affine-repeated-factors/Formal/AXIOMS.txt",
+    "blob": "b8502d8d92b7c7da9828cfb511c60b113f2b256b"
+  },
+  {
+    "file": "TernaryEEED.lean",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/TernaryEEED.lean",
+    "blob": "d717e3d5f7c6c12dc1a9bb356f6da9289ec30668"
+  },
+  {
+    "file": "TERNARY-AXIOMS.txt",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/AXIOMS.txt",
+    "blob": "4d2e4f8e5238555d857ad61773d8a87f1f02c89f"
+  }
+]

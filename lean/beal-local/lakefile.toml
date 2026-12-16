@@ -1,0 +1,6 @@
+name = "lemmalib-beal-local"
+defaultTargets = ["BealLocal"]
+
+[[lean_lib]]
+name = "BealLocal"
+roots = ["LocalObstructions", "SignatureFilters"]

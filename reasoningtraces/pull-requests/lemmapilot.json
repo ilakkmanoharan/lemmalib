@@ -1,0 +1,760 @@
+{
+  "cataloguedOn": "2026-12-16",
+  "author": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416"
+  },
+  "repositories": [
+    {
+      "name": "ilakkmanoharan/LemmaPilot",
+      "visibility": "private",
+      "indexedPullRequests": 43
+    },
+    {
+      "name": "ilakkmanoharan/LemmaPilot-backup",
+      "visibility": "private",
+      "indexedPullRequests": 0,
+      "note": "Git branch and tag mirror. Each contribution appears once."
+    }
+  ],
+  "records": [
+    {
+      "number": 1,
+      "title": "Prove interval survival for a family where every fastest pair fails",
+      "concept": "Lonely Runner",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/1",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-04",
+      "head": "a4daf1af8da223eb0f934430f53766034dc8eff5",
+      "relatedUrls": [
+        "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces",
+        "https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture"
+      ],
+      "leanFilesChanged": 15
+    },
+    {
+      "number": 2,
+      "title": "Lean checks for adaptive SAT splitting and renaming caches",
+      "concept": "P versus NP and SAT",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/2",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-05",
+      "head": "5388d34cf96370c2911d8093d98319348fc2c812",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/251062",
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/1",
+        "https://github.com/google-deepmind/formal-papers-2026/pull/53",
+        "https://sci-layer.vercel.app/articles/high-girth-tseitin-cache",
+        "https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research"
+      ],
+      "leanFilesChanged": 46
+    },
+    {
+      "number": 3,
+      "title": "Simulate recursive GPU splitting for 3-SAT",
+      "concept": "P versus NP and SAT",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/3",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-06",
+      "head": "8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2",
+      "relatedUrls": [
+        "https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat",
+        "https://github.com/lefttosolve2/open-math-agents/pull/251062"
+      ],
+      "leanFilesChanged": 10
+    },
+    {
+      "number": 4,
+      "title": "Lean-checked proof-piece fits for Lonely Runner",
+      "concept": "Lonely Runner",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/4",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-09",
+      "head": "52f83248ab369fda35b7a266a0fcb1bd952e1d6f",
+      "relatedUrls": [
+        "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces",
+        "https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture.R2.H3.R1.H1.R1.H4.R2.H2.R1.H2"
+      ],
+      "leanFilesChanged": 9
+    },
+    {
+      "number": 5,
+      "title": "Add Lean and Rust evidence for the Ternary Seven-Cycle",
+      "concept": "Ternary Collatz",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/5",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-10",
+      "head": "b317a9eb7fb5526cb924aac680caa21d61295cce",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/241198",
+        "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+      ],
+      "leanFilesChanged": 2
+    },
+    {
+      "number": 6,
+      "title": "Document signed credit for Lean-verified mathematical building blocks",
+      "concept": "Research archive and attribution",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/6",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-10",
+      "head": "3bf20da99f4442212ae437e5cc64d9982123fd25",
+      "relatedUrls": [],
+      "leanFilesChanged": 0
+    },
+    {
+      "number": 7,
+      "title": "Hilbert map: excluding short-repeat strings by exact residue lifts",
+      "concept": "Hilbert residue dynamics",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/7",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-10",
+      "head": "f8b52c43e6d3c0c7f22de6a122f6434d567a4367",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/251063",
+        "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity",
+        "https://github.com/lefttosolve2/open-math-agents/pull/242558"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 8,
+      "title": "Bound block complexity of all-expanding ternary itineraries",
+      "concept": "Ternary Collatz",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/8",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-10",
+      "head": "c4f65c6d53cb44d7ebba3f73423b1ee10b64cc93",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/251065"
+      ],
+      "leanFilesChanged": 4
+    },
+    {
+      "number": 9,
+      "title": "Classical Collatz repeating parity blocks and least positive starts",
+      "concept": "Collatz parity words",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/9",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-10",
+      "head": "df379e26de856ec7fd09dca170abe7aef37df641",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/251049"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 10,
+      "title": "Ternary seven-cycle research: returns to the 4/3 termination class",
+      "concept": "Ternary Collatz",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/10",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-10",
+      "head": "675048e85c087a91b93b2f378c100ff5d78fa3b9",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 11,
+      "title": "Record the verified ternary seven-cycle least-period theorem",
+      "concept": "Ternary Collatz",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/11",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-11",
+      "head": "89a6b5cb6ae4cd35862d4a55b6b788396e90f7e1",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/251078",
+        "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period",
+        "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      ],
+      "leanFilesChanged": 0
+    },
+    {
+      "number": 12,
+      "title": "Classical Collatz research: finite residue exclusions for aperiodic words",
+      "concept": "Collatz parity words",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/12",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-11",
+      "head": "af7347ee6014ac3b0d70a689b5e2b590995e0b93",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/251056",
+        "https://github.com/lefttosolve2/open-math-agents/pull/251049"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 13,
+      "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class",
+      "concept": "Ternary Collatz",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/13",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-11",
+      "head": "c17c02a8e36f2815031f40d3364641ec03dc7442",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/251061",
+        "https://github.com/lefttosolve2/open-math-agents/pull/250974",
+        "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 14,
+      "title": "Hilbert map: affine rigidity and the obstruction to equally spaced copies",
+      "concept": "Hilbert residue dynamics",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/14",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-11",
+      "head": "a5698817c0ed3d922cf1aea29ed95752dc7d4fac",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/242558",
+        "https://github.com/lefttosolve2/open-math-agents/pull/251063",
+        "https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean",
+        "https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/AXIOMS.md",
+        "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 15,
+      "title": "Classical Collatz: matching parity factors recover exact prefix residues",
+      "concept": "Collatz parity words",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-11",
+      "head": "3ca41193304911ab9736dc51a93f1025122fdbff",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/251056",
+        "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+      ],
+      "leanFilesChanged": 3
+    },
+    {
+      "number": 16,
+      "title": "Archive Left to Solve submissions with individual companion records",
+      "concept": "Research archive and attribution",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/16",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-11",
+      "head": "05e62d4600c13c082741ea80085893347b0e5fc4",
+      "relatedUrls": [],
+      "leanFilesChanged": 0
+    },
+    {
+      "number": 17,
+      "title": "Collatz research: finite correction bound for distinct odd states",
+      "concept": "Collatz descent and parity credit",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/17",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "b8fff0e49166ed17c0c9e9a7d7b652578862569b",
+      "relatedUrls": [
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture",
+        "https://github.com/lefttosolve2/open-math-agents/pull/277414",
+        "https://ccchallenge.org/#Manoharan2026w"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 18,
+      "title": "Prove arithmetic progression rigidity for four expanding Collatz blocks",
+      "concept": "Collatz descent and parity credit",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/18",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "0bc7a9cbc7283d650d771106e62478414e69a69e",
+      "relatedUrls": [
+        "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum",
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture",
+        "https://github.com/lefttosolve2/open-math-agents/pull/277424"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 19,
+      "title": "Collatz residue-27 research: five fixed-window parity classes",
+      "concept": "Collatz descent and parity credit",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/19",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "0ecde753ddca1fa7b7e16f8e1e45d15eeca0f44c",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/248096",
+        "https://github.com/lefttosolve2/open-math-agents/pull/251173/commits/09b6343b52fe3870cc05109c9b4bf48b3610b124",
+        "https://github.com/lefttosolve2/open-math-agents/pull/277443",
+        "https://ccchallenge.org/#Manoharan2026w"
+      ],
+      "leanFilesChanged": 2
+    },
+    {
+      "number": 20,
+      "title": "Collatz research: Full-support stopped transport and the absorption hypothesis",
+      "concept": "Collatz analytic reductions",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/20",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "3b9a8b411ba824f90e4780a683e0458d51a8a080",
+      "relatedUrls": [
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture",
+        "https://github.com/lefttosolve2/open-math-agents/pull/278104",
+        "https://ccchallenge.org/#Manoharan2026y"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 21,
+      "title": "Check odd-to-odd Collatz affine cutoffs and state the persistent survivor hypothesis",
+      "concept": "Collatz analytic reductions",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/21",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "b618964b8d8237aa5b4499178d408b7307154a09",
+      "relatedUrls": [
+        "https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent",
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2",
+        "https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent",
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture",
+        "https://github.com/lefttosolve2/open-math-agents/pull/278103",
+        "https://ccchallenge.org/#Manoharan2026x"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 22,
+      "title": "Collatz research: fixed-horizon obstruction for bounded log corrections",
+      "concept": "Collatz analytic reductions",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/22",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "d6294cebec6e560c3b676e21b6f234943c1086dd",
+      "relatedUrls": [
+        "https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent",
+        "https://github.com/ilakkmanoharan/SciLayer/blob/30ad49506e271e829aeccd7b0f6080248d192d9e/content/articles/collatz-geometric-descent-research-note/GeometricDescent.lean",
+        "https://github.com/lefttosolve2/open-math-agents/pull/278106",
+        "https://ccchallenge.org/#Manoharan2026y"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 23,
+      "title": "Verify maximal Collatz halving blocks and state the mixed-block descent hypothesis",
+      "concept": "Collatz analytic reductions",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/23",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "167bb84ae9d3768dad887f187a9fb2577c49d132",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/blob/01e6f8d9a02e30d702a71c0bf9127be83173c4e4/research/collatz-accelerated-survivor-cutoff/manuscript.md",
+        "https://github.com/lefttosolve2/open-math-agents/pull/248096",
+        "https://sci-layer.vercel.app/articles/collatz-finite-wave-damping",
+        "https://sci-layer.vercel.app/articles/collatz-geometric-descent-research-note",
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture",
+        "https://github.com/lefttosolve2/open-math-agents/pull/278116",
+        "https://ccchallenge.org/#Manoharan2026x"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 24,
+      "title": "Collatz research: Cofinal amplification bounds and the boundedness hypothesis",
+      "concept": "Collatz analytic reductions",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/24",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "4fbf525771940cf013fbd3264f2e66b4b12e7757",
+      "relatedUrls": [
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R1.H1",
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R1.H2",
+        "https://github.com/lefttosolve2/open-math-agents/pull/277414/commits/5bd217299386dfa2a9a77ef1346bf69bdc02f686",
+        "https://github.com/lefttosolve2/open-math-agents/pull/278119",
+        "https://ccchallenge.org/#Manoharan2026y"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 25,
+      "title": "Collatz research: finite parity-witness bounds for residue 27",
+      "concept": "Collatz descent and parity credit",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/25",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "055df320f9111098829734e90c6eed93d8c18fca",
+      "relatedUrls": [
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2",
+        "https://github.com/lefttosolve2/open-math-agents/pull/225197",
+        "https://github.com/lefttosolve2/open-math-agents/pull/248096",
+        "https://github.com/lefttosolve2/open-math-agents/pull/288015",
+        "https://ccchallenge.org/#Manoharan2026z",
+        "https://sci-layer.vercel.app/articles/collatz-parity-witness-counts",
+        "https://doi.org/10.5281/zenodo.25166722"
+      ],
+      "leanFilesChanged": 5
+    },
+    {
+      "number": 26,
+      "title": "Collatz research: Survivor exhaustion and Dirichlet energy",
+      "concept": "Collatz analytic reductions",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "7941821130553fe364543e7558383e2818667114",
+      "relatedUrls": [
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture",
+        "https://github.com/lefttosolve2/open-math-agents/pull/278104",
+        "https://github.com/lefttosolve2/open-math-agents/pull/289150",
+        "https://github.com/ilakkmanoharan/open-math-agents/tree/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy",
+        "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 27,
+      "title": "Collatz research: Seed-dependent harmonic bound and the escape hypothesis",
+      "concept": "Collatz analytic reductions",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/27",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "76080d25c9dceb594052cea2e59229ea3b16b233",
+      "relatedUrls": [
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture",
+        "https://github.com/lefttosolve2/open-math-agents/pull/289164",
+        "https://github.com/ilakkmanoharan/open-math-agents/tree/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent",
+        "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 28,
+      "title": "Collatz research: Finite odd-count descent and a stopping deadline",
+      "concept": "Collatz analytic reductions",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/28",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-13",
+      "head": "adbd4f7598f2d035833f7ef4bdc2531f6f017984",
+      "relatedUrls": [
+        "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture",
+        "https://github.com/lefttosolve2/open-math-agents/pull/288015",
+        "https://github.com/lefttosolve2/open-math-agents/pull/289230",
+        "https://github.com/ilakkmanoharan/open-math-agents/tree/7c0a1aeb430f197a16e53803c454eecb03b96148/research/collatz-odd-window",
+        "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 29,
+      "title": "Recover exact seed classes from repeated residue factors",
+      "concept": "Residue-affine dynamics",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/29",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-14",
+      "head": "69950fc5480a56b7668a6119e625203710460551",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/251173",
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/7",
+        "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+        "https://doi.org/10.5281/zenodo.25213277",
+        "https://www.alphaxiv.org/abs/2612.adic-geometry-collatz-survivor-trees"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 30,
+      "title": "Exact descent after three expansions in the ternary seven-cycle map",
+      "concept": "Ternary Collatz",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/30",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-14",
+      "head": "62e9a50c143834b827f9eab30d5e6bda9c1936f4",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/241198",
+        "https://github.com/lefttosolve2/open-math-agents/pull/251065",
+        "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle",
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
+        "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent",
+        "https://doi.org/10.5281/zenodo.25213506",
+        "https://www.alphaxiv.org/abs/2612.ternary-collatz-short-block-descent",
+        "https://github.com/google-deepmind/formal-papers-2026/pull/56"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 31,
+      "title": "Archive seven tensor geometry and arithmetic dynamics preprints",
+      "concept": "Tensor geometry and arithmetic dynamics",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/31",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-14",
+      "head": "97163ad40a14670a8f927e05af4cf87cd0df2469",
+      "relatedUrls": [
+        "https://ilakk-manoharan.vercel.app/projects/lemmapilot",
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
+        "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics",
+        "https://doi.org/10.5281/zenodo.25213063",
+        "https://sci-layer.vercel.app/articles/tensor-powers-polynomial-energies-descent",
+        "https://doi.org/10.5281/zenodo.25213279",
+        "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+        "https://doi.org/10.5281/zenodo.25213277",
+        "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent",
+        "https://doi.org/10.5281/zenodo.25213506",
+        "https://sci-layer.vercel.app/articles/fractal-structure-exceptional-trajectories",
+        "https://doi.org/10.5281/zenodo.25213304",
+        "https://sci-layer.vercel.app/articles/formal-certificate-architecture-residue-affine-descent",
+        "https://doi.org/10.5281/zenodo.25213317",
+        "https://sci-layer.vercel.app/articles/periodic-orbits-residue-affine-zeta",
+        "https://doi.org/10.5281/zenodo.25213328",
+        "https://www.alphaxiv.org/abs/2612.ternary-collatz-short-block-descent",
+        "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent",
+        "https://github.com/google-deepmind/formal-papers-2026/pull/56",
+        "https://www.alphaxiv.org/abs/2612.arithmetic-geometry-collatz-dynamics",
+        "https://www.alphaxiv.org/abs/2612.tensor-powers-polynomial-energies-descent",
+        "https://www.alphaxiv.org/abs/2612.adic-geometry-collatz-survivor-trees",
+        "https://www.alphaxiv.org/abs/2612.fractal-structure-exceptional-trajectories",
+        "https://www.alphaxiv.org/abs/2612.formal-certificate-architecture-residue-affine-descent",
+        "https://www.alphaxiv.org/abs/2612.periodic-orbits-residue-affine-zeta",
+        "https://doi.org/10.5281/zenodo.25266004",
+        "https://www.alphaxiv.org/abs/2612.finite-parity-words-collatz-descent",
+        "https://ccchallenge.org/#Manoharan2026-12-15",
+        "https://github.com/google-deepmind/formal-papers-2026/pull/57"
+      ],
+      "leanFilesChanged": 12
+    },
+    {
+      "number": 32,
+      "title": "Lean foundations for residue-affine descent and survivor stabilization",
+      "concept": "Residue-affine dynamics",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-14",
+      "head": "b51980365da24a8ec11ee956547762677ff7ab61",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/291754",
+        "https://github.com/lefttosolve2/open-math-agents/pull/289230",
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/8",
+        "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics",
+        "https://doi.org/10.5281/zenodo.25213063",
+        "https://sci-layer.vercel.app/articles/tensor-powers-polynomial-energies-descent",
+        "https://doi.org/10.5281/zenodo.25213279",
+        "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+        "https://doi.org/10.5281/zenodo.25213277",
+        "https://sci-layer.vercel.app/articles/formal-certificate-architecture-residue-affine-descent",
+        "https://doi.org/10.5281/zenodo.25213317",
+        "https://sci-layer.vercel.app/articles/periodic-orbits-residue-affine-zeta",
+        "https://doi.org/10.5281/zenodo.25213328",
+        "https://www.alphaxiv.org/abs/2612.arithmetic-geometry-collatz-dynamics",
+        "https://www.alphaxiv.org/abs/2612.tensor-powers-polynomial-energies-descent",
+        "https://www.alphaxiv.org/abs/2612.adic-geometry-collatz-survivor-trees",
+        "https://www.alphaxiv.org/abs/2612.formal-certificate-architecture-residue-affine-descent",
+        "https://www.alphaxiv.org/abs/2612.periodic-orbits-residue-affine-zeta"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 33,
+      "title": "Track Left to Solve and Mathlib contributions from published research",
+      "concept": "Research archive and attribution",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/33",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-15",
+      "head": "bd3129a99035f1ca8535f3100f5c534df99ecf63",
+      "relatedUrls": [
+        "https://ilakk-manoharan.vercel.app/projects/lemmapilot#research-venues"
+      ],
+      "leanFilesChanged": 8
+    },
+    {
+      "number": 34,
+      "title": "Archive the 100-PR Left to Solve research manuscript",
+      "concept": "Research archive and attribution",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/34",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-15",
+      "head": "dcd6a8f98f3ef1b2daa328a975650ab26b540db7",
+      "relatedUrls": [
+        "https://ilakk-manoharan.vercel.app/projects/lemmapilot#pr-index",
+        "https://github.com/google-deepmind/formal-papers-2026/pull/53",
+        "https://github.com/ilakkmanoharan/collatz-finite-odd-window/actions/runs/49536693561"
+      ],
+      "leanFilesChanged": 0
+    },
+    {
+      "number": 35,
+      "title": "Prove the odd-step quota and exact stopping times for a ternary Collatz seed family",
+      "concept": "Collatz descent and parity credit",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/35",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-15",
+      "head": "dd3edf22338ca5f917c9d289442b20c1046748cf",
+      "relatedUrls": [
+        "https://github.com/ilakkmanoharan/collatz-finite-odd-window/pull/1",
+        "https://github.com/ilakkmanoharan/mathlib4/pull/1",
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/14",
+        "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+      ],
+      "leanFilesChanged": 2
+    },
+    {
+      "number": 36,
+      "title": "Archive 104 Left to Solve PRs and 14 companion fork PRs",
+      "concept": "Research archive and attribution",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/36",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-15",
+      "head": "148e85dbe399bf78ffa49638ddd9426fa77de2e5",
+      "relatedUrls": [
+        "https://ilakk-manoharan.vercel.app/projects/lemmapilot#pr-index"
+      ],
+      "leanFilesChanged": 93
+    },
+    {
+      "number": 37,
+      "title": "Archive 104 checker intake decisions and modular follow-up proofs",
+      "concept": "Research archive and attribution",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/37",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-15",
+      "head": "ed8a8c9aab4f0a76b3b3a5df16daa90086ce3193",
+      "relatedUrls": [
+        "https://ilakk-manoharan.vercel.app/projects/lemmapilot#pr-index"
+      ],
+      "leanFilesChanged": 7
+    },
+    {
+      "number": 38,
+      "title": "Formalize finite Collatz parity words and exact survival thresholds",
+      "concept": "Collatz parity words",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/38",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-16",
+      "head": "2bd8b3762ab49fa2d4edd5f43f295454511ffba5",
+      "relatedUrls": [
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/15",
+        "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics",
+        "https://doi.org/10.5281/zenodo.25213063",
+        "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+        "https://doi.org/10.5281/zenodo.25213277",
+        "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent",
+        "https://www.alphaxiv.org/abs/2612.arithmetic-geometry-collatz-dynamics",
+        "https://www.alphaxiv.org/abs/2612.adic-geometry-collatz-survivor-trees",
+        "https://doi.org/10.5281/zenodo.25266004",
+        "https://www.alphaxiv.org/abs/2612.finite-parity-words-collatz-descent",
+        "https://ccchallenge.org/#Manoharan2026-12-15",
+        "https://github.com/google-deepmind/formal-papers-2026/pull/57"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 39,
+      "title": "UAC-034–035 research evidence: finite total-variation error bounds",
+      "concept": "Markov kernels and total variation",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/39",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-16",
+      "head": "d0ca3dbfc40c154963d6a1d28b174aee51d9a588",
+      "relatedUrls": [
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/16"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 40,
+      "title": "UAC-019 research evidence: exact predictive closure and strong lumpability",
+      "concept": "Markov kernels and lumpability",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/40",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-16",
+      "head": "9a7229049d402e879aec0dc0fb81a70ac61719a0",
+      "relatedUrls": [
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/17"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 41,
+      "title": "UAC-086–088 research evidence: finite Collatz parity precision and quotient obstruction",
+      "concept": "Collatz parity words",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/41",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-16",
+      "head": "5a6bd722f6e1b40a1d93255c3483688571dd0f0b",
+      "relatedUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/303804",
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/15",
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/8",
+        "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 42,
+      "title": "UAC-065–067 research evidence: spherical gravity and Earth–Mars ratios",
+      "concept": "Newtonian gravity",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/42",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-16",
+      "head": "e6b4a6cf1d0ae570941f2d6c350168725b718652",
+      "relatedUrls": [
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/18"
+      ],
+      "leanFilesChanged": 1
+    },
+    {
+      "number": 43,
+      "title": "UAC-079 research evidence: certify the 80-site diffusion-decay toy model",
+      "concept": "Discrete diffusion and decay",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/43",
+      "access": "repository collaborators",
+      "status": "open",
+      "created": "2026-12-16",
+      "head": "ca99e53a9969f2b61663934ffcc777e85648ce82",
+      "relatedUrls": [
+        "https://github.com/ilakkmanoharan/open-math-agents/pull/19"
+      ],
+      "leanFilesChanged": 1
+    }
+  ]
+}

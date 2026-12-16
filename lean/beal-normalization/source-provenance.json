@@ -1,0 +1,17 @@
+[
+  {
+    "file": "BealPieces.lean",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/blob/258debea4080ac8c389bf42f5ee73656daaa100b/content/articles/beal-normalization-and-branch-interfaces/BealPieces.lean",
+    "blob": "c2e9d3929730fdc3921b6983762cebb8f50231ef"
+  },
+  {
+    "file": "DiophantineBridges.lean",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/blob/258debea4080ac8c389bf42f5ee73656daaa100b/content/articles/beal-normalization-and-branch-interfaces/DiophantineBridges.lean",
+    "blob": "f76275898327be2e4f872786681f567906ed8765"
+  },
+  {
+    "file": "check_normalization.sh",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/blob/258debea4080ac8c389bf42f5ee73656daaa100b/content/articles/beal-normalization-and-branch-interfaces/check_normalization.sh",
+    "blob": "fe26000ffc35ed0dfa3cea4989517d8e75099f33"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "LocalObstructions.lean",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/blob/258debea4080ac8c389bf42f5ee73656daaa100b/content/articles/beal-local-residue-certificates/LocalObstructions.lean",
+    "blob": "c3a7a959ebca1a9098a358e085597c90fc8744aa"
+  },
+  {
+    "file": "SignatureFilters.lean",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/blob/258debea4080ac8c389bf42f5ee73656daaa100b/content/articles/beal-local-residue-certificates/SignatureFilters.lean",
+    "blob": "6f754dbae0e889f59aace88b8c4ff3748a47f883"
+  }
+]

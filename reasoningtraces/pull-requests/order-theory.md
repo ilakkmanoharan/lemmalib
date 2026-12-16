@@ -1,0 +1,7 @@
+# Order theory pull requests
+
+[All pull requests](README.md) · [Papers](../../papers/)
+
+| PR and title | Role | GitHub state | Papers and related records |
+| --- | --- | --- | --- |
+| [leanprover-community/mathlib4 #47378 · feat(Order/Bounds/Basic): characterize least elements of directed intersections](<https://github.com/leanprover-community/mathlib4/pull/47378>) | library-lemma | closed | [A Formal Certificate Architecture for Residue-Affine Descent](../../papers/collatz-and-residue-affine-dynamics.md#formal-certificate-architecture-residue-affine-descent) · [Adic Geometry and Least-Representative Growth in Collatz Survivor Trees](../../papers/collatz-and-residue-affine-dynamics.md#adic-geometry-collatz-survivor-trees) · [Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems](../../papers/collatz-and-residue-affine-dynamics.md#arithmetic-geometry-collatz-dynamics) · [Finite Parity Words and Exact Descent Tests for Shortcut Collatz](../../papers/collatz-and-residue-affine-dynamics.md#finite-parity-words-collatz-descent) · [Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps](../../papers/collatz-and-residue-affine-dynamics.md#periodic-orbits-residue-affine-zeta) · [Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics](../../papers/collatz-and-residue-affine-dynamics.md#tensor-powers-polynomial-energies-descent) · [ilakkmanoharan/open-math-agents #8](<https://github.com/ilakkmanoharan/open-math-agents/pull/8>) |

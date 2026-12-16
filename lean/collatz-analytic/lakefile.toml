@@ -1,0 +1,6 @@
+name = "lemmalib-collatz-analytic"
+defaultTargets = ["CollatzAnalytic"]
+
+[[lean_lib]]
+name = "CollatzAnalytic"
+roots = ["Formal.SurvivorExhaustion", "Formal.HarmonicCriterion", "Formal.OddWindowArithmetic"]

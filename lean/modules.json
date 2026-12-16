@@ -1,0 +1,960 @@
+[
+  {
+    "package": "beal-local",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "modules": [
+      {
+        "module": "LocalObstructions",
+        "path": "beal-local/LocalObstructions.lean",
+        "sha256": "4a7f9d55c1c69815f90e6518990f47139c91289f248d1687abd33d7ca5dadb0a",
+        "local_imports": [],
+        "external_imports": [
+          "Init.Data.Nat.Coprime"
+        ]
+      },
+      {
+        "module": "SignatureFilters",
+        "path": "beal-local/SignatureFilters.lean",
+        "sha256": "37e012a506483e60ce934762b01f983690b627350322e9f301863b9ea4b42a24",
+        "local_imports": [],
+        "external_imports": [
+          "Init.Data.Fin.Lemmas",
+          "Init.Data.Nat.Coprime"
+        ]
+      }
+    ],
+    "evidence_files": []
+  },
+  {
+    "package": "beal-normalization",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "modules": [
+      {
+        "module": "BealPieces",
+        "path": "beal-normalization/BealPieces.lean",
+        "sha256": "ee5e1407d984a29e36658575db0953fb86d46828a066f4d232f9aa1f66fc18be",
+        "local_imports": [],
+        "external_imports": [
+          "FormalConjectures.Wikipedia.BealConjecture"
+        ]
+      },
+      {
+        "module": "DiophantineBridges",
+        "path": "beal-normalization/DiophantineBridges.lean",
+        "sha256": "fbb648c26f2cfc202fc70f2d12e6c5ef40c341ed18999aa5676fdbafb638ad33",
+        "local_imports": [],
+        "external_imports": [
+          "Init.Data.Int.Pow",
+          "Init.Data.Nat.Coprime"
+        ]
+      }
+    ],
+    "evidence_files": []
+  },
+  {
+    "package": "collatz-analytic",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "modules": [
+      {
+        "module": "Formal.HarmonicCriterion",
+        "path": "collatz-analytic/Formal/HarmonicCriterion.lean",
+        "sha256": "471cb0b4dfd7902a8ca23cf6d6450ec67c9155b2c5c35a8817623b9820a5c487",
+        "local_imports": [],
+        "external_imports": [
+          "Init"
+        ]
+      },
+      {
+        "module": "Formal.OddWindowArithmetic",
+        "path": "collatz-analytic/Formal/OddWindowArithmetic.lean",
+        "sha256": "e378eadbfd1e95df73709cfdfd491251c79e2968be70cbf35ee96d09878d105c",
+        "local_imports": [],
+        "external_imports": [
+          "Init"
+        ]
+      },
+      {
+        "module": "Formal.SurvivorExhaustion",
+        "path": "collatz-analytic/Formal/SurvivorExhaustion.lean",
+        "sha256": "95f5dcba53e01c7a97195eec800aeebb6a6df38a9a35877186678b84724d2622",
+        "local_imports": [],
+        "external_imports": [
+          "Init"
+        ]
+      }
+    ],
+    "evidence_files": [
+      "collatz-analytic/Formal/AXIOMS-HarmonicCriterion.txt",
+      "collatz-analytic/Formal/AXIOMS-OddWindowArithmetic.txt",
+      "collatz-analytic/Formal/AXIOMS-SurvivorExhaustion.txt"
+    ]
+  },
+  {
+    "package": "collatz-finite-parity",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "modules": [
+      {
+        "module": "Papers.manoharan_finite_parity_words_collatz.ParityWord",
+        "path": "collatz-finite-parity/Papers/manoharan_finite_parity_words_collatz/ParityWord.lean",
+        "sha256": "c74274761fc3c4d65a561ed9b26ae49765896f5abd2b429f14de76f72ec77b59",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Ring.Int",
+          "Mathlib.Data.Finset.Lattice.Fold",
+          "Mathlib.Data.Finset.Range",
+          "Mathlib.Data.Nat.ModEq",
+          "Mathlib.Logic.Function.Iterate",
+          "Mathlib.Order.WithBot",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Order",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring"
+        ]
+      }
+    ],
+    "evidence_files": [
+      "collatz-finite-parity/AXIOMS.txt"
+    ]
+  },
+  {
+    "package": "collatz-fractal59",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "modules": [
+      {
+        "module": "Formal.Fractal59",
+        "path": "collatz-fractal59/Formal/Fractal59.lean",
+        "sha256": "9a17240cd94b992026f0a332810d6cbc38b9cafdc2d9cef33dc0ddd509cebfbd",
+        "local_imports": [],
+        "external_imports": [
+          "Lean"
+        ]
+      }
+    ],
+    "evidence_files": [
+      "collatz-fractal59/Formal/axioms.txt"
+    ]
+  },
+  {
+    "package": "collatz-synchronized-quota",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "modules": [
+      {
+        "module": "Audit",
+        "path": "collatz-synchronized-quota/Audit.lean",
+        "sha256": "3e5267eeb21fe81430081b922259930bed0eec3a5877c44518f4ed25c5560644",
+        "local_imports": [
+          "Solution"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "Solution",
+        "path": "collatz-synchronized-quota/Solution.lean",
+        "sha256": "9eab7b50a27526ec42f0a3895f966bf126dd615517132c7a2ce590d492a1288f",
+        "local_imports": [],
+        "external_imports": [
+          "Init"
+        ]
+      }
+    ],
+    "evidence_files": [
+      "collatz-synchronized-quota/AXIOMS.txt"
+    ]
+  },
+  {
+    "package": "lonely-runner",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "modules": [
+      {
+        "module": "ConsecutiveCore",
+        "path": "lonely-runner/ConsecutiveCore.lean",
+        "sha256": "448dcd9b162f45fa979994cd0a5b21dca96136b673d5deb449582b363d718925",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.RingTheory.Coprime.Basic",
+          "Mathlib.Tactic.GCongr",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Ring",
+          "Mathlib.Topology.Algebra.Order.Archimedean",
+          "Mathlib.Topology.Instances.Real.Lemmas"
+        ]
+      },
+      {
+        "module": "adaptive_endpoint_grid",
+        "path": "lonely-runner/adaptive_endpoint_grid.lean",
+        "sha256": "fb119954a130ebf01998cc22667b9d3338958a0a3879ebbd2ecc84545b12d6b4",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Data.Finset.Max",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.NormNum"
+        ]
+      },
+      {
+        "module": "bounded_extras_certificates",
+        "path": "lonely-runner/bounded_extras_certificates.lean",
+        "sha256": "d23f62b55aed9db66c44a868363082544f533f1d66f55848cd52e0e9a8e5acc1",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Tactic.NormNum"
+        ]
+      },
+      {
+        "module": "collapsed_prime_shell",
+        "path": "lonely-runner/collapsed_prime_shell.lean",
+        "sha256": "a74b7ee649acd34dec140ff5c4a60ee382719bde6af18ed5d7ade054c51a8c6f",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Data.Fintype.Pigeonhole",
+          "Mathlib.Data.Nat.Prime.Basic",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.NormNum"
+        ]
+      },
+      {
+        "module": "consecutive_grid_certificate",
+        "path": "lonely-runner/consecutive_grid_certificate.lean",
+        "sha256": "e747a54784989df88993a8d4367c7d0c8dffbfc7f2af87b73adf5a92375e82c3",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Data.Nat.Factorial.Basic",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Positivity"
+        ]
+      },
+      {
+        "module": "endpoint_divisibility",
+        "path": "lonely-runner/endpoint_divisibility.lean",
+        "sha256": "2bd20c1fb880d4efa52c3310707e4f619736fcede41da02e64452f8abc5e42d4",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "five_speed_family",
+        "path": "lonely-runner/five_speed_family.lean",
+        "sha256": "8ea47acb05dd5eeb843322508167830272b84f7a2d2a0ff33c9e7ceb73f535c9",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "grid_rounding",
+        "path": "lonely-runner/grid_rounding.lean",
+        "sha256": "e0c9a54d596e45e6782c845fe614df2f3f5cdc92a8c59acfd8c2525fcd2c4151",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "grid_sampling",
+        "path": "lonely-runner/grid_sampling.lean",
+        "sha256": "a8cc31b453f0530e8dbd388c2287deebc0e851b7cc5b448ce84cd6b411f03b68",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith"
+        ]
+      },
+      {
+        "module": "half_integer_grids",
+        "path": "lonely-runner/half_integer_grids.lean",
+        "sha256": "2d1d46342c16067311d8ceddfeaf97b4c4bb58e4afdf6ea1fc455d6a41a27720",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Ring.Abs",
+          "Mathlib.Data.Fintype.Pigeonhole",
+          "Mathlib.Data.Fintype.Prod",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.IntervalCases",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "integer_boundary",
+        "path": "lonely-runner/integer_boundary.lean",
+        "sha256": "14be6937e4effbdde637e2d626a0c957014a36a65ec6e3e3c66a63a25025d5c2",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "integer_replacement",
+        "path": "lonely-runner/integer_replacement.lean",
+        "sha256": "c1cc053852a73e05fb5afcb96a6eaeefa32132d16e8c41bc149dd2460ae7bf8f",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Data.Finset.Interval",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.Data.Int.Interval",
+          "Mathlib.NumberTheory.DiophantineApproximation.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "integer_translates",
+        "path": "lonely-runner/integer_translates.lean",
+        "sha256": "e115382cf8236b7a5d1ef8cfe797e700e965f0e4dce65bed5c32c0d0fe6e3da7",
+        "local_imports": [
+          "translated_window",
+          "window_fallback"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "large_speed_extension",
+        "path": "lonely-runner/large_speed_extension.lean",
+        "sha256": "5f9b3693e255fe2a6ff3adfeee32db193ba2e44cdd42f99423a215b1a34cb932",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "orbit_escape",
+        "path": "lonely-runner/orbit_escape.lean",
+        "sha256": "9c6a12d9d4c1556b1bb92e7eeaef8026efbe9b51926f7ecb6ccbb304542d3b9b",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "pair_obstruction",
+        "path": "lonely-runner/pair_obstruction.lean",
+        "sha256": "18645836dcb84b3aeb978af636bc1df7cd95f5241ff4e3e5f9cf2611fbbb6826",
+        "local_imports": [],
+        "external_imports": [
+          "Std"
+        ]
+      },
+      {
+        "module": "pair_separation",
+        "path": "lonely-runner/pair_separation.lean",
+        "sha256": "cc07182b8e69e39324ead7b63807944b3cac4bc5284112a778a02f1754d17a10",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "rational_grid_rule",
+        "path": "lonely-runner/rational_grid_rule.lean",
+        "sha256": "f07ff77133826a406d5dfe7a1f9c219e9a45b7382d506409f08c2a6877c3a2ff",
+        "local_imports": [
+          "half_integer_grids",
+          "rational_star_survival"
+        ],
+        "external_imports": [
+          "Mathlib.Data.Nat.Prime.Basic"
+        ]
+      },
+      {
+        "module": "rational_star_survival",
+        "path": "lonely-runner/rational_star_survival.lean",
+        "sha256": "c19f178955c036e04d8e318da72efe17a9be27a188df0dbf37c8c57db922bb9f",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "residue_shift",
+        "path": "lonely-runner/residue_shift.lean",
+        "sha256": "5a04baaeda6fc1cdb54fffadc1e408557b0a57b49545102220b76521986f82b0",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "shifted_strip_certificates",
+        "path": "lonely-runner/shifted_strip_certificates.lean",
+        "sha256": "6f1a7d6ae7c026a1d7b0df0c6ee5cda3c7bf2131cfcd54465af8b82c3506ee81",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Tactic.NormNum"
+        ]
+      },
+      {
+        "module": "slow_window_arithmetic",
+        "path": "lonely-runner/slow_window_arithmetic.lean",
+        "sha256": "3565426e36cf13828e50787e218978e340fce938eba803cda96cf37204992c9a",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Data.Finset.Max",
+          "Mathlib.Data.Fintype.Card",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Data.Nat.Prime.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "slow_window_lifting",
+        "path": "lonely-runner/slow_window_lifting.lean",
+        "sha256": "0a087480b96721c1073aff352e3ce310f091aba7c728f02e992ccab789f2bbb3",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset",
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Data.Fintype.Pigeonhole",
+          "Mathlib.Data.Fintype.Prod",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.NumberTheory.Real.Irrational",
+          "Mathlib.Tactic.Convert",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "translated_window",
+        "path": "lonely-runner/translated_window.lean",
+        "sha256": "fa614dd0776aa0846588bdb4ceb857832a33f9bd06cdafbc41df48c68b87f619",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "wider_extras_certificates",
+        "path": "lonely-runner/wider_extras_certificates.lean",
+        "sha256": "b16681edebdd50fdc60410293e337a41c48fd1100bfe63748c57c9e0cb4ec554",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Tactic.NormNum"
+        ]
+      },
+      {
+        "module": "window_fallback",
+        "path": "lonely-runner/window_fallback.lean",
+        "sha256": "a63f13230c692be98af11656c0dffeefadfcb18e19a4754430e55d4fff324172",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Field.Basic",
+          "Mathlib.Data.Finset.Max",
+          "Mathlib.Tactic.Linarith"
+        ]
+      }
+    ],
+    "evidence_files": []
+  },
+  {
+    "package": "sat-resolution-replay",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "modules": [
+      {
+        "module": "SatAdaptiveCache",
+        "path": "sat-resolution-replay/SatAdaptiveCache.lean",
+        "sha256": "b45f813032a7ebddecca67129d38fa8e2ba10886a72a3b4f2e5c713b187ed399",
+        "local_imports": [
+          "SatRenamingCache"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatBitMachine",
+        "path": "sat-resolution-replay/SatBitMachine.lean",
+        "sha256": "4ad37a018b6b79ccfb5e6b84a5d49550e262b6192d88d214969f5150320aa608",
+        "local_imports": [
+          "SatEncodedCost"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatBoundary",
+        "path": "sat-resolution-replay/SatBoundary.lean",
+        "sha256": "d052b1374c64ed58247ccd08c7eefc67fe8c76d624f5fa5208c2f0edd921b531",
+        "local_imports": [],
+        "external_imports": [
+          "Std"
+        ]
+      },
+      {
+        "module": "SatCacheFrontier",
+        "path": "sat-resolution-replay/SatCacheFrontier.lean",
+        "sha256": "72f8aef0c1191fd576cddb76e8fa13e826a476fd9b6617c9af94ee3a279c0f48",
+        "local_imports": [
+          "SatAdaptiveCache"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatCheckerCost",
+        "path": "sat-resolution-replay/SatCheckerCost.lean",
+        "sha256": "d919120aa20c4673ae652c2978de409f3bc9dc0516053835d7a96503a1e9375c",
+        "local_imports": [
+          "SatDecompositionChecker"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatDecompositionChecker",
+        "path": "sat-resolution-replay/SatDecompositionChecker.lean",
+        "sha256": "cd0f4f204c3259db203983d307ca75d2ec9a1c680ec3db87b1c7298b1a7d90e1",
+        "local_imports": [
+          "SatLogWidth"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatEncodedCost",
+        "path": "sat-resolution-replay/SatEncodedCost.lean",
+        "sha256": "337b20b24990a9e17e2d2362afc80f00b5cf4b7fe74ff9e19acc2637b191d452",
+        "local_imports": [
+          "SatCheckerCost",
+          "SatIndexedJoin"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatIndexedJoin",
+        "path": "sat-resolution-replay/SatIndexedJoin.lean",
+        "sha256": "11a3902bede537f50f10bcdc2fa40baad305dd56616f53fada6372e3978b5499",
+        "local_imports": [
+          "SatDecompositionChecker"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatLogWidth",
+        "path": "sat-resolution-replay/SatLogWidth.lean",
+        "sha256": "303e7be95d23753b825cdd8846749ab5478e71918b1e561ac3d75137210b3670",
+        "local_imports": [],
+        "external_imports": [
+          "Std"
+        ]
+      },
+      {
+        "module": "SatNeuralCache",
+        "path": "sat-resolution-replay/SatNeuralCache.lean",
+        "sha256": "ee327fd214955cf4148101d7bf62a706417e9ceac65b2973580ba57d8367ca63",
+        "local_imports": [
+          "SatResolutionRestriction"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatNeuralReduction",
+        "path": "sat-resolution-replay/SatNeuralReduction.lean",
+        "sha256": "839254882215c87544ef0bdadfe4a51a9d330891ed004c0b27fd4631878eb311",
+        "local_imports": [],
+        "external_imports": [
+          "Std"
+        ]
+      },
+      {
+        "module": "SatRenamingCache",
+        "path": "sat-resolution-replay/SatRenamingCache.lean",
+        "sha256": "ee81d4def787efdb0438fb8b04d67143daeeeec1baade3e0928aab4f5ca51a58",
+        "local_imports": [
+          "SatNeuralCache"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionCache",
+        "path": "sat-resolution-replay/SatResolutionCache.lean",
+        "sha256": "cef8a03608462da606282352c62e8c7e4629a9c7f6dab4111c555d70e8fae1b4",
+        "local_imports": [],
+        "external_imports": [
+          "Std"
+        ]
+      },
+      {
+        "module": "SatResolutionCook",
+        "path": "sat-resolution-replay/SatResolutionCook.lean",
+        "sha256": "41f746bee4133775efc8f0164bb3c83b6b0e5dd4d32a1906fa1a565294757986",
+        "local_imports": [
+          "SatResolutionDrat"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionCritical",
+        "path": "sat-resolution-replay/SatResolutionCritical.lean",
+        "sha256": "75b28801f44521c428f19d214d4f01bc4daf9548cb5cc93779ff43907308d5d2",
+        "local_imports": [
+          "SatResolutionPigeonhole"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionDag",
+        "path": "sat-resolution-replay/SatResolutionDag.lean",
+        "sha256": "0cbd4c42f91cd8d22c0e5d64d71b6195dea42f60bebe47a92587cb6ed5ee7a59",
+        "local_imports": [
+          "SatResolutionCache"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionDrat",
+        "path": "sat-resolution-replay/SatResolutionDrat.lean",
+        "sha256": "5312daf1345841d60f940e5e7de865a9423560adcf4e01ffe38e4b401fde8f93",
+        "local_imports": [
+          "SatResolutionRupAdditions"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionParameters",
+        "path": "sat-resolution-replay/SatResolutionParameters.lean",
+        "sha256": "460fd3f71039e41743b2955c8bcc06742905de5d09501b55747b402bab585530",
+        "local_imports": [
+          "SatResolutionSlice"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionPigeonhole",
+        "path": "sat-resolution-replay/SatResolutionPigeonhole.lean",
+        "sha256": "7e88fd1c53aa6248f0874a7f88be914d7b2300119f48239d1b732981652e949a",
+        "local_imports": [
+          "SatResolutionSlice"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionRestriction",
+        "path": "sat-resolution-replay/SatResolutionRestriction.lean",
+        "sha256": "23593bf84454e97f1c8111a453089b31596bbf96ecd61a781869d0e613cdd3ce",
+        "local_imports": [
+          "SatResolutionCritical"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionRup",
+        "path": "sat-resolution-replay/SatResolutionRup.lean",
+        "sha256": "e03f7e563096080749fe45ec13372025e0d47ad874b1af508de5444ece568aea",
+        "local_imports": [
+          "SatResolutionRestriction"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionRupAdditions",
+        "path": "sat-resolution-replay/SatResolutionRupAdditions.lean",
+        "sha256": "f1f598948945528aedf01d0e8fe641f998d7a1f1b218d3999590b8167eb536a5",
+        "local_imports": [
+          "SatResolutionRup"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionSlice",
+        "path": "sat-resolution-replay/SatResolutionSlice.lean",
+        "sha256": "c75b36be9188f35bac24b4bdd66dcddbbebc18b1adee0c2484bfd043d6adb96a",
+        "local_imports": [
+          "SatResolutionDag"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatResolutionStrong",
+        "path": "sat-resolution-replay/SatResolutionStrong.lean",
+        "sha256": "c28101fb1d0198481119b6d8ee83f2002641f80d5418bb377b57d9f950c34fbb",
+        "local_imports": [
+          "SatResolutionRestriction"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatTseitinAlignment",
+        "path": "sat-resolution-replay/SatTseitinAlignment.lean",
+        "sha256": "41906effb1ceba58580790403196c5f9b80ba9d4fea41486a942dd77827b0cf8",
+        "local_imports": [
+          "SatTseitinFibers"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatTseitinBoundarySupports",
+        "path": "sat-resolution-replay/SatTseitinBoundarySupports.lean",
+        "sha256": "253fbe832b69123116d4d8decaf3bb9f0207de2c95a02129c4e22d1fd3526a00",
+        "local_imports": [
+          "SatTseitinRobustAlignment"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatTseitinCache",
+        "path": "sat-resolution-replay/SatTseitinCache.lean",
+        "sha256": "9abc71cc6af91be6fad5f6dceb62ea2eb9d9b6eef9ae3d465ba0fc048a9850bb",
+        "local_imports": [
+          "SatCacheFrontier"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatTseitinExpansion",
+        "path": "sat-resolution-replay/SatTseitinExpansion.lean",
+        "sha256": "97cdd2ac17da5ce04da49ffe5115422b865420b59820ebb705ea72c1b2bb7f3d",
+        "local_imports": [
+          "SatTseitinGirth"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatTseitinFibers",
+        "path": "sat-resolution-replay/SatTseitinFibers.lean",
+        "sha256": "6382e862d75beb64216c6f8163fd084e196d1789ea7b18e5b65fb85e7e972eac",
+        "local_imports": [
+          "SatTseitinExpansion"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatTseitinGirth",
+        "path": "sat-resolution-replay/SatTseitinGirth.lean",
+        "sha256": "de19ea859e79f04ee46fce8c539388b57292fc4e9fe87170b4074729c527304e",
+        "local_imports": [
+          "SatTseitinCache"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "SatTseitinRobustAlignment",
+        "path": "sat-resolution-replay/SatTseitinRobustAlignment.lean",
+        "sha256": "7c06918e8c09742d6a196c01f391516f6e50daa67512ccc324fb5d88b0d88061",
+        "local_imports": [
+          "SatTseitinAlignment"
+        ],
+        "external_imports": []
+      },
+      {
+        "module": "audit",
+        "path": "sat-resolution-replay/audit.lean",
+        "sha256": "3917c8f8df0449046a081593854b521707bb895a97b2287c8ce2905771fb088b",
+        "local_imports": [],
+        "external_imports": [
+          "Lean"
+        ]
+      }
+    ],
+    "evidence_files": [
+      "sat-resolution-replay/audit/lean-4.33.1-axioms.tsv",
+      "sat-resolution-replay/declarations.json"
+    ]
+  },
+  {
+    "package": "tensor-foundations",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "modules": [
+      {
+        "module": "Descent",
+        "path": "tensor-foundations/Descent.lean",
+        "sha256": "f42772ef7de6dc3ffe58f6031d45dd3fd7aaffda9e3780d183cc971817dfc595",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Ring.Int",
+          "Mathlib.Data.Nat.Find",
+          "Mathlib.Logic.Function.Iterate",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "RepeatedResidue",
+        "path": "tensor-foundations/RepeatedResidue.lean",
+        "sha256": "462af40b3702e2a78398f25232ec1c37c40f845f9a0fc0e3c90ab385e25a4668",
+        "local_imports": [],
+        "external_imports": []
+      },
+      {
+        "module": "TernaryEEED",
+        "path": "tensor-foundations/TernaryEEED.lean",
+        "sha256": "ef0fdd6049e251f34dac2b0b7a7dade06d59f23554d1ee84f9adf066fe65e34f",
+        "local_imports": [],
+        "external_imports": [
+          "Lean"
+        ]
+      }
+    ],
+    "evidence_files": [
+      "tensor-foundations/FOUNDATIONS-AXIOMS.txt",
+      "tensor-foundations/REPEATED-RESIDUE-AXIOMS.txt",
+      "tensor-foundations/TERNARY-AXIOMS.txt"
+    ]
+  },
+  {
+    "package": "ternary-mixed-blocks",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "modules": [
+      {
+        "module": "Papers.manoharan_ternary_mixed_block_descent.MixedBlocks",
+        "path": "ternary-mixed-blocks/Papers/manoharan_ternary_mixed_block_descent/MixedBlocks.lean",
+        "sha256": "6b5796218905da03af8e8eecdeba117288c22409e280c0ac8f30b7ad36a7901e",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Data.Nat.ModEq",
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring"
+        ]
+      }
+    ],
+    "evidence_files": [
+      "ternary-mixed-blocks/AXIOMS.txt"
+    ]
+  },
+  {
+    "package": "universe-as-computation",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "modules": [
+      {
+        "module": "ApproximateClosure",
+        "path": "universe-as-computation/ApproximateClosure.lean",
+        "sha256": "240948bb938cb8d8e9dd7ce960d53c33eed9f54bbf6e1b96f88931ba32d73dda",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.BigOperators.Ring.Finset",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+          "Mathlib.Algebra.Ring.GeomSum",
+          "Mathlib.Data.Real.Basic",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "ExactClosure",
+        "path": "universe-as-computation/ExactClosure.lean",
+        "sha256": "e8517fe4578f713c9e1ebf4680c13bc2355b4984341380452ba9d07a6f4d3cd0",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Logic.Function.Iterate",
+          "Mathlib.Probability.ProbabilityMassFunction.Constructions"
+        ]
+      },
+      {
+        "module": "ParityWord",
+        "path": "universe-as-computation/ParityWord.lean",
+        "sha256": "e78f39b60dda6c9252e01614ae3cb9a975340dee7e347fb373b2d7994b983ed6",
+        "local_imports": [],
+        "external_imports": [
+          "Lean.Elab.Tactic.Omega",
+          "Mathlib.Algebra.Order.Ring.Int",
+          "Mathlib.Data.Nat.ModEq",
+          "Mathlib.Logic.Function.Iterate",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "SphericalGravity",
+        "path": "universe-as-computation/SphericalGravity.lean",
+        "sha256": "4e144adf852670f48f106d3e45a02812302e73a79c80b9cb9b1b2e41f3734155",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Analysis.Calculus.Deriv.Inv",
+          "Mathlib.Analysis.Calculus.Deriv.Pow",
+          "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ]
+      },
+      {
+        "module": "SymbolicCollatz",
+        "path": "universe-as-computation/SymbolicCollatz.lean",
+        "sha256": "212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+        "local_imports": [
+          "ParityWord"
+        ],
+        "external_imports": [
+          "Descent"
+        ]
+      },
+      {
+        "module": "ToyDiffusion",
+        "path": "universe-as-computation/ToyDiffusion.lean",
+        "sha256": "0d05fc1b9b3eba4a614fe451836e811ab8d917c2b053e06c039f9eb9ae5bd890",
+        "local_imports": [],
+        "external_imports": [
+          "Mathlib.Algebra.Order.Field.Rat",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ]
+      }
+    ],
+    "evidence_files": [
+      "universe-as-computation/ApproximateClosure.axioms.txt",
+      "universe-as-computation/ExactClosure.axioms.txt",
+      "universe-as-computation/SphericalGravity.axioms.txt",
+      "universe-as-computation/SymbolicCollatz.axioms.txt",
+      "universe-as-computation/ToyDiffusion.axioms.txt"
+    ]
+  }
+]

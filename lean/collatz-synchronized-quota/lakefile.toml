@@ -1,0 +1,6 @@
+name = "lemmalib-collatz-synchronized-quota"
+defaultTargets = ["CollatzSynchronizedQuota"]
+
+[[lean_lib]]
+name = "CollatzSynchronizedQuota"
+roots = ["Solution", "Audit"]

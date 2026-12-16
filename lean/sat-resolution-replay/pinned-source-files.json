@@ -1,0 +1,159 @@
+{
+  "repository": "https://github.com/ilakkmanoharan/LemmaPilot-evidence",
+  "commit": "a4b6be7d065ab797dac7c3460eab0f260081fbc7",
+  "directory": "research/pnp-resolution-replay",
+  "files": [
+    {
+      "path": "README.md",
+      "blob": "831b6759a8717250efa81c0db93802c0e81b72df"
+    },
+    {
+      "path": "SatAdaptiveCache.lean",
+      "blob": "7e9757a00c509939c1f4d513b5bdd5dc30e0fb92"
+    },
+    {
+      "path": "SatBitMachine.lean",
+      "blob": "f171f806767afa5cb57e0d458d4888349528a210"
+    },
+    {
+      "path": "SatBoundary.lean",
+      "blob": "f4cf66f6509c2e9a7cb2227ca990ca72eb21ebce"
+    },
+    {
+      "path": "SatCacheFrontier.lean",
+      "blob": "9cdc24f8e43ed3bad89bb43f843576fb5fd5d78b"
+    },
+    {
+      "path": "SatCheckerCost.lean",
+      "blob": "3d976cacf84005cee6afb0f548096106836c3aa9"
+    },
+    {
+      "path": "SatDecompositionChecker.lean",
+      "blob": "476540a0272634f0a22fb3b9e2cc741cffba70a6"
+    },
+    {
+      "path": "SatEncodedCost.lean",
+      "blob": "a02b820cf1e6896abf6f7cf9c6fd405995b80c0d"
+    },
+    {
+      "path": "SatIndexedJoin.lean",
+      "blob": "6b62c7dab6aa00d17e1ba0a273245bc0ba108c8d"
+    },
+    {
+      "path": "SatLogWidth.lean",
+      "blob": "1b8d1695ca648b9e13f5e86d5cad7656dd6caa15"
+    },
+    {
+      "path": "SatNeuralCache.lean",
+      "blob": "674f7ece327c715f91e63440710809f5abe5599d"
+    },
+    {
+      "path": "SatNeuralReduction.lean",
+      "blob": "98beec37c47dc1048ff24b3ebacfb4fbf7ba4b93"
+    },
+    {
+      "path": "SatRenamingCache.lean",
+      "blob": "93934e95fb52fec352eb4852c2e94839af16491d"
+    },
+    {
+      "path": "SatResolutionCache.lean",
+      "blob": "a91fe69645b873c0b42b1d1eadec8d4bbdc86f69"
+    },
+    {
+      "path": "SatResolutionCook.lean",
+      "blob": "16426706bb4910629bc4f749aa2fd1ded0de4f81"
+    },
+    {
+      "path": "SatResolutionCritical.lean",
+      "blob": "9dd019b35e21c58b6261ed8c0964f82907f3dbfb"
+    },
+    {
+      "path": "SatResolutionDag.lean",
+      "blob": "1a245b48b46cc8da946331a23428a88865ce1e41"
+    },
+    {
+      "path": "SatResolutionDrat.lean",
+      "blob": "a041cff31313ab2d3b85cb1d6608db7fe42211a5"
+    },
+    {
+      "path": "SatResolutionParameters.lean",
+      "blob": "66d9071ab3fb3e55ae1c1fff97915d0ae9cebec6"
+    },
+    {
+      "path": "SatResolutionPigeonhole.lean",
+      "blob": "18c883189259c30df8426675e862652235255782"
+    },
+    {
+      "path": "SatResolutionRestriction.lean",
+      "blob": "41c1902128de5ea098500cccc02e4c40e57802cc"
+    },
+    {
+      "path": "SatResolutionRup.lean",
+      "blob": "04bf210b56f45cd5cf50d3da08d6e1c83ef9721b"
+    },
+    {
+      "path": "SatResolutionRupAdditions.lean",
+      "blob": "7992347a120a3f7b9e89c6515c4f8df88ac4a33b"
+    },
+    {
+      "path": "SatResolutionSlice.lean",
+      "blob": "42237e99620416e8f18a23195c11838096fef3b1"
+    },
+    {
+      "path": "SatResolutionStrong.lean",
+      "blob": "a7ed3d5118a75d5cc6bc3611a2e4333e241e2d33"
+    },
+    {
+      "path": "SatTseitinAlignment.lean",
+      "blob": "15041685c0f5c8d04ee77e3f85057615866e8279"
+    },
+    {
+      "path": "SatTseitinBoundarySupports.lean",
+      "blob": "cb8c92f6f95e0db9de7b925b47192144b6b163b9"
+    },
+    {
+      "path": "SatTseitinCache.lean",
+      "blob": "114c9bd876b5bfd11e21362a4cf47f3096bd0158"
+    },
+    {
+      "path": "SatTseitinExpansion.lean",
+      "blob": "a00821851fbd347399a0a3cd77445ae175d65bd9"
+    },
+    {
+      "path": "SatTseitinFibers.lean",
+      "blob": "10c73a48a161005fb952c4385bb04a24078a3010"
+    },
+    {
+      "path": "SatTseitinGirth.lean",
+      "blob": "4bfa48e85796d4843c0699515fab4292f0a6fe46"
+    },
+    {
+      "path": "SatTseitinRobustAlignment.lean",
+      "blob": "e976467c83b4023faf951c167b7c9af6a2ac1b45"
+    },
+    {
+      "path": "VERIFIED-RESULTS.md",
+      "blob": "aaa2e0cce1f5b9809e9e38d2a96d3b510064c923"
+    },
+    {
+      "path": "audit.lean",
+      "blob": "f4eafe2bf079c2fee5d43b8746882f43d1a79317"
+    },
+    {
+      "path": "catalogue-topics.tsv",
+      "blob": "3d9d44a4f3b3982f9036ed18c300f48d545daa4e"
+    },
+    {
+      "path": "catalogue.py",
+      "blob": "47122894618ab7a86cab4d4ac576adac10886e18"
+    },
+    {
+      "path": "check.sh",
+      "blob": "87c0552af2d85188d808751287066dfd0057ff32"
+    },
+    {
+      "path": "verified-results.json",
+      "blob": "a36cf2a164609436040760e7e2bd18842eda248f"
+    }
+  ]
+}

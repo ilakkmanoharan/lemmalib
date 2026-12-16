@@ -1,0 +1,944 @@
+[
+  {
+    "package": "beal-local",
+    "topic": "Beal conjecture",
+    "directory": "lean/beal-local",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/248456"
+    ],
+    "modules": {
+      "LocalObstructions": {
+        "file": "LocalObstructions.lean",
+        "imports": [
+          "Init.Data.Nat.Coprime"
+        ],
+        "localImports": []
+      },
+      "SignatureFilters": {
+        "file": "SignatureFilters.lean",
+        "imports": [
+          "Init.Data.Nat.Coprime",
+          "Init.Data.Fin.Lemmas"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "beal-normalization",
+    "topic": "Beal conjecture",
+    "directory": "lean/beal-normalization",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    ],
+    "modules": {
+      "BealPieces": {
+        "file": "BealPieces.lean",
+        "imports": [
+          "FormalConjectures.Wikipedia.BealConjecture"
+        ],
+        "localImports": []
+      },
+      "DiophantineBridges": {
+        "file": "DiophantineBridges.lean",
+        "imports": [
+          "Init.Data.Nat.Coprime",
+          "Init.Data.Int.Pow"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "collatz-analytic",
+    "topic": "Collatz conjecture",
+    "directory": "lean/collatz-analytic",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/289150",
+      "https://github.com/lefttosolve2/open-math-agents/pull/289164",
+      "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+    ],
+    "modules": {
+      "Formal.HarmonicCriterion": {
+        "file": "Formal/HarmonicCriterion.lean",
+        "imports": [
+          "Init"
+        ],
+        "localImports": []
+      },
+      "Formal.OddWindowArithmetic": {
+        "file": "Formal/OddWindowArithmetic.lean",
+        "imports": [
+          "Init"
+        ],
+        "localImports": []
+      },
+      "Formal.SurvivorExhaustion": {
+        "file": "Formal/SurvivorExhaustion.lean",
+        "imports": [
+          "Init"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "collatz-finite-parity",
+    "topic": "Collatz conjecture",
+    "directory": "lean/collatz-finite-parity",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent",
+      "https://www.alphaxiv.org/abs/2612.finite-parity-words-collatz-descent",
+      "https://ccchallenge.org/#Manoharan2026-12-15"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/google-deepmind/formal-papers-2026/pull/57",
+      "https://github.com/ilakkmanoharan/open-math-agents/pull/15"
+    ],
+    "modules": {
+      "Papers.manoharan_finite_parity_words_collatz.ParityWord": {
+        "file": "Papers/manoharan_finite_parity_words_collatz/ParityWord.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Ring.Int",
+          "Mathlib.Data.Finset.Lattice.Fold",
+          "Mathlib.Data.Finset.Range",
+          "Mathlib.Data.Nat.ModEq",
+          "Mathlib.Logic.Function.Iterate",
+          "Mathlib.Order.WithBot",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Order",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "collatz-fractal59",
+    "topic": "Residue-affine cycle entry",
+    "directory": "lean/collatz-fractal59",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+      "https://ccchallenge.org/#Manoharan2026u"
+    ],
+    "relatedResearchLinks": [
+      "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/proposal-register.html"
+    ],
+    "modules": {
+      "Formal.Fractal59": {
+        "file": "Formal/Fractal59.lean",
+        "imports": [
+          "Lean"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "collatz-synchronized-quota",
+    "topic": "Collatz conjecture",
+    "directory": "lean/collatz-synchronized-quota",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/ilakkmanoharan/open-math-agents/pull/14",
+      "https://github.com/ilakkmanoharan/collatz-finite-odd-window/pull/1"
+    ],
+    "modules": {
+      "Audit": {
+        "file": "Audit.lean",
+        "imports": [
+          "Solution"
+        ],
+        "localImports": [
+          "Solution"
+        ]
+      },
+      "Solution": {
+        "file": "Solution.lean",
+        "imports": [
+          "Init"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "sat-resolution-replay",
+    "topic": "P versus NP",
+    "directory": "lean/sat-resolution-replay",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research",
+      "https://sci-layer.vercel.app/articles/high-girth-tseitin-cache"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/251062",
+      "https://github.com/google-deepmind/formal-papers-2026/pull/53"
+    ],
+    "modules": {
+      "SatAdaptiveCache": {
+        "file": "SatAdaptiveCache.lean",
+        "imports": [
+          "SatRenamingCache"
+        ],
+        "localImports": [
+          "SatRenamingCache"
+        ]
+      },
+      "SatBitMachine": {
+        "file": "SatBitMachine.lean",
+        "imports": [
+          "SatEncodedCost"
+        ],
+        "localImports": [
+          "SatEncodedCost"
+        ]
+      },
+      "SatBoundary": {
+        "file": "SatBoundary.lean",
+        "imports": [
+          "Std"
+        ],
+        "localImports": []
+      },
+      "SatCacheFrontier": {
+        "file": "SatCacheFrontier.lean",
+        "imports": [
+          "SatAdaptiveCache"
+        ],
+        "localImports": [
+          "SatAdaptiveCache"
+        ]
+      },
+      "SatCheckerCost": {
+        "file": "SatCheckerCost.lean",
+        "imports": [
+          "SatDecompositionChecker"
+        ],
+        "localImports": [
+          "SatDecompositionChecker"
+        ]
+      },
+      "SatDecompositionChecker": {
+        "file": "SatDecompositionChecker.lean",
+        "imports": [
+          "SatLogWidth"
+        ],
+        "localImports": [
+          "SatLogWidth"
+        ]
+      },
+      "SatEncodedCost": {
+        "file": "SatEncodedCost.lean",
+        "imports": [
+          "SatCheckerCost",
+          "SatIndexedJoin"
+        ],
+        "localImports": [
+          "SatCheckerCost",
+          "SatIndexedJoin"
+        ]
+      },
+      "SatIndexedJoin": {
+        "file": "SatIndexedJoin.lean",
+        "imports": [
+          "SatDecompositionChecker"
+        ],
+        "localImports": [
+          "SatDecompositionChecker"
+        ]
+      },
+      "SatLogWidth": {
+        "file": "SatLogWidth.lean",
+        "imports": [
+          "Std"
+        ],
+        "localImports": []
+      },
+      "SatNeuralCache": {
+        "file": "SatNeuralCache.lean",
+        "imports": [
+          "SatResolutionRestriction"
+        ],
+        "localImports": [
+          "SatResolutionRestriction"
+        ]
+      },
+      "SatNeuralReduction": {
+        "file": "SatNeuralReduction.lean",
+        "imports": [
+          "Std"
+        ],
+        "localImports": []
+      },
+      "SatRenamingCache": {
+        "file": "SatRenamingCache.lean",
+        "imports": [
+          "SatNeuralCache"
+        ],
+        "localImports": [
+          "SatNeuralCache"
+        ]
+      },
+      "SatResolutionCache": {
+        "file": "SatResolutionCache.lean",
+        "imports": [
+          "Std"
+        ],
+        "localImports": []
+      },
+      "SatResolutionCook": {
+        "file": "SatResolutionCook.lean",
+        "imports": [
+          "SatResolutionDrat"
+        ],
+        "localImports": [
+          "SatResolutionDrat"
+        ]
+      },
+      "SatResolutionCritical": {
+        "file": "SatResolutionCritical.lean",
+        "imports": [
+          "SatResolutionPigeonhole"
+        ],
+        "localImports": [
+          "SatResolutionPigeonhole"
+        ]
+      },
+      "SatResolutionDag": {
+        "file": "SatResolutionDag.lean",
+        "imports": [
+          "SatResolutionCache"
+        ],
+        "localImports": [
+          "SatResolutionCache"
+        ]
+      },
+      "SatResolutionDrat": {
+        "file": "SatResolutionDrat.lean",
+        "imports": [
+          "SatResolutionRupAdditions"
+        ],
+        "localImports": [
+          "SatResolutionRupAdditions"
+        ]
+      },
+      "SatResolutionParameters": {
+        "file": "SatResolutionParameters.lean",
+        "imports": [
+          "SatResolutionSlice"
+        ],
+        "localImports": [
+          "SatResolutionSlice"
+        ]
+      },
+      "SatResolutionPigeonhole": {
+        "file": "SatResolutionPigeonhole.lean",
+        "imports": [
+          "SatResolutionSlice"
+        ],
+        "localImports": [
+          "SatResolutionSlice"
+        ]
+      },
+      "SatResolutionRestriction": {
+        "file": "SatResolutionRestriction.lean",
+        "imports": [
+          "SatResolutionCritical"
+        ],
+        "localImports": [
+          "SatResolutionCritical"
+        ]
+      },
+      "SatResolutionRup": {
+        "file": "SatResolutionRup.lean",
+        "imports": [
+          "SatResolutionRestriction"
+        ],
+        "localImports": [
+          "SatResolutionRestriction"
+        ]
+      },
+      "SatResolutionRupAdditions": {
+        "file": "SatResolutionRupAdditions.lean",
+        "imports": [
+          "SatResolutionRup"
+        ],
+        "localImports": [
+          "SatResolutionRup"
+        ]
+      },
+      "SatResolutionSlice": {
+        "file": "SatResolutionSlice.lean",
+        "imports": [
+          "SatResolutionDag"
+        ],
+        "localImports": [
+          "SatResolutionDag"
+        ]
+      },
+      "SatResolutionStrong": {
+        "file": "SatResolutionStrong.lean",
+        "imports": [
+          "SatResolutionRestriction"
+        ],
+        "localImports": [
+          "SatResolutionRestriction"
+        ]
+      },
+      "SatTseitinAlignment": {
+        "file": "SatTseitinAlignment.lean",
+        "imports": [
+          "SatTseitinFibers"
+        ],
+        "localImports": [
+          "SatTseitinFibers"
+        ]
+      },
+      "SatTseitinBoundarySupports": {
+        "file": "SatTseitinBoundarySupports.lean",
+        "imports": [
+          "SatTseitinRobustAlignment"
+        ],
+        "localImports": [
+          "SatTseitinRobustAlignment"
+        ]
+      },
+      "SatTseitinCache": {
+        "file": "SatTseitinCache.lean",
+        "imports": [
+          "SatCacheFrontier"
+        ],
+        "localImports": [
+          "SatCacheFrontier"
+        ]
+      },
+      "SatTseitinExpansion": {
+        "file": "SatTseitinExpansion.lean",
+        "imports": [
+          "SatTseitinGirth"
+        ],
+        "localImports": [
+          "SatTseitinGirth"
+        ]
+      },
+      "SatTseitinFibers": {
+        "file": "SatTseitinFibers.lean",
+        "imports": [
+          "SatTseitinExpansion"
+        ],
+        "localImports": [
+          "SatTseitinExpansion"
+        ]
+      },
+      "SatTseitinGirth": {
+        "file": "SatTseitinGirth.lean",
+        "imports": [
+          "SatTseitinCache"
+        ],
+        "localImports": [
+          "SatTseitinCache"
+        ]
+      },
+      "SatTseitinRobustAlignment": {
+        "file": "SatTseitinRobustAlignment.lean",
+        "imports": [
+          "SatTseitinAlignment"
+        ],
+        "localImports": [
+          "SatTseitinAlignment"
+        ]
+      },
+      "audit": {
+        "file": "audit.lean",
+        "imports": [
+          "Lean"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "tensor-foundations",
+    "topic": "Residue-affine descent and tensor geometry",
+    "directory": "lean/tensor-foundations",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/formal-certificate-architecture-residue-affine-descent",
+      "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+      "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
+      "https://github.com/ilakkmanoharan/open-math-agents/pull/7",
+      "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+    ],
+    "modules": {
+      "Descent": {
+        "file": "Descent.lean",
+        "imports": [
+          "Mathlib.Logic.Function.Iterate",
+          "Mathlib.Data.Nat.Find",
+          "Mathlib.Algebra.Order.Ring.Int",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "RepeatedResidue": {
+        "file": "RepeatedResidue.lean",
+        "imports": [],
+        "localImports": []
+      },
+      "TernaryEEED": {
+        "file": "TernaryEEED.lean",
+        "imports": [
+          "Lean"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "ternary-mixed-blocks",
+    "topic": "Ternary cycle entry",
+    "directory": "lean/ternary-mixed-blocks",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent",
+      "https://www.alphaxiv.org/abs/2612.ternary-collatz-short-block-descent"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/google-deepmind/formal-papers-2026/pull/56",
+      "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+    ],
+    "modules": {
+      "Papers.manoharan_ternary_mixed_block_descent.MixedBlocks": {
+        "file": "Papers/manoharan_ternary_mixed_block_descent/MixedBlocks.lean",
+        "imports": [
+          "Mathlib.Data.Nat.ModEq",
+          "Mathlib.Data.ZMod.Basic",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "universe-as-computation",
+    "topic": "Markov kernels, mathematical physics, and Collatz precision",
+    "directory": "lean/universe-as-computation",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/ilakkmanoharan/open-math-agents/pull/16",
+      "https://github.com/ilakkmanoharan/open-math-agents/pull/17",
+      "https://github.com/ilakkmanoharan/open-math-agents/pull/18",
+      "https://github.com/ilakkmanoharan/open-math-agents/pull/19",
+      "https://github.com/lefttosolve2/open-math-agents/pull/303804"
+    ],
+    "modules": {
+      "ApproximateClosure": {
+        "file": "ApproximateClosure.lean",
+        "imports": [
+          "Mathlib.Algebra.BigOperators.Ring.Finset",
+          "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+          "Mathlib.Algebra.Ring.GeomSum",
+          "Mathlib.Data.Real.Basic",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "ExactClosure": {
+        "file": "ExactClosure.lean",
+        "imports": [
+          "Mathlib.Logic.Function.Iterate",
+          "Mathlib.Probability.ProbabilityMassFunction.Constructions"
+        ],
+        "localImports": []
+      },
+      "ParityWord": {
+        "file": "ParityWord.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Ring.Int",
+          "Mathlib.Data.Nat.ModEq",
+          "Mathlib.Logic.Function.Iterate",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring",
+          "Lean.Elab.Tactic.Omega"
+        ],
+        "localImports": []
+      },
+      "SphericalGravity": {
+        "file": "SphericalGravity.lean",
+        "imports": [
+          "Mathlib.Analysis.Calculus.Deriv.Inv",
+          "Mathlib.Analysis.Calculus.Deriv.Pow",
+          "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "SymbolicCollatz": {
+        "file": "SymbolicCollatz.lean",
+        "imports": [
+          "ParityWord",
+          "Descent"
+        ],
+        "localImports": [
+          "ParityWord"
+        ],
+        "crossPackageImports": [
+          {
+            "module": "Descent",
+            "package": "tensor-foundations"
+          }
+        ]
+      },
+      "ToyDiffusion": {
+        "file": "ToyDiffusion.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Field.Rat",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      }
+    }
+  },
+  {
+    "package": "lonely-runner",
+    "topic": "Lonely Runner conjecture",
+    "directory": "lean/lonely-runner",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "paperAndVenueLinks": [
+      "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces"
+    ],
+    "relatedResearchLinks": [
+      "https://github.com/ilakkmanoharan/LemmaPilot/pull/1",
+      "https://github.com/ilakkmanoharan/LemmaPilot/pull/4",
+      "https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture"
+    ],
+    "modules": {
+      "ConsecutiveCore": {
+        "file": "ConsecutiveCore.lean",
+        "imports": [
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Topology.Algebra.Order.Archimedean",
+          "Mathlib.Topology.Instances.Real.Lemmas",
+          "Mathlib.Tactic.GCongr",
+          "Mathlib.Tactic.Ring",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.RingTheory.Coprime.Basic"
+        ],
+        "localImports": []
+      },
+      "adaptive_endpoint_grid": {
+        "file": "adaptive_endpoint_grid.lean",
+        "imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Data.Finset.Max",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "localImports": []
+      },
+      "bounded_extras_certificates": {
+        "file": "bounded_extras_certificates.lean",
+        "imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "localImports": []
+      },
+      "collapsed_prime_shell": {
+        "file": "collapsed_prime_shell.lean",
+        "imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Data.Fintype.Pigeonhole",
+          "Mathlib.Data.Nat.Prime.Basic",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "localImports": []
+      },
+      "consecutive_grid_certificate": {
+        "file": "consecutive_grid_certificate.lean",
+        "imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Data.Nat.Factorial.Basic",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Positivity"
+        ],
+        "localImports": []
+      },
+      "endpoint_divisibility": {
+        "file": "endpoint_divisibility.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "five_speed_family": {
+        "file": "five_speed_family.lean",
+        "imports": [
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "localImports": []
+      },
+      "grid_rounding": {
+        "file": "grid_rounding.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Ring",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Positivity"
+        ],
+        "localImports": []
+      },
+      "grid_sampling": {
+        "file": "grid_sampling.lean",
+        "imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "localImports": []
+      },
+      "half_integer_grids": {
+        "file": "half_integer_grids.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Ring.Abs",
+          "Mathlib.Data.Fintype.Pigeonhole",
+          "Mathlib.Data.Fintype.Prod",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.IntervalCases",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "integer_boundary": {
+        "file": "integer_boundary.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "integer_replacement": {
+        "file": "integer_replacement.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Data.Finset.Interval",
+          "Mathlib.Data.Int.Interval",
+          "Mathlib.NumberTheory.DiophantineApproximation.Basic",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "integer_translates": {
+        "file": "integer_translates.lean",
+        "imports": [
+          "translated_window",
+          "window_fallback"
+        ],
+        "localImports": [
+          "translated_window",
+          "window_fallback"
+        ]
+      },
+      "large_speed_extension": {
+        "file": "large_speed_extension.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "orbit_escape": {
+        "file": "orbit_escape.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "pair_obstruction": {
+        "file": "pair_obstruction.lean",
+        "imports": [
+          "Std"
+        ],
+        "localImports": []
+      },
+      "pair_separation": {
+        "file": "pair_separation.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "rational_grid_rule": {
+        "file": "rational_grid_rule.lean",
+        "imports": [
+          "half_integer_grids",
+          "rational_star_survival",
+          "Mathlib.Data.Nat.Prime.Basic"
+        ],
+        "localImports": [
+          "half_integer_grids",
+          "rational_star_survival"
+        ]
+      },
+      "rational_star_survival": {
+        "file": "rational_star_survival.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "residue_shift": {
+        "file": "residue_shift.lean",
+        "imports": [
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "shifted_strip_certificates": {
+        "file": "shifted_strip_certificates.lean",
+        "imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "localImports": []
+      },
+      "slow_window_arithmetic": {
+        "file": "slow_window_arithmetic.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Data.Finset.Max",
+          "Mathlib.Data.Fintype.Card",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.Data.Int.ModEq",
+          "Mathlib.Data.Nat.Prime.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "slow_window_lifting": {
+        "file": "slow_window_lifting.lean",
+        "imports": [
+          "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset",
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Data.Fintype.Pigeonhole",
+          "Mathlib.Data.Fintype.Prod",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.NumberTheory.Real.Irrational",
+          "Mathlib.Tactic.Convert",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "translated_window": {
+        "file": "translated_window.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Round",
+          "Mathlib.Data.Int.GCD",
+          "Mathlib.Tactic.LinearCombination",
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "localImports": []
+      },
+      "wider_extras_certificates": {
+        "file": "wider_extras_certificates.lean",
+        "imports": [
+          "Mathlib.Analysis.Normed.Group.AddCircle",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "localImports": []
+      },
+      "window_fallback": {
+        "file": "window_fallback.lean",
+        "imports": [
+          "Mathlib.Algebra.Order.Field.Basic",
+          "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+          "Mathlib.Data.Finset.Max",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "localImports": []
+      }
+    }
+  }
+]

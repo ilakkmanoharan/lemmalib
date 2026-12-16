@@ -1,0 +1,62 @@
+[
+  {
+    "file": "ApproximateClosure.lean",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/1571621753c2ce597d88c33ceb16ad60d0b69835/research/uac-approximate-closure/ApproximateClosure.lean",
+    "blob": "cf0e6aeff77780afc4a6b2765534746a4bfde6c6"
+  },
+  {
+    "file": "ApproximateClosure.axioms.txt",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/1571621753c2ce597d88c33ceb16ad60d0b69835/research/uac-approximate-closure/ApproximateClosure.axioms.txt",
+    "blob": "35b69c6e2e3836ac6df3b9d4c89219caa8405d50"
+  },
+  {
+    "file": "ExactClosure.lean",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/5c4703f5346da770a70256fe703088d2e2264a9c/research/uac-exact-closure/ExactClosure.lean",
+    "blob": "e7c91854fc91e97f7394c8dc71bad16ece650f6d"
+  },
+  {
+    "file": "ExactClosure.axioms.txt",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/5c4703f5346da770a70256fe703088d2e2264a9c/research/uac-exact-closure/ExactClosure.axioms.txt",
+    "blob": "ac5cb75c8082f2b81578c14abae4139fd2d848f8"
+  },
+  {
+    "file": "SphericalGravity.lean",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/b63697b7b2e2332c2951e182c44680382a52bc62/research/uac-spherical-gravity/SphericalGravity.lean",
+    "blob": "ae7309b2520359fea74cd981c789c0c9a75d6c2e"
+  },
+  {
+    "file": "SphericalGravity.axioms.txt",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/b63697b7b2e2332c2951e182c44680382a52bc62/research/uac-spherical-gravity/SphericalGravity.axioms.txt",
+    "blob": "ce485f53441b2ad23ca3763c9ba30919d228357d"
+  },
+  {
+    "file": "ToyDiffusion.lean",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/caa62613a66872cf0ebf85c77b0e8d2795ba0296/research/uac-toy-diffusion/ToyDiffusion.lean",
+    "blob": "a7741d3a5704efa28eb9b42e3ca0a65370bd2af5"
+  },
+  {
+    "file": "ToyDiffusion.axioms.txt",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/caa62613a66872cf0ebf85c77b0e8d2795ba0296/research/uac-toy-diffusion/ToyDiffusion.axioms.txt",
+    "blob": "49e5f93743ea022a3ca2ccdbe8b54a44d64920b9"
+  },
+  {
+    "file": "SymbolicCollatz.lean",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.lean",
+    "blob": "87fa542d066ad2f4ed404e11aaf9706d4f0bfacb"
+  },
+  {
+    "file": "SymbolicCollatz.axioms.txt",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+    "blob": "cd8285b03589b59741b2b2ec93992fbfe6b367b0"
+  },
+  {
+    "file": "SymbolicCollatz.md",
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.md",
+    "blob": "5efccde44f6c6b4105d17aae030477567729fa7f"
+  },
+  {
+    "file": "ParityWord.lean",
+    "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/ParityWord.lean",
+    "blob": "b2aa54bc394b75ec7eaffc7ad3cfd6e061fba361"
+  }
+]

@@ -1,0 +1,38 @@
+name = "lemmalib-lonely-runner"
+defaultTargets = ["LonelyRunner"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "LonelyRunner"
+roots = [
+  "ConsecutiveCore",
+  "adaptive_endpoint_grid",
+  "bounded_extras_certificates",
+  "collapsed_prime_shell",
+  "consecutive_grid_certificate",
+  "endpoint_divisibility",
+  "five_speed_family",
+  "grid_rounding",
+  "grid_sampling",
+  "half_integer_grids",
+  "integer_boundary",
+  "integer_replacement",
+  "integer_translates",
+  "large_speed_extension",
+  "orbit_escape",
+  "pair_obstruction",
+  "pair_separation",
+  "rational_grid_rule",
+  "rational_star_survival",
+  "residue_shift",
+  "shifted_strip_certificates",
+  "slow_window_arithmetic",
+  "slow_window_lifting",
+  "translated_window",
+  "wider_extras_certificates",
+  "window_fallback"
+]

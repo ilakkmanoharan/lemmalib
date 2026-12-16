@@ -1,0 +1,17 @@
+name = "lemmalib-universe-as-computation"
+defaultTargets = ["UniverseAsComputation"]
+
+[[require]]
+name = "lemmalib-tensor-foundations"
+path = "../tensor-foundations"
+
+[[lean_lib]]
+name = "UniverseAsComputation"
+roots = [
+  "ApproximateClosure",
+  "ExactClosure",
+  "SphericalGravity",
+  "ToyDiffusion",
+  "ParityWord",
+  "SymbolicCollatz"
+]

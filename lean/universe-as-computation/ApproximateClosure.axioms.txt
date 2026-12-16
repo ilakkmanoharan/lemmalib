@@ -1,0 +1,30 @@
+GitHub Codespaces kernel check, 2026-12-16
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib commit: 0df444a360eaa60ab8c11dca51a86af692955474
+ApproximateClosure.lean SHA-256: 240948bb938cb8d8e9dd7ce960d53c33eed9f54bbf6e1b96f88931ba32d73dda
+Command: lake env lean -j 2 -DElab.async=false /workspaces/universe-as-computation/ApproximateClosure.lean
+Exit status: 0
+
+'UniverseAsComputation.ApproximateClosure.linear_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.ApproximateClosure.geometric_error_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniverseAsComputation.ApproximateClosure.geometric_budget_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniverseAsComputation.ApproximateClosure.uniform_error_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniverseAsComputation.ApproximateClosure.tv_step_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.ApproximateClosure.tv_step_nonexpansive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniverseAsComputation.ApproximateClosure.tv_one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.ApproximateClosure.accumulated_tv_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniverseAsComputation.ApproximateClosure.accumulated_tv_error_exact_init' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniverseAsComputation.ApproximateClosure.geometric_tv_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.ApproximateClosure.uniform_tv_error' depends on axioms: [propext, Classical.choice, Quot.sound]

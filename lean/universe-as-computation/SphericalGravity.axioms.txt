@@ -1,0 +1,17 @@
+UAC-065–067 spherical Newtonian gravity kernel axiom report
+Verified on December 16, 2026 in GitHub Codespaces.
+Command: lake env lean -j 2 -DElab.async=false .lake/uac-spherical-gravity/SphericalGravity.lean
+Exit status: 0
+Source SHA-256: 4e144adf852670f48f106d3e45a02812302e73a79c80b9cb9b1b2e41f3734155
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Project commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib commit: 0df444a360eaa60ab8c11dca51a86af692955474
+
+'UAC.SphericalGravity.surfaceGravity_eq_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.SphericalGravity.tidalMagnitude_eq_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.SphericalGravity.hasDerivAt_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.SphericalGravity.hasDerivAt_deriv_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.SphericalGravity.potential_deriv_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.SphericalGravity.inverse_power_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.SphericalGravity.earthMarsGravityRatio_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.SphericalGravity.earthMarsTidalRatio_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

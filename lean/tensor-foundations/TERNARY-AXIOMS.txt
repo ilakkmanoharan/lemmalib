@@ -1,0 +1,8 @@
+GitHub Codespaces, Lean 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6.
+Command: lean +leanprover/lean4:v4.33.1 TernaryEEED.lean
+Exit status: 0.
+
+'TensorGeometryRoadmap.ternary_step_upper' depends on axioms: [propext, Quot.sound]
+'TensorGeometryRoadmap.ternary_three_expansion_bound' depends on axioms: [propext, Quot.sound]
+'TensorGeometryRoadmap.ternary_eeed_descends_iff' depends on axioms: [propext, Quot.sound]
+'TensorGeometryRoadmap.ternary_eeed_exception' does not depend on any axioms

@@ -1,0 +1,17 @@
+[
+  {
+    "file": "component_renaming_cache.py",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/a4b6be7d065ab797dac7c3460eab0f260081fbc7/research/pnp-resolution-replay/component_renaming_cache.py",
+    "blob": "f3a20ccea5278f2de8d3cc9319a971aef2bc45d6"
+  },
+  {
+    "file": "girth_fixture.py",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/a4b6be7d065ab797dac7c3460eab0f260081fbc7/research/pnp-resolution-replay/girth_fixture.py",
+    "blob": "ff5006184f4104e82848e5de9b5862b14882389b"
+  },
+  {
+    "file": "neural_exact_cache.py",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/a4b6be7d065ab797dac7c3460eab0f260081fbc7/research/pnp-resolution-replay/neural_exact_cache.py",
+    "blob": "a56fbf2ccb255d78e7ca0d7993298022527259ee"
+  }
+]

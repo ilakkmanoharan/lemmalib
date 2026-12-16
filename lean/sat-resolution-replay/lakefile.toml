@@ -1,0 +1,38 @@
+name = "lemmalib-sat-resolution-replay"
+defaultTargets = ["SatResolutionReplay"]
+
+[[lean_lib]]
+name = "SatResolutionReplay"
+roots = [
+  "SatAdaptiveCache",
+  "SatBitMachine",
+  "SatBoundary",
+  "SatCacheFrontier",
+  "SatCheckerCost",
+  "SatDecompositionChecker",
+  "SatEncodedCost",
+  "SatIndexedJoin",
+  "SatLogWidth",
+  "SatNeuralCache",
+  "SatNeuralReduction",
+  "SatRenamingCache",
+  "SatResolutionCache",
+  "SatResolutionCook",
+  "SatResolutionCritical",
+  "SatResolutionDag",
+  "SatResolutionDrat",
+  "SatResolutionParameters",
+  "SatResolutionPigeonhole",
+  "SatResolutionRestriction",
+  "SatResolutionRup",
+  "SatResolutionRupAdditions",
+  "SatResolutionSlice",
+  "SatResolutionStrong",
+  "SatTseitinAlignment",
+  "SatTseitinBoundarySupports",
+  "SatTseitinCache",
+  "SatTseitinExpansion",
+  "SatTseitinFibers",
+  "SatTseitinGirth",
+  "SatTseitinRobustAlignment"
+]
