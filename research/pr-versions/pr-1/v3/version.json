@@ -1,0 +1,38 @@
+{
+  "commit": "9e6d4f1c360e3be3635b01c398469c168e1afc17",
+  "committed_at": "2026-12-15T20:57:14-06:00",
+  "current_head": false,
+  "evidence": [
+    "research/tensor-geometry-roadmap/2026-12-15/finite-parity-words/AXIOMS.txt"
+  ],
+  "git_parents": [
+    "23bbe90828e130578e521bae416f26c572d4aca5"
+  ],
+  "label": "lemmalib #1 v3",
+  "lean": {
+    "added": [
+      "research/tensor-geometry-roadmap/2026-12-15/finite-parity-words/ParityWord.lean"
+    ],
+    "modified": [],
+    "removed": [],
+    "total": 114
+  },
+  "origin": "ilakkmanoharan/lemmalib",
+  "parents": [
+    {
+      "commit": "23bbe90828e130578e521bae416f26c572d4aca5",
+      "label": "lemmalib #1 v2",
+      "path": "research/pr-versions/pr-1/v2",
+      "version": "v2"
+    }
+  ],
+  "patch": "changes.patch",
+  "path": "research/pr-versions/pr-1/v3",
+  "pull_request": "https://github.com/ilakkmanoharan/lemmalib/pull/1",
+  "review_links": [],
+  "review_status": "No review evidence tied to this revision",
+  "subject": "Preserve the verified finite parity-word companion",
+  "tag": "research-versions/lemmalib/pr-1/v3",
+  "tree": "1596b57361c5d7ffa73d46cf15fd2380876c348c",
+  "version": "v3"
+}

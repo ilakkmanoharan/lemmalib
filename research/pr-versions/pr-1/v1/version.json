@@ -1,0 +1,48 @@
+{
+  "commit": "dcb7f14d0126197f570571f61ae61312fbf155d4",
+  "committed_at": "2026-12-15T20:47:46-06:00",
+  "current_head": false,
+  "evidence": [
+    "research/tensor-geometry-roadmap/2026-12-15/output/mathlib-collatz-submission/residue-word-review.md",
+    "research/tensor-geometry-roadmap/2026-12-15/output/mathlib-collatz-submission/survivor-minima-review.md",
+    "research/tensor-geometry-roadmap/2026-12-15/research/roadmap-audit.md",
+    "research/tensor-geometry-roadmap/2026-12-15/work/collatz-analytic-paper/Formal/AXIOMS-SurvivorExhaustion.txt",
+    "research/tensor-geometry-roadmap/2026-12-15/work/collatz-energy-roadmap/foundations/packets/affine/Formal/AXIOMS.txt",
+    "research/tensor-geometry-roadmap/2026-12-15/work/tensor-geometry-roadmap/Formal/FOUNDATIONS-AXIOMS.txt",
+    "research/tensor-geometry-roadmap/2026-12-15/work/tensor-geometry-roadmap/Formal/REPEATED-RESIDUE-AXIOMS.txt",
+    "research/tensor-geometry-roadmap/2026-12-15/work/tensor-geometry-roadmap/Formal/TERNARY-AXIOMS.txt",
+    "research/tensor-geometry-roadmap/2026-12-15/work/tensor-geometry-roadmap/production-verification.json",
+    "research/tensor-geometry-roadmap/2026-12-15/work/tensor-geometry-roadmap/verified-release-links.json"
+  ],
+  "git_parents": [
+    "3261f49dc2c4afc9f6220ab13e81d81910091c0d"
+  ],
+  "label": "lemmalib #1 v1",
+  "lean": {
+    "added": [
+      "research/tensor-geometry-roadmap/2026-12-15/CollatzPeriodicParity.lean",
+      "research/tensor-geometry-roadmap/2026-12-15/output/fractal-59-paper/Formal/Fractal59.lean",
+      "research/tensor-geometry-roadmap/2026-12-15/work/collatz-analytic-paper/Formal/CollatzAnalyticReductions.lean",
+      "research/tensor-geometry-roadmap/2026-12-15/work/collatz-analytic-paper/Formal/HarmonicCriterion.lean",
+      "research/tensor-geometry-roadmap/2026-12-15/work/collatz-analytic-paper/Formal/OddWindowArithmetic.lean",
+      "research/tensor-geometry-roadmap/2026-12-15/work/collatz-analytic-paper/Formal/SurvivorExhaustion.lean",
+      "research/tensor-geometry-roadmap/2026-12-15/work/tensor-geometry-roadmap/Formal/Descent.lean",
+      "research/tensor-geometry-roadmap/2026-12-15/work/tensor-geometry-roadmap/Formal/RepeatedResidue.lean",
+      "research/tensor-geometry-roadmap/2026-12-15/work/tensor-geometry-roadmap/Formal/TernaryEEED.lean"
+    ],
+    "modified": [],
+    "removed": [],
+    "total": 113
+  },
+  "origin": "ilakkmanoharan/lemmalib",
+  "parents": [],
+  "patch": "changes.patch.gz",
+  "path": "research/pr-versions/pr-1/v1",
+  "pull_request": "https://github.com/ilakkmanoharan/lemmalib/pull/1",
+  "review_links": [],
+  "review_status": "No review evidence tied to this revision",
+  "subject": "Archive the 64-item tensor geometry roadmap and checked evidence",
+  "tag": "research-versions/lemmalib/pr-1/v1",
+  "tree": "b4f49674ee9a2af84d707288ebec45facdd8adaa",
+  "version": "v1"
+}

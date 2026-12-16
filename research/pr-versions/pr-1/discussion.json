@@ -1,0 +1,216 @@
+{
+  "comments": [],
+  "force_pushes": [],
+  "inline_comments": [],
+  "reviews": [],
+  "timeline": [
+    {
+      "author": {
+        "date": "2026-12-16T02:47:46Z",
+        "email": "ilakkmanoharan@gmail.com",
+        "name": "ilakk manoharan"
+      },
+      "committer": {
+        "date": "2026-12-16T02:47:46Z",
+        "email": "noreply@github.com",
+        "name": "GitHub"
+      },
+      "event": "committed",
+      "html_url": "https://github.com/ilakkmanoharan/lemmalib/commit/dcb7f14d0126197f570571f61ae61312fbf155d4",
+      "message": "Archive the 64-item tensor geometry roadmap and checked evidence",
+      "node_id": "C_kwDOWUaLgdoAKGRjYjdmMTRkMDEyNjE5N2Y1NzA1NzFmNjFhZTYxMzEyZmJmMTU1ZDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ilakkmanoharan/lemmalib/commit/3261f49dc2c4afc9f6220ab13e81d81910091c0d",
+          "sha": "3261f49dc2c4afc9f6220ab13e81d81910091c0d",
+          "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/commits/3261f49dc2c4afc9f6220ab13e81d81910091c0d"
+        }
+      ],
+      "sha": "dcb7f14d0126197f570571f61ae61312fbf155d4",
+      "tree": {
+        "sha": "b4f49674ee9a2af84d707288ebec45facdd8adaa",
+        "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/trees/b4f49674ee9a2af84d707288ebec45facdd8adaa"
+      },
+      "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/commits/dcb7f14d0126197f570571f61ae61312fbf155d4",
+      "verification": {
+        "payload": "tree b4f49674ee9a2af84d707288ebec45facdd8adaa\nparent 3261f49dc2c4afc9f6220ab13e81d81910091c0d\nauthor ilakk manoharan <ilakkmanoharan@gmail.com> 1797389266 -0600\ncommitter GitHub <noreply@github.com> 1797389266 -0600\n\nArchive the 64-item tensor geometry roadmap and checked evidence",
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIfvTCRC1aQ7uu5UhlAAAK2kQADGBOfLFiM0lX/lMSQ8c9dN2\n+naXQw3bBo2KYN2VItUftOjIZVZQKLQSolxuGCTiKaOJkHTMjceKHtPzXt1SgLwQ\nMwMuiz0DcJpR4Tvx16qxfl7j6mF1T6G3NlJkXtdMMNxedsfJ1QnGReYpHA6GDBUs\nPflPd45soxw+SRuKafZytNF0Of/7sgibQQzAvjOT91T+Vobf7yhK8JeWcaJqn/G3\neOEIQFf5t5xz9JrHo27lGf7LOwR++pbLlUi8ldoqb86Re/9mIoFds2Xl50Xr6roc\n/Dis1At+XGSxw9dCO5HJPJhONZJ0X4IQ8t9zwuJKqqtvEBKMSE1W7rndxF/pbrWK\n2xzl20nhIUPP6luzQLPgYfL23mVJ5bFYijgWZu/HwmHZL5XWylujMshkzkMGodY7\n9fbX2sJUPjNL8JOvrMFZfkiMvenEtLG8Hg2bNZuj3Ax2r2rovH9KpQ8DnoA8DacO\njU6ORI2iD85N2uk4HNGxvdJR3zsMEpqCLhQsUqs7pzr5tXgMncmm6gutYTHbV4hM\nzbmKnqZN7W+3jSmfEUUqLi7Ce6bNZIDwaMao9UaCBVzRHj85Gd2nazO8KQFBTXTx\nApsI559trTnbILmnlbcOsCXqi3wvxv8a+s9kJubfo1Ti9Hnwhj/CKcn7YksoYZNs\n4FG05YA+026F1lmzS7i+\n=Z9+q\n-----END PGP SIGNATURE-----\n",
+        "verified": true,
+        "verified_at": "2026-12-16T02:47:48Z"
+      }
+    },
+    {
+      "author": {
+        "date": "2026-12-16T02:49:15Z",
+        "email": "ilakkmanoharan@gmail.com",
+        "name": "ilakk manoharan"
+      },
+      "committer": {
+        "date": "2026-12-16T02:49:15Z",
+        "email": "ilakkmanoharan@gmail.com",
+        "name": "ilakk manoharan"
+      },
+      "event": "committed",
+      "html_url": "https://github.com/ilakkmanoharan/lemmalib/commit/23bbe90828e130578e521bae416f26c572d4aca5",
+      "message": "Link the published ternary paper on alphaXiv",
+      "node_id": "C_kwDOWUaLgdoAKDIzYmJlOTA4MjhlMTMwNTc4ZTUyMWJhZTQxNmYyNmM1NzJkNGFjYTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ilakkmanoharan/lemmalib/commit/dcb7f14d0126197f570571f61ae61312fbf155d4",
+          "sha": "dcb7f14d0126197f570571f61ae61312fbf155d4",
+          "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/commits/dcb7f14d0126197f570571f61ae61312fbf155d4"
+        }
+      ],
+      "sha": "23bbe90828e130578e521bae416f26c572d4aca5",
+      "tree": {
+        "sha": "a01aecfcf1e65824020703e584cccb300dc9ba9a",
+        "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/trees/a01aecfcf1e65824020703e584cccb300dc9ba9a"
+      },
+      "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/commits/23bbe90828e130578e521bae416f26c572d4aca5",
+      "verification": {
+        "payload": null,
+        "reason": "unsigned",
+        "signature": null,
+        "verified": false,
+        "verified_at": null
+      }
+    },
+    {
+      "author": {
+        "date": "2026-12-16T02:57:14Z",
+        "email": "ilakkmanoharan@gmail.com",
+        "name": "ilakk manoharan"
+      },
+      "committer": {
+        "date": "2026-12-16T02:57:14Z",
+        "email": "noreply@github.com",
+        "name": "GitHub"
+      },
+      "event": "committed",
+      "html_url": "https://github.com/ilakkmanoharan/lemmalib/commit/9e6d4f1c360e3be3635b01c398469c168e1afc17",
+      "message": "Preserve the verified finite parity-word companion",
+      "node_id": "C_kwDOWUaLgdoAKDllNmQ0ZjFjMzYwZTNiZTM2MzViMDFjMzk4NDY5YzE2OGUxYWZjMTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/ilakkmanoharan/lemmalib/commit/23bbe90828e130578e521bae416f26c572d4aca5",
+          "sha": "23bbe90828e130578e521bae416f26c572d4aca5",
+          "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/commits/23bbe90828e130578e521bae416f26c572d4aca5"
+        }
+      ],
+      "sha": "9e6d4f1c360e3be3635b01c398469c168e1afc17",
+      "tree": {
+        "sha": "1596b57361c5d7ffa73d46cf15fd2380876c348c",
+        "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/trees/1596b57361c5d7ffa73d46cf15fd2380876c348c"
+      },
+      "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/commits/9e6d4f1c360e3be3635b01c398469c168e1afc17",
+      "verification": {
+        "payload": "tree 1596b57361c5d7ffa73d46cf15fd2380876c348c\nparent 23bbe90828e130578e521bae416f26c572d4aca5\nauthor ilakk manoharan <ilakkmanoharan@gmail.com> 1797389834 -0600\ncommitter GitHub <noreply@github.com> 1797389834 -0600\n\nPreserve the verified finite parity-word companion",
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIf4KCRC1aQ7uu5UhlAAAPiEQADPwld0ne9SQraW0Je2R3POo\nCEu/5VFtAXC49YModMqmIOsaOLpCMXuovZjrvLnDOMIXw4paI80dJshz+Qbj7+9S\nAIkIm+/f/gpkT9zyKxLtA4XnH6r0Lgc6Df053BHBN4GC00ZiGRkkRH5Wpm/LZ4SB\nfKQRExP6UbGpVTJ4DYAjqrRk51a2HkEjMSIBOnKVg6UiGNfIfRTSdgZbeEToIYUN\nluCxzPFMze8UqCpkkYZvzHJkxu3a8tzOyEPEXj3Uyuyp/4EFhq0dWskslglrsWYB\nav16nUW68UOVAeitGktXqRRJFDlz2z0kv72WJN+LTJMAwE9FIWzrRWwJvHtwj7ac\nf0co4ppkYnqOID6cWorlKZehffP8gQ5tYCCkmYly+4hpbPfTIXdlXqiMuMIlv8HF\nF9EP2QPrVoTnmmgmCANkiP8BDy1lQL5CQiqIw9zkdDpXRCMvxOfT3LV5DrgmfeUx\ncpN1dAE68y+olA7aGmXJPNSDCpyFAD6IxCPwyzCkv1Bx8XtzI9ic2NFxQfNUGU3r\nlTPsR4tqgQayXaO2jHJaeh9jgXZh718VTId2IxiuwWk5SLbqD5mpxXKyEoe8WTGO\nK7ypiCNZtdd9Jao1Wb6YMeJTSnNfnzj4xBq+Fnuo4HWv1mmuC+70QDXg3xM9dgg1\nxK1FgJ3XoR1/zGEMRJMB\n=+fko\n-----END PGP SIGNATURE-----\n",
+        "verified": true,
+        "verified_at": "2026-12-16T02:57:14Z"
+      }
+    },
+    {
+      "author": {
+        "date": "2026-12-16T03:14:10Z",
+        "email": "ilakkmanoharan@gmail.com",
+        "name": "ilakk manoharan"
+      },
+      "committer": {
+        "date": "2026-12-16T03:14:10Z",
+        "email": "noreply@github.com",
+        "name": "GitHub"
+      },
+      "event": "committed",
+      "html_url": "https://github.com/ilakkmanoharan/lemmalib/commit/25145334b54024bf05b3291fbd820ea77eb9d024",
+      "message": "Archive the verified paper releases and Formal Papers submission",
+      "node_id": "C_kwDOWUaLgdoAKDI1MTQ1MzM0YjU0MDI0YmYwNWIzMjkxZmJkODIwZWE3N2ViOWQwMjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ilakkmanoharan/lemmalib/commit/9e6d4f1c360e3be3635b01c398469c168e1afc17",
+          "sha": "9e6d4f1c360e3be3635b01c398469c168e1afc17",
+          "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/commits/9e6d4f1c360e3be3635b01c398469c168e1afc17"
+        }
+      ],
+      "sha": "25145334b54024bf05b3291fbd820ea77eb9d024",
+      "tree": {
+        "sha": "ab0d12c0e13df5971bc9d5b4162e9d4338274833",
+        "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/trees/ab0d12c0e13df5971bc9d5b4162e9d4338274833"
+      },
+      "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/git/commits/25145334b54024bf05b3291fbd820ea77eb9d024",
+      "verification": {
+        "payload": "tree ab0d12c0e13df5971bc9d5b4162e9d4338274833\nparent 9e6d4f1c360e3be3635b01c398469c168e1afc17\nauthor ilakk manoharan <ilakkmanoharan@gmail.com> 1797390850 -0600\ncommitter GitHub <noreply@github.com> 1797390850 -0600\n\nArchive the verified paper releases and Formal Papers submission",
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIgICCRC1aQ7uu5UhlAAAYCYQAGewsO3OtNCYxBjlI+qzmIEx\nh0VDd6R5eGdQqLImzdRsfeokDmgE1gT5zxtmyMt8dIcbXk8ZekqDVrBiWmlKvsEO\nCQXcTSTB/i2BzPz6kVo3kbtPqNW/BImcClKkGiNB4raIZgg720n1E8jKImY2wTto\nuFyQu/gyU6ibm+LvIsn8KMp557gxV+DVr6uoaod8aVhJh90GDudwgjfIaTR/1D6I\ntskczXnRE0ePqSKhv7aKgndP13+NRLgmIDkTKEDEu3DBnWSNTnB6Yx9E4yjpwJY+\nd9m8VEtU3M3NH0EVuiq0ArQ2xoLXAl30CRPHttnj9hiVks6ciXGpWE87AjQaJa+D\n+YIjKxhJToOWfH6Ec6/Rt/ppm+ysgGeQT+JqpYn62iAVH/u9Q9+/8rK+l9zLL29Q\n+LdCX9dZfW4GcwcG+UblLRp4RoHSzFDLeC2ZToh5Dfh+vX9xyMTRURkLuseqmjak\nvfwQRo/m1/x5zo3lRk0Qo/vhmxRYDvh9nQMDUXgJheCSzNIqB3mlW+jB9iMoryjo\n+nhy2mGZ9KwLMFwdHWzRx5zvas1N7ly2pljZWTMRPgVcwtiFpzEEaxGgMGA8aJPJ\nU+SwdH2LzRRJaPEbf1Uhnj4pawLe8mUMR8b22NmUEyFICeV0kpWET4NR0sx/qKP4\nUqepxbvs6ssnMo1lWYv7\n=GzA7\n-----END PGP SIGNATURE-----\n",
+        "verified": true,
+        "verified_at": "2026-12-16T03:14:12Z"
+      }
+    },
+    {
+      "actor": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28582192?v=4",
+        "events_url": "https://api.github.com/users/ilakkmanoharan/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ilakkmanoharan/followers",
+        "following_url": "https://api.github.com/users/ilakkmanoharan/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ilakkmanoharan/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ilakkmanoharan",
+        "id": 28582192,
+        "login": "ilakkmanoharan",
+        "node_id": "MDQ6VXNlcjI4NTgyMTky",
+        "organizations_url": "https://api.github.com/users/ilakkmanoharan/orgs",
+        "received_events_url": "https://api.github.com/users/ilakkmanoharan/received_events",
+        "repos_url": "https://api.github.com/users/ilakkmanoharan/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ilakkmanoharan/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ilakkmanoharan/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ilakkmanoharan",
+        "user_view_type": "public"
+      },
+      "commit_id": "e74e971dad2ea5f519b966c92aaec154c2c94e2b",
+      "commit_url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/commits/e74e971dad2ea5f519b966c92aaec154c2c94e2b",
+      "created_at": "2026-12-16T22:01:18Z",
+      "event": "merged",
+      "id": 39641599022,
+      "node_id": "ME_lADOWUaLgc8AAAABo8Kd8M8AAAAJOtLMLg",
+      "performed_via_github_app": null,
+      "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/issues/events/39641599022"
+    },
+    {
+      "actor": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28582192?v=4",
+        "events_url": "https://api.github.com/users/ilakkmanoharan/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ilakkmanoharan/followers",
+        "following_url": "https://api.github.com/users/ilakkmanoharan/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ilakkmanoharan/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ilakkmanoharan",
+        "id": 28582192,
+        "login": "ilakkmanoharan",
+        "node_id": "MDQ6VXNlcjI4NTgyMTky",
+        "organizations_url": "https://api.github.com/users/ilakkmanoharan/orgs",
+        "received_events_url": "https://api.github.com/users/ilakkmanoharan/received_events",
+        "repos_url": "https://api.github.com/users/ilakkmanoharan/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ilakkmanoharan/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ilakkmanoharan/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ilakkmanoharan",
+        "user_view_type": "public"
+      },
+      "commit_id": null,
+      "commit_url": null,
+      "created_at": "2026-12-16T22:01:18Z",
+      "event": "closed",
+      "id": 39641599438,
+      "intent": null,
+      "node_id": "CE_lADOWUaLgc8AAAABo8Kd8M8AAAAJOtLNzg",
+      "performed_via_github_app": null,
+      "state_reason": null,
+      "url": "https://api.github.com/repos/ilakkmanoharan/lemmalib/issues/events/39641599438"
+    }
+  ]
+}
