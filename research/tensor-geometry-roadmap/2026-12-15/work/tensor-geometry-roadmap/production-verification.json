@@ -1,0 +1,55 @@
+{
+  "papers": [
+    {
+      "title": "Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems",
+      "article": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics",
+      "pdf": "https://sci-layer.vercel.app/papers/arithmetic-geometry-collatz-dynamics/arithmetic-geometry-collatz-dynamics.pdf",
+      "pdfSha256": "e783ed5e77cdf9759da31be31587aa7be50fcc78b37b71a63a5e3f412a8dc07f",
+      "tex": "https://sci-layer.vercel.app/papers/arithmetic-geometry-collatz-dynamics/arithmetic-geometry-collatz-dynamics.tex"
+    },
+    {
+      "title": "Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics",
+      "article": "https://sci-layer.vercel.app/articles/tensor-powers-polynomial-energies-descent",
+      "pdf": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.pdf",
+      "pdfSha256": "bec547e968ab5a6c21ed5eb440a83c599c8ca99d7ac9d25f98726613f41eb593",
+      "tex": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.tex"
+    },
+    {
+      "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+      "article": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+      "pdf": "https://sci-layer.vercel.app/papers/adic-geometry-collatz-survivor-trees/adic-geometry-collatz-survivor-trees.pdf",
+      "pdfSha256": "68aa769519b89fbe4bcbb9b31226a85085f227dadc2cba5086dd7356985fac0b",
+      "tex": "https://sci-layer.vercel.app/papers/adic-geometry-collatz-survivor-trees/adic-geometry-collatz-survivor-trees.tex"
+    },
+    {
+      "title": "Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map",
+      "article": "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent",
+      "pdf": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.pdf",
+      "pdfSha256": "663f61799b67ea8d515912cb495506873d07df7c825130a7cc6926695e5dcfe9",
+      "tex": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.tex"
+    },
+    {
+      "title": "Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems",
+      "article": "https://sci-layer.vercel.app/articles/fractal-structure-exceptional-trajectories",
+      "pdf": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.pdf",
+      "pdfSha256": "91a33d03cf691993ec5ac13a302eb0c10198af60bcc90c5d1ee14342d06e0ce9",
+      "tex": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.tex"
+    },
+    {
+      "title": "A Formal Certificate Architecture for Residue-Affine Descent",
+      "article": "https://sci-layer.vercel.app/articles/formal-certificate-architecture-residue-affine-descent",
+      "pdf": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.pdf",
+      "pdfSha256": "a446ad36d60720242ec69cea1785fe66c5999b8e21a2f84284a5414bbab79123",
+      "tex": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.tex"
+    },
+    {
+      "title": "Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps",
+      "article": "https://sci-layer.vercel.app/articles/periodic-orbits-residue-affine-zeta",
+      "pdf": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.pdf",
+      "pdfSha256": "c761fd1ca731e33728b1e41883b04621beb5f45d7796877e3214c7748caef16b",
+      "tex": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.tex"
+    }
+  ],
+  "authorPage": "https://sci-layer.vercel.app/authors/0009-0008-8073-5416",
+  "pilotPage": "https://ilakk-manoharan.vercel.app/projects/lemmapilot"
+}
