@@ -1,0 +1,10 @@
+diff --git a/research/tensor-geometry-roadmap/2026-12-15/README.md b/research/tensor-geometry-roadmap/2026-12-15/README.md
+index 9a523023d1c7acf8b953f695c5a37711798c7a23..10aacc47f84960b1fdc8f3a263ef396b9445b3ed 100644
+--- a/research/tensor-geometry-roadmap/2026-12-15/README.md
++++ b/research/tensor-geometry-roadmap/2026-12-15/README.md
+@@ -32,4 +32,5 @@ All seven SciLayer article and PDF endpoints responded successfully. Every produ
+ - Tau Ceti's finite Collatz roadmap is open for review. Its roadmap prototypes elaborate and cite checked prior sources. Tau Ceti library intake depends on the approved roadmap. [Roadmap #6534](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6534)
+ - Mathlib previously closed the related batch without merging. The related ports are archived with their pinned checks. Mathlib requires human-written issues, comments and substantive PR descriptions. Formal Conjectures follows the same AI conventions and asks for an issue before adding a new problem. The open Ternary Seven-Cycle Conjecture is a potential statement contribution with the original source in Section 5. [Mathlib policy](https://mathlib.org/contribute/index.html) · [Formal Conjectures policy](https://github.com/google-deepmind/formal-conjectures/blob/main/CONTRIBUTING.md) · [Original ternary conjecture](https://doi.org/10.5281/zenodo.25014267)
+ - Formal Papers 2026 already has a related SAT residual-compression submission with its own source and verification record. [Formal Papers #53](https://github.com/google-deepmind/formal-papers-2026/pull/53)
++- The ternary mixed-block paper passed alphaXiv screening and is live on the AI Track. The author approved its submission agreement. [Published alphaXiv paper](https://www.alphaxiv.org/abs/2612.ternary-collatz-short-block-descent)
+ - The seven Version 1 papers await CCC catalogue intake. The site's similar-key warning was escalated with the complete DOI list. Catalogue listing, formalization audit and administrator acceptance are separate records. [CCC discussion #13](https://github.com/orgs/ccchallenge-org/discussions/13)

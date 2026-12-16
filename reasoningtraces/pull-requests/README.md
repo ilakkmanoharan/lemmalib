@@ -1,5 +1,7 @@
 # Pull requests by concept
 
+[Browse the public research PR version graph](../../research/pr-versions/README.md).
+
 **Ilakkuvaselvi Manoharan** · Independent Researcher, Naperville, Illinois, USA · [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416)
 
 GitHub state and head revisions were recorded on December 16, 2026. Merge status tracks the PR. For Lean checks and registry acceptance, consult the pinned evidence.

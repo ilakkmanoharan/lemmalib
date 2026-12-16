@@ -1,0 +1,34 @@
+{
+  "commit": "23bbe90828e130578e521bae416f26c572d4aca5",
+  "committed_at": "2026-12-15T20:49:15-06:00",
+  "current_head": false,
+  "evidence": [],
+  "git_parents": [
+    "dcb7f14d0126197f570571f61ae61312fbf155d4"
+  ],
+  "label": "lemmalib #1 v2",
+  "lean": {
+    "added": [],
+    "modified": [],
+    "removed": [],
+    "total": 113
+  },
+  "origin": "ilakkmanoharan/lemmalib",
+  "parents": [
+    {
+      "commit": "dcb7f14d0126197f570571f61ae61312fbf155d4",
+      "label": "lemmalib #1 v1",
+      "path": "research/pr-versions/pr-1/v1",
+      "version": "v1"
+    }
+  ],
+  "patch": "changes.patch",
+  "path": "research/pr-versions/pr-1/v2",
+  "pull_request": "https://github.com/ilakkmanoharan/lemmalib/pull/1",
+  "review_links": [],
+  "review_status": "No review evidence tied to this revision",
+  "subject": "Link the published ternary paper on alphaXiv",
+  "tag": "research-versions/lemmalib/pr-1/v2",
+  "tree": "a01aecfcf1e65824020703e584cccb300dc9ba9a",
+  "version": "v2"
+}

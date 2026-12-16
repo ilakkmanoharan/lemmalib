@@ -1,0 +1,43 @@
+{
+  "commit": "25145334b54024bf05b3291fbd820ea77eb9d024",
+  "committed_at": "2026-12-15T21:14:10-06:00",
+  "current_head": true,
+  "evidence": [
+    "research/tensor-geometry-roadmap/2026-12-15/formal-papers/AXIOMS.txt",
+    "research/tensor-geometry-roadmap/2026-12-15/formal-papers/VERIFICATION.md",
+    "research/tensor-geometry-roadmap/2026-12-15/formal-papers/formalization.yaml",
+    "research/tensor-geometry-roadmap/2026-12-15/formal-papers/lake-manifest.json",
+    "research/tensor-geometry-roadmap/2026-12-15/formal-papers/lakefile.toml",
+    "research/tensor-geometry-roadmap/2026-12-15/formal-papers/lean-toolchain"
+  ],
+  "git_parents": [
+    "9e6d4f1c360e3be3635b01c398469c168e1afc17"
+  ],
+  "label": "lemmalib #1 v4",
+  "lean": {
+    "added": [
+      "research/tensor-geometry-roadmap/2026-12-15/formal-papers/Papers/manoharan_ternary_mixed_block_descent/MixedBlocks.lean"
+    ],
+    "modified": [],
+    "removed": [],
+    "total": 115
+  },
+  "origin": "ilakkmanoharan/lemmalib",
+  "parents": [
+    {
+      "commit": "9e6d4f1c360e3be3635b01c398469c168e1afc17",
+      "label": "lemmalib #1 v3",
+      "path": "research/pr-versions/pr-1/v3",
+      "version": "v3"
+    }
+  ],
+  "patch": "changes.patch",
+  "path": "research/pr-versions/pr-1/v4",
+  "pull_request": "https://github.com/ilakkmanoharan/lemmalib/pull/1",
+  "review_links": [],
+  "review_status": "No review evidence tied to this revision",
+  "subject": "Archive the verified paper releases and Formal Papers submission",
+  "tag": "research-versions/lemmalib/pr-1/v4",
+  "tree": "ab0d12c0e13df5971bc9d5b4162e9d4338274833",
+  "version": "v4"
+}
