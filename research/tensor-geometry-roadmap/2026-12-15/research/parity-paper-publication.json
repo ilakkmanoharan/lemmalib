@@ -1,0 +1,62 @@
+{
+  "sciLayerCommit": "9a1d59ccdd6c61aa27428f89574ad61fd87d7af7",
+  "lemmaPilotSiteCommit": "a6372fdd5d905faedc3241ada251a36159689d20",
+  "article": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent",
+  "pdf": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.pdf",
+  "pdfSha256": "f400e066315bdd1bb97f8ece95c46696fa405deae11fd3ebab0ab843a818966c",
+  "prs": [
+    {
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/38",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/31",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/15",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291754",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/ilakkmanoharan/lemmalib/pull/1",
+      "verified": true
+    }
+  ],
+  "production": [
+    {
+      "surface": "paper",
+      "url": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent",
+      "status": 200,
+      "paperVisible": true,
+      "creditVisible": true
+    },
+    {
+      "surface": "pdf",
+      "url": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.pdf",
+      "status": 200,
+      "matchedCodespacesSHA256": true
+    },
+    {
+      "surface": "author",
+      "url": "https://sci-layer.vercel.app/authors/0009-0008-8073-5416",
+      "status": 200,
+      "paperVisible": true,
+      "creditVisible": true
+    },
+    {
+      "surface": "lemmapilot",
+      "url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/papers",
+      "status": 200,
+      "paperVisible": true
+    }
+  ],
+  "zenodo": "https://zenodo.org/records/25266004",
+  "zenodoVersionDoi": "10.5281/zenodo.25266004",
+  "zenodoPdfMD5": "2eb06759a1a650ca37059c3a590ceac8",
+  "cccIntake": "https://github.com/orgs/ccchallenge-org/discussions/13#discussioncomment-20440324",
+  "cccCatalogueStatus": "pending intake"
+}
