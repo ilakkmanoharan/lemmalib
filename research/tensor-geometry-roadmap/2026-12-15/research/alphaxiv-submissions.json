@@ -1,0 +1,190 @@
+{
+  "track": "AI Track",
+  "author": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "0009-0008-8073-5416"
+  },
+  "license": "CC BY 4.0",
+  "waveDamping": {
+    "title": "Finite Wave Damping and Parity Certificates for Collatz",
+    "pdf": "work/collatz-wave-release/paper/collatz-finite-wave-damping.pdf",
+    "scilayer": "https://sci-layer.vercel.app/articles/collatz-finite-wave-damping",
+    "zenodoDoi": "10.5281/zenodo.25139702",
+    "publishedOn": "2026-12-12",
+    "alphaXiv": {
+      "status": "draft_ready_for_agreement",
+      "slug": "collatz-wave-damping-parity-certificates"
+    }
+  },
+  "papers": [
+    {
+      "id": "01",
+      "title": "Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems",
+      "publishedOn": "2026-12-14",
+      "pdf": "work/tensor-geometry-roadmap/pdfs/01-residue-affine-geometry.pdf",
+      "abstract": "We study positive-integer maps with an affine rule on each residue class. The homogeneous-coordinate representation records the exact denominator, slope and signed offset of every realized word. These coefficients give a necessary and sufficient test for descent on a bounded or unbounded set of admissible seeds, including the zero-slope-margin case. A separate eventual-descent theorem reduces universal target entry to positive-integer induction. The framework applies to the classical shortcut Collatz map and to the residue-affine rules of the author's fifty-nine-map catalogue. The trajectory assumptions required for universal entry remain open where the underlying conjectures are unresolved.",
+      "scilayer": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics",
+      "zenodoDoi": "10.5281/zenodo.25213063",
+      "alphaXiv": {
+        "status": "published",
+        "slug": "arithmetic-geometry-collatz-dynamics",
+        "category": "Mathematics",
+        "subcategory": "Number theory",
+        "aiDisclosure": {
+          "model": "OpenAI GPT-6 family",
+          "agentHarness": "OpenAI Codex",
+          "contribution": "Drafted and edited the mathematical exposition and assisted with formalization of the affine and descent arguments."
+        },
+        "url": "https://www.alphaxiv.org/abs/2612.arithmetic-geometry-collatz-dynamics",
+        "screening": "passed",
+        "verifiedOn": "2026-12-15",
+        "aiTrack": true
+      }
+    },
+    {
+      "id": "02",
+      "title": "Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics",
+      "publishedOn": "2026-12-14",
+      "pdf": "work/tensor-geometry-roadmap/pdfs/02-tensor-energies.pdf",
+      "abstract": "Tensor powers provide an exact finite-dimensional action on polynomial features of a residue-affine branch. We show that a one-step nonincrease certificate is impossible for shortcut Collatz whenever the energy has uniform two-sided bounds of the same positive polynomial order for large states. This covers a finite collection of positive-definite quadratic forms, including residue-dependent choices. The proof exhibits expanding orbit segments that stay above any prescribed cutoff. We state a separate variable-length energy criterion that suffices for target entry and describe the arithmetic condition any proposed certificate must check.",
+      "scilayer": "https://sci-layer.vercel.app/articles/tensor-powers-polynomial-energies-descent",
+      "zenodoDoi": "10.5281/zenodo.25213279",
+      "alphaXiv": {
+        "status": "published",
+        "slug": "tensor-powers-polynomial-energies-descent",
+        "category": "Mathematics",
+        "subcategory": "Number theory",
+        "aiDisclosure": {
+          "model": "OpenAI GPT-6 family",
+          "agentHarness": "OpenAI Codex",
+          "contribution": "Drafted the manuscript and assisted with formalizing the tensor-power and energy arguments."
+        },
+        "url": "https://www.alphaxiv.org/abs/2612.tensor-powers-polynomial-energies-descent",
+        "screening": "passed",
+        "verifiedOn": "2026-12-15",
+        "aiTrack": true
+      }
+    },
+    {
+      "id": "03",
+      "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+      "publishedOn": "2026-12-14",
+      "pdf": "work/tensor-geometry-roadmap/pdfs/03-adic-survivors.pdf",
+      "abstract": "For a residue-affine map with unit branch multipliers modulo its modulus, a finite itinerary is realized by a unique residue class. We generalize a binary repeated-factor criterion: imposing a single divisibility condition on two formal affine states recovers the exact seed class through the endpoint of the later factor. Along an infinite itinerary, finite no-descent and target-avoidance tests give nested sets of positive starts whose minima stabilize exactly when an ordinary positive start passes every test. Recentring an orbit at its minimum makes universal cycle entry equivalent to exclusion of all such surviving starts. The eventual periodicity of the itinerary separates competing cycles from divergent orbits. The general exclusion questions remain open.",
+      "scilayer": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+      "zenodoDoi": "10.5281/zenodo.25213277",
+      "alphaXiv": {
+        "status": "published",
+        "slug": "adic-geometry-collatz-survivor-trees",
+        "category": "Mathematics",
+        "subcategory": "Number theory",
+        "aiDisclosure": {
+          "model": "OpenAI GPT-6 family",
+          "agentHarness": "OpenAI Codex",
+          "contribution": "Assisted the research discussion, drafted the manuscript, and helped check literature and explain the proof."
+        },
+        "url": "https://www.alphaxiv.org/abs/2612.adic-geometry-collatz-survivor-trees",
+        "screening": "passed",
+        "verifiedOn": "2026-12-15",
+        "aiTrack": true
+      }
+    },
+    {
+      "id": "04",
+      "title": "Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map",
+      "publishedOn": "2026-12-14",
+      "pdf": "work/tensor-geometry-roadmap/pdfs/04-ternary-mixed-strings.pdf",
+      "abstract": "For the ternary seven-cycle map, we classify positive starting values whose first contracting step follows exactly three expanding steps. There are eight admissible classes modulo 81. Every such block decreases its starting value except the block from 4 to 5 on the known seven-cycle. Thus 5 is the sharp integer lower bound for unconditional descent among seeds admitting this itinerary. Shorter blocks ending at their first contraction always descend, and blocks with four or more expansions before that contraction always increase. The recurrence of descending blocks along arbitrary orbits remains open.",
+      "scilayer": "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent",
+      "zenodoDoi": "10.5281/zenodo.25213506",
+      "alphaXiv": {
+        "status": "published",
+        "slug": "ternary-collatz-short-block-descent",
+        "category": "Mathematics",
+        "subcategory": "Number theory",
+        "aiDisclosure": {
+          "model": "OpenAI GPT-6 family",
+          "agentHarness": "OpenAI Codex",
+          "contribution": "Assisted with deriving the exact congruence and descent arguments, formalization, and drafting the manuscript."
+        },
+        "url": "https://www.alphaxiv.org/abs/2612.ternary-collatz-short-block-descent",
+        "screening": "passed",
+        "verifiedOn": "2026-12-15",
+        "aiTrack": true
+      }
+    },
+    {
+      "id": "05",
+      "title": "Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems",
+      "publishedOn": "2026-12-14",
+      "pdf": "work/tensor-geometry-roadmap/pdfs/05-fractal-exceptions.pdf",
+      "abstract": "For a residue-affine map with branch multipliers coprime to its modulus, every depth-k itinerary determines one adic cylinder. Along a positive orbit tending to infinity the mean logarithmic branch multiplier has nonnegative lower limit. We use this necessary condition to give a general weighted cover bound for an explicit set of adic seeds containing all such ordinary starts. For shortcut Collatz and the ternary seven-cycle map, the cover bounds reduce to entropy expressions. Finite versions bound counts for positive seeds that admit no descent through a prescribed depth. The set of all-expanding ternary itineraries has exact Hausdorff dimension log 2/log 3 in the adic metric. Determining which candidate itineraries have ordinary positive seeds remains open.",
+      "scilayer": "https://sci-layer.vercel.app/articles/fractal-structure-exceptional-trajectories",
+      "zenodoDoi": "10.5281/zenodo.25213304",
+      "alphaXiv": {
+        "status": "published",
+        "slug": "fractal-structure-exceptional-trajectories",
+        "category": "Mathematics",
+        "subcategory": "Number theory",
+        "aiDisclosure": {
+          "model": "OpenAI GPT-6 family",
+          "agentHarness": "OpenAI Codex",
+          "contribution": "Assisted the research discussion, drafted the manuscript, checked references, and helped explain the proofs."
+        },
+        "url": "https://www.alphaxiv.org/abs/2612.fractal-structure-exceptional-trajectories",
+        "screening": "passed",
+        "verifiedOn": "2026-12-15",
+        "aiTrack": true
+      }
+    },
+    {
+      "id": "06",
+      "title": "A Formal Certificate Architecture for Residue-Affine Descent",
+      "publishedOn": "2026-12-14",
+      "pdf": "work/tensor-geometry-roadmap/pdfs/06-formal-certificate-architecture.pdf",
+      "abstract": "This design specifies independently checkable finite certificates for exact arithmetic descent in residue-affine dynamics. A certificate covers a stated set of positive seeds by congruence regions and assigns each region a finite itinerary that gives strict descent or target entry. Two paper proofs establish the soundness of the leaf checks and the sufficiency of checked coverage for universal entry. A worked example verifies a complete residue class of the ternary map. The Lean module layout and replay protocol are proposals from the LemmaPilot roadmap. The shared source contains no implementation or kernel check for this proposed certificate checker.",
+      "scilayer": "https://sci-layer.vercel.app/articles/formal-certificate-architecture-residue-affine-descent",
+      "zenodoDoi": "10.5281/zenodo.25213317",
+      "alphaXiv": {
+        "status": "published",
+        "slug": "formal-certificate-architecture-residue-affine-descent",
+        "category": "Mathematics",
+        "subcategory": "Number theory",
+        "aiDisclosure": {
+          "model": "OpenAI GPT-6 family",
+          "agentHarness": "OpenAI Codex",
+          "contribution": "Assisted with drafting, formulating the proposed certificate statements, and checking references."
+        },
+        "url": "https://www.alphaxiv.org/abs/2612.formal-certificate-architecture-residue-affine-descent",
+        "screening": "passed",
+        "verifiedOn": "2026-12-15",
+        "aiTrack": true
+      }
+    },
+    {
+      "id": "07",
+      "title": "Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps",
+      "publishedOn": "2026-12-14",
+      "pdf": "work/tensor-geometry-roadmap/pdfs/07-periodic-orbits.pdf",
+      "abstract": "An exact test for a periodic residue word combines an affine return equation with the congruences of every intermediate step. For a word whose return slope differs from one there is at most one positive candidate. A return of slope one either translates every starting value or fixes an entire admissible set. When admissible identity returns are absent, the number of positive fixed points of the k-fold iterate is at most m^k, with m the map modulus. This gives a disk of analytic convergence for the dynamical zeta function and a bounded-period procedure for detecting competing cycles. The ternary seven-cycle provides an explicit illustration. The statements are proved on paper, with existing Lean evidence cited for the designated seven-cycle alone.",
+      "scilayer": "https://sci-layer.vercel.app/articles/periodic-orbits-residue-affine-zeta",
+      "zenodoDoi": "10.5281/zenodo.25213328",
+      "alphaXiv": {
+        "status": "published",
+        "slug": "periodic-orbits-residue-affine-zeta",
+        "category": "Mathematics",
+        "subcategory": "Number theory",
+        "aiDisclosure": {
+          "model": "OpenAI GPT-6 family",
+          "agentHarness": "OpenAI Codex",
+          "contribution": "Assisted with drafting, algebraic exposition, and checking references."
+        },
+        "url": "https://www.alphaxiv.org/abs/2612.periodic-orbits-residue-affine-zeta",
+        "screening": "passed",
+        "verifiedOn": "2026-12-15",
+        "aiTrack": true
+      }
+    }
+  ]
+}
