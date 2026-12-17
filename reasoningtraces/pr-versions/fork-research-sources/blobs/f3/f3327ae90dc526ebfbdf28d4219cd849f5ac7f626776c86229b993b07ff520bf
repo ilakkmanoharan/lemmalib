@@ -1,0 +1,9 @@
+Lean 4.33.1. GitHub Codespaces, warnings treated as errors.
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+
+Source SHA-256:
+88ef12f8e78fb178b40168982f235399218c372c5d51e0e35d1677a64519e2dc  HilbertOctantBasin.lean
+026eac6fae43156a6d6fde7ea72ed5b2520cc9769a7e5edbe718d5aba0e66903  HilbertOctantCatalogueAudit.lean
+
+'HilbertOctant.catalogue_basin' depends on axioms: [propext, Quot.sound]
