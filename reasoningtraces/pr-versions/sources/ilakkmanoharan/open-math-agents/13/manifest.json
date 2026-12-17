@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "author": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416"
+  },
+  "repository": "ilakkmanoharan/open-math-agents",
+  "number": 13,
+  "title": "Hilbert octant research: formalize the full strict initial basin",
+  "pull_request": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+  "commit": "ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
+  "commit_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
+  "parent": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+  "git_tree": "923e94b109465878dc6359bf2b77c0a301058f0f",
+  "files": [
+    {
+      "repository_path": "research/hilbert-octant-strict-basin/AXIOMS.txt",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/AXIOMS.txt",
+      "git_blob": "4261186a725394ccfd854340600746fa983e4d2a",
+      "sha256": "f3327ae90dc526ebfbdf28d4219cd849f5ac7f626776c86229b993b07ff520bf",
+      "archived_copy": {
+        "repository": "ilakkmanoharan/lemmalib",
+        "commit": "433705084919ac05205fc59930bcc699b32e128d",
+        "path": "left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/AXIOMS.txt",
+        "url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/AXIOMS.txt",
+        "status": "existing_byte_identical_copy"
+      }
+    },
+    {
+      "repository_path": "research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+      "git_blob": "cb35b1e3f96a888379117d99c5d45d9f58433c62",
+      "sha256": "88ef12f8e78fb178b40168982f235399218c372c5d51e0e35d1677a64519e2dc",
+      "archived_copy": {
+        "repository": "ilakkmanoharan/lemmalib",
+        "commit": "433705084919ac05205fc59930bcc699b32e128d",
+        "path": "left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+        "url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+        "status": "existing_byte_identical_copy"
+      }
+    },
+    {
+      "repository_path": "research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+      "git_blob": "4c96ba35a834ccc1669d531ed8ebbd9423653b78",
+      "sha256": "026eac6fae43156a6d6fde7ea72ed5b2520cc9769a7e5edbe718d5aba0e66903",
+      "archived_copy": {
+        "repository": "ilakkmanoharan/lemmalib",
+        "commit": "433705084919ac05205fc59930bcc699b32e128d",
+        "path": "left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+        "url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+        "status": "existing_byte_identical_copy"
+      }
+    },
+    {
+      "repository_path": "research/hilbert-octant-strict-basin/README.md",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/README.md",
+      "git_blob": "c7b0c41e3b0c020a9416d0185d9987e12db41b4a",
+      "sha256": "0286ce803bcbf98f216d9ce9140b8534e0508739704c15abad8c4f3556e9dce4",
+      "archived_copy": {
+        "repository": "ilakkmanoharan/lemmalib",
+        "commit": "433705084919ac05205fc59930bcc699b32e128d",
+        "path": "left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/README.md",
+        "url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/README.md",
+        "status": "existing_byte_identical_copy"
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "origin_url": "https://github.com/ilakkmanoharan/SciLayer/blob/ce7bda42ac3a58215bc873d59582a1e3433f8ed6/content/articles/fifty-nine-fractal-cycle-entry-conjectures/Formal/Fractal59.lean",
+      "git_blob": "6cb576ca9100d24e30a1ee21e6827eaf1eb40939",
+      "archived_copy": {
+        "repository": "ilakkmanoharan/lemmalib",
+        "commit": "433705084919ac05205fc59930bcc699b32e128d",
+        "path": "research/tensor-geometry-roadmap/2026-12-15/output/fractal-59-paper/Formal/Fractal59.lean",
+        "url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/research/tensor-geometry-roadmap/2026-12-15/output/fractal-59-paper/Formal/Fractal59.lean",
+        "status": "existing_byte_identical_copy"
+      }
+    }
+  ],
+  "diff": {
+    "path": "changes.diff",
+    "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/pull/13.diff",
+    "scope": "Exact public unified diff for the single archived commit. The source file bytes already reside in LemmaLib."
+  },
+  "historical_formal_verification": {
+    "scope": "Positive initial seeds strictly below 8^18 − 15 for exact published rule 30. The universal entry conjecture remains open.",
+    "toolchain": "Lean 4.33.1",
+    "declaration": "HilbertOctant.catalogue_basin",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evidence": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/AXIOMS.txt"
+  },
+  "github_actions": {
+    "scope": "Repository checker fixture test",
+    "conclusion": "failure",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49531990198/job/152498418858"
+  }
+}

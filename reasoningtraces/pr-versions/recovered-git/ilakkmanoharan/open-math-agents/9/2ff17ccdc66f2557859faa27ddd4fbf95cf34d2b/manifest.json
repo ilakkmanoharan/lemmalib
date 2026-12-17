@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "author": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416"
+  },
+  "retrieved_at_utc": "2026-12-17T00:33:18Z",
+  "repository": "ilakkmanoharan/open-math-agents",
+  "pull_request_number": 9,
+  "pull_request": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
+  "commit": "2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+  "parent": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+  "git_subject": "Document the Hilbert octant initial basin and checked endpoint",
+  "public_commit_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+  "public_git_commit_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+  "git_tree": "9a74bda2c833f2bdf70bb26375bf905d49778602",
+  "parent_git_tree": "504ce944c02188a85a45b155731f28d261e2bdcb",
+  "trees": [
+    {
+      "path": "git/current-root-tree.json",
+      "git_tree": "9a74bda2c833f2bdf70bb26375bf905d49778602",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/9a74bda2c833f2bdf70bb26375bf905d49778602"
+    },
+    {
+      "path": "git/current-research-tree.json",
+      "git_tree": "fdebbfc3ce963006544f2856cbf695b71e673492",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/fdebbfc3ce963006544f2856cbf695b71e673492"
+    },
+    {
+      "path": "git/current-source-tree.json",
+      "git_tree": "f01730d82458230d8ddf72e56d3d8e6aefa7ec37",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/f01730d82458230d8ddf72e56d3d8e6aefa7ec37"
+    },
+    {
+      "path": "git/parent-root-tree.json",
+      "git_tree": "504ce944c02188a85a45b155731f28d261e2bdcb",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/504ce944c02188a85a45b155731f28d261e2bdcb"
+    }
+  ],
+  "parent_source_directory": "absent from the parent tree",
+  "files": [
+    {
+      "repository_path": "research/hilbert-octant-basin/AXIOMS.txt",
+      "archive_path": "files/research/hilbert-octant-basin/AXIOMS.txt",
+      "status": "added",
+      "mode": "100644",
+      "bytes": 652,
+      "git_blob": "f74db41ecc1072099e853d98ab05b92192ae28b0",
+      "prior_git_blob": null,
+      "sha256": "964fc9718894f4d90bc65df5248f2251cea0b64c271121a67c58e05e03439275",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b/research/hilbert-octant-basin/AXIOMS.txt",
+      "public_git_blob_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/f74db41ecc1072099e853d98ab05b92192ae28b0"
+    },
+    {
+      "repository_path": "research/hilbert-octant-basin/OctantBoundary.lean",
+      "archive_path": "files/research/hilbert-octant-basin/OctantBoundary.lean",
+      "status": "added",
+      "mode": "100644",
+      "bytes": 819,
+      "git_blob": "4b811ac4aea0c51b1dbc8327cf94cc1b0972a822",
+      "prior_git_blob": null,
+      "sha256": "00ab945e594b29f4388d511185ba2ba893cd35d336dd6e2c069de34b9e8ee24f",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b/research/hilbert-octant-basin/OctantBoundary.lean",
+      "public_git_blob_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/4b811ac4aea0c51b1dbc8327cf94cc1b0972a822"
+    },
+    {
+      "repository_path": "research/hilbert-octant-basin/README.md",
+      "archive_path": "files/research/hilbert-octant-basin/README.md",
+      "status": "added",
+      "mode": "100644",
+      "bytes": 4483,
+      "git_blob": "ae51f187814acfa32e2841beef22b1b36ce53d5b",
+      "prior_git_blob": null,
+      "sha256": "43f0005f80a5c4a51f83c1dca7b78d1666a7270ec4b43fcfdbd5fd9147e83980",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b/research/hilbert-octant-basin/README.md",
+      "public_git_blob_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/ae51f187814acfa32e2841beef22b1b36ce53d5b"
+    }
+  ]
+}

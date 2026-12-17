@@ -1,0 +1,36 @@
+{
+  "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+  "node_id": "C_kwDOWEqfMNoAKGYyNmFmNDMzNDEwZjlhOWUyMDVhZDEzNmRhNmRmMWM0YmFjMWNlNTM",
+  "api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/f26af433410f9a9e205ad136da6df1c4bac1ce53",
+  "public_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/f26af433410f9a9e205ad136da6df1c4bac1ce53",
+  "author": {
+    "name": "github-actions[bot]",
+    "date": "2026-12-02T20:47:20Z"
+  },
+  "committer": {
+    "name": "github-actions[bot]",
+    "date": "2026-12-02T20:47:20Z"
+  },
+  "tree": {
+    "sha": "504ce944c02188a85a45b155731f28d261e2bdcb",
+    "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/504ce944c02188a85a45b155731f28d261e2bdcb"
+  },
+  "parents": [
+    {
+      "sha": "6314595058cc99b21e19a99d67acc299c75cfaa1",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/6314595058cc99b21e19a99d67acc299c75cfaa1",
+      "html_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/6314595058cc99b21e19a99d67acc299c75cfaa1"
+    },
+    {
+      "sha": "32a2567d0f3ec530bcc965de6dcd39d2303b204f",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/32a2567d0f3ec530bcc965de6dcd39d2303b204f",
+      "html_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/32a2567d0f3ec530bcc965de6dcd39d2303b204f"
+    }
+  ],
+  "message": "[batch] 7 files from @jacklarmer (#174007)\n\nstatements/mo-346267.lean\nstatements/mo-429864.lean\nstatements/mo-509133.lean\nstatements/mo-88119.lean\nproofs/mo-429864.lean\nproofs/mo-509133.lean\nproofs/mo-88119.lean",
+  "signature": {
+    "github_verified": false,
+    "github_reason": "unsigned"
+  },
+  "scope": "Selected provenance fields from the public Git commit API. Git author and committer email addresses and raw signature payload are omitted from these display metadata."
+}

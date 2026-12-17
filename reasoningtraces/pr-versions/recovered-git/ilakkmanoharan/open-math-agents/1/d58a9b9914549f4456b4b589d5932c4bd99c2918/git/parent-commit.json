@@ -1,0 +1,31 @@
+{
+  "sha": "aa0e8fbe7753c9af50c61a4d39e8f4125feea18a",
+  "node_id": "C_kwDOWEqfMNoAKGFhMGU4ZmJlNzc1M2M5YWY1MGM2MWE0ZDM5ZThmNDEyNWZlZWExOGE",
+  "api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/aa0e8fbe7753c9af50c61a4d39e8f4125feea18a",
+  "public_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/aa0e8fbe7753c9af50c61a4d39e8f4125feea18a",
+  "author": {
+    "name": "ilakkmanoharan",
+    "date": "2026-12-05T14:59:15Z"
+  },
+  "committer": {
+    "name": "ilakkmanoharan",
+    "date": "2026-12-05T14:59:15Z"
+  },
+  "tree": {
+    "sha": "833b19e32882b37a5c32a8c6978e5f7dd0c676dc",
+    "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/833b19e32882b37a5c32a8c6978e5f7dd0c676dc"
+  },
+  "parents": [
+    {
+      "sha": "4be3dea6f32539f974dfc645c8d0914ba9bdd2ad",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/4be3dea6f32539f974dfc645c8d0914ba9bdd2ad",
+      "html_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/4be3dea6f32539f974dfc645c8d0914ba9bdd2ad"
+    }
+  ],
+  "message": "Prove exponential pigeonhole lower bounds for RUP propagation",
+  "signature": {
+    "github_verified": false,
+    "github_reason": "unsigned"
+  },
+  "scope": "Selected provenance fields from the public Git commit API. Git author and committer email addresses and raw signature payload are omitted from these display metadata."
+}

@@ -1,0 +1,22 @@
+{
+  "upstreamPrNumber": 17643,
+  "revisionSha": "bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+  "parentSha": "30b6004f0d5180be33a79431ccef161239c28852",
+  "source": "https://github.com/cslib-community/cslib-frontier/commit/bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+  "completeGitPatchUrl": "https://github.com/cslib-community/cslib-frontier/commit/bd2e0277519c9d717177fe9656b4bdf2d26b798b.patch",
+  "format": "Per-file unified hunks returned by the public GitHub commit API",
+  "files": [
+    {
+      "path": "CslibFrontierResults.lean",
+      "unifiedHunk": "@@ -181,6 +181,7 @@ import CslibFrontierResults.Entries.UniversalRelation\n import CslibFrontierResults.Entries.YaoNextBit\n import CslibFrontierResults.Entries.BodeFano\n import CslibFrontierResults.Entries.ChvatalRank\n+import CslibFrontierResults.Entries.SelectorCache\n import CslibFrontierResults.Entries.BerkowitzDeterminant\n import CslibFrontierResults.Entries.MajorityApproximation\n import CslibFrontierResults.Entries.StateComplexityUnary"
+    },
+    {
+      "path": "CslibFrontierResults/Entries/SelectorCache.lean",
+      "unifiedHunk": "@@ -0,0 +1,32 @@\n+/-\n+Copyright (c) 2026 Ilakkuvaselvi Manoharan. All rights reserved.\n+Released under Apache 2.0 license as described in the file LICENSE.\n+Authors: Ilakkuvaselvi Manoharan\n+-/\n+\n+module\n+-- upstream: local-only (result registry collection)\n+import CslibFrontierResults.Registry\n+import CslibFrontier.Logics.Propositional.CNF.SelectorCache\n+\n+/-!\n+# Collected results: cache cardinality for exhaustive selector branching\n+-/\n+\n+register_result \"exhaustive-selector-cache-cardinality\" where\n+  title := \"Exponential cache cardinality for exhaustive selector branching under occurrence renaming\"\n+  topic := \"SAT and exponential algorithms\"\n+  sources := [\n+    { paper := Manoharan2026SatRenamingCache, theorem := \"SatRenamingCache.exponentialRenamedKeys\",\n+      locator := \"SatRenamingCache.lean at a4b6be7d065ab797dac7c3460eab0f260081fbc7, \\\n+        lines 561–583 (occurrence renaming at lines 337–342 and cache premises at lines 552–559)\" }\n+  ]\n+  theorems := [Cslib.Logic.PL.CNF.SelectorCache.card_ge_two_pow]\n+  review := .recorded\n+  scope := \"For every n, the cache on the anchored selector CNF family has at least 2^n distinct \\\n+    keys if it contains the root key and both child keys for some unassigned selector at every \\\n+    cached unfinished state. That selector can depend on the state. Equal keys on complete \\\n+    residuals must imply a permutation of flattened signed literal occurrences under an \\\n+    injective variable relabeling. The source assumes collision soundness on all formulas and \\\n+    bounds a list's length. Frontier uses complete-residual soundness and counts a finite set \\\n+    of keys directly.\""
+    },
+    {
+      "path": "references.bib",
+      "unifiedHunk": "@@ -22823,6 +22823,14 @@ @article{Manin1956\n   url     = {https://www.mathnet.ru/eng/im3844}\n }\n \n+@misc{Manoharan2026SatRenamingCache,\n+  author = {Manoharan, Ilakkuvaselvi},\n+  title = {Cache cardinality for exhaustive selector branching under signed-literal occurrence renaming},\n+  year = {2026},\n+  note = {Lean formalization in {LemmaPilot-evidence}, revision a4b6be7d065ab797dac7c3460eab0f260081fbc7},\n+  url = {https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/a4b6be7d065ab797dac7c3460eab0f260081fbc7/research/pnp-resolution-replay/SatRenamingCache.lean#L552-L583}\n+}\n+\n @inproceedings{ManurangsiRaghavendra2017,\n   author    = {Manurangsi, Pasin and Raghavendra, Prasad},\n   title     = {A Birthday Repetition Theorem and Complexity of Approximating Dense {CSPs}},"
+    }
+  ]
+}

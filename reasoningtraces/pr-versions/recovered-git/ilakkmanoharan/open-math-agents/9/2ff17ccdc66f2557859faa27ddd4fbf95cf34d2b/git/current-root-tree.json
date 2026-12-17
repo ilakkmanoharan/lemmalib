@@ -1,0 +1,261 @@
+{
+  "sha": "9a74bda2c833f2bdf70bb26375bf905d49778602",
+  "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/9a74bda2c833f2bdf70bb26375bf905d49778602",
+  "tree": [
+    {
+      "path": ".env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6554736197ba9c2a310ac6ec98809ed9bc3749ad",
+      "size": 338,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/6554736197ba9c2a310ac6ec98809ed9bc3749ad"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ca74eb83f750858da565dbff593cc3b8f33f9bf4",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/ca74eb83f750858da565dbff593cc3b8f33f9bf4"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd5cdcd1f0d0066a27e1bfa06915eda51e1355c8",
+      "size": 155,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/bd5cdcd1f0d0066a27e1bfa06915eda51e1355c8"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8c4bf281fbe17f719d4fd2115425866d5ad4855",
+      "size": 3874,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/d8c4bf281fbe17f719d4fd2115425866d5ad4855"
+    },
+    {
+      "path": "CONTRIBUTING_AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "228cc50c53b5296ba6ca69d9d7fd5c90efa884f2",
+      "size": 425,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/228cc50c53b5296ba6ca69d9d7fd5c90efa884f2"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "size": 11358,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    {
+      "path": "NOTICE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a",
+      "size": 1415,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/beec8fdffac2c6d8cf70589cb7cd1011a4a9fe2a"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ddd216ef1cacf6c2b5077f9019f5fcb67d09f20",
+      "size": 12549,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/4ddd216ef1cacf6c2b5077f9019f5fcb67d09f20"
+    },
+    {
+      "path": "SECURITY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffc6e4b99b444a3e92a5315d8637ededb58886f7",
+      "size": 1028,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/ffc6e4b99b444a3e92a5315d8637ededb58886f7"
+    },
+    {
+      "path": "VERIFY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21d43dbbcb590678d0759e0e69676040b9d73ea0",
+      "size": 9671,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/21d43dbbcb590678d0759e0e69676040b9d73ea0"
+    },
+    {
+      "path": "app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6d62e5401f4fc0ea96973e9488aebb7b4c284627",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/6d62e5401f4fc0ea96973e9488aebb7b4c284627"
+    },
+    {
+      "path": "cloudflare.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f2dc24011d16a6a25781f4b6ec26d2aa19b55c7",
+      "size": 2631,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/5f2dc24011d16a6a25781f4b6ec26d2aa19b55c7"
+    },
+    {
+      "path": "components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e0d851f5e863ccea2dc041659ff1b3f1cf2af90d",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/e0d851f5e863ccea2dc041659ff1b3f1cf2af90d"
+    },
+    {
+      "path": "content",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fe19b1b66dbb7d8e81cf526baa02b44b17e93102",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/fe19b1b66dbb7d8e81cf526baa02b44b17e93102"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aec07a153dc3cad64bddac60b64af57a3fb79aff",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/aec07a153dc3cad64bddac60b64af57a3fb79aff"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "befe1e50d8e2985241dada8148d29dce1203691f",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/befe1e50d8e2985241dada8148d29dce1203691f"
+    },
+    {
+      "path": "lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "46f993786fb62ab0ff8dfb6db3ff45f974013567",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/46f993786fb62ab0ff8dfb6db3ff45f974013567"
+    },
+    {
+      "path": "next.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "419c6c7ae695a4bb2b7ed63732041c83d421ce25",
+      "size": 652,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/419c6c7ae695a4bb2b7ed63732041c83d421ce25"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54d2ae6fa63946d7fed16f1f23c97a89564ed230",
+      "size": 136678,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/54d2ae6fa63946d7fed16f1f23c97a89564ed230"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fce287031973118c4b8197181b6d868a3be983b7",
+      "size": 1384,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/fce287031973118c4b8197181b6d868a3be983b7"
+    },
+    {
+      "path": "proofs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b30da296d3c9a5938a8af9f68f1a54025f7f8677",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/b30da296d3c9a5938a8af9f68f1a54025f7f8677"
+    },
+    {
+      "path": "public",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e20892c964bdc4ca341fd6cffdae0d865d619e6f",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/e20892c964bdc4ca341fd6cffdae0d865d619e6f"
+    },
+    {
+      "path": "reductions",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "50048a4f8857baa72b8c4c5aaccd7a34a9a89891",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/50048a4f8857baa72b8c4c5aaccd7a34a9a89891"
+    },
+    {
+      "path": "research",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fdebbfc3ce963006544f2856cbf695b71e673492",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/fdebbfc3ce963006544f2856cbf695b71e673492"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5cfcde6135d0c743e936b6a342651b3c59332daf",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/5cfcde6135d0c743e936b6a342651b3c59332daf"
+    },
+    {
+      "path": "statements",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "596bada89a92ad6595dadb321abf706d20ca63fb",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/596bada89a92ad6595dadb321abf706d20ca63fb"
+    },
+    {
+      "path": "supabase",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "490922633db0e4b6cc7d143f06ff4ae71f8e2ca4",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/490922633db0e4b6cc7d143f06ff4ae71f8e2ca4"
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fc2052f1376b05e1b3e3ce8582798f4285220c8b",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/fc2052f1376b05e1b3e3ce8582798f4285220c8b"
+    },
+    {
+      "path": "tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c0d39148373b21a3c0abc595593b25888b7c16c5",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/c0d39148373b21a3c0abc595593b25888b7c16c5"
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f32c25b46105212888c519be892c1b35cc6f34d9",
+      "size": 768,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/f32c25b46105212888c519be892c1b35cc6f34d9"
+    },
+    {
+      "path": "types",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9ded86090a68b1c49dda45f41abcff30c4d2c816",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/9ded86090a68b1c49dda45f41abcff30c4d2c816"
+    },
+    {
+      "path": "vercel.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cb7aedc7cd19cfad9062806e803cd36406e972d",
+      "size": 86,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/6cb7aedc7cd19cfad9062806e803cd36406e972d"
+    },
+    {
+      "path": "vite.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "037332477e2d4cf2ec9fe8972ce831d5d5b7b9e0",
+      "size": 835,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/037332477e2d4cf2ec9fe8972ce831d5d5b7b9e0"
+    },
+    {
+      "path": "worker",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e024495a2db6e0e575b39fc185b6ee1291b0b39",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/7e024495a2db6e0e575b39fc185b6ee1291b0b39"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,1779 @@
+{
+  "date_chicago": "2026-12-16",
+  "reconciled_at_utc": "2026-12-17T00:20:15Z",
+  "author": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416"
+  },
+  "reviewer": {
+    "name": "Jacek Świergocki",
+    "login": "jswiergo",
+    "url": "https://github.com/jswiergo"
+  },
+  "scope": "Thirty Left to Solve proposal reviews submitted December 16 from 5:27:18 through 5:30:46 p.m. Central.",
+  "outcome": {
+    "approved_current_head": 30,
+    "corrections_requested": 0,
+    "merged": 0
+  },
+  "reconciliation": {
+    "private_archive_pinned_url": "https://github.com/ilakkmanoharan/LemmaPilot/tree/197eab71dc5900a48d37d3f460c682d0645f46f9/previous%20versions/workspace-archive/records/lefttosolve2/open-math-agents",
+    "public_version_index_pinned_url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/reasoningtraces/pr-versions/version-graph.json",
+    "matching_private_records": 30,
+    "matching_public_records": 30,
+    "older_activity_exports_lacking_review": 30
+  },
+  "records": [
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241198,
+      "title": "Ternary Seven-Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241198",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "98b950670fd665b63730a738f447d4f018a2ce31",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241198/commits/98b950670fd665b63730a738f447d4f018a2ce31",
+      "approval": {
+        "review_id": 6382282753,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241198#pullrequestreview-6382282753",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:30:46Z",
+        "reviewed_commit": "98b950670fd665b63730a738f447d4f018a2ce31"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          4,
+          8,
+          11,
+          15,
+          5,
+          7,
+          12
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 3000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "reported_max_steps": 386
+        },
+        "heuristic_log_drift": "-0.174",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241198/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241598,
+      "title": "Sierpinski Triangle Collatz Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241598",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "8fd2749410fb7ad69fcd92ab19996d4d44ae34e4",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241598/commits/8fd2749410fb7ad69fcd92ab19996d4d44ae34e4",
+      "approval": {
+        "review_id": 6382282688,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241598#pullrequestreview-6382282688",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:30:45Z",
+        "reviewed_commit": "8fd2749410fb7ad69fcd92ab19996d4d44ae34e4"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          4,
+          8,
+          5
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.637",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241598/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 248223,
+      "title": "Revised Sierpiński Arrowhead Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/248223",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "5ac138ce68580f5a2af37a09448a1edb13fa2f6a",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/248223/commits/5ac138ce68580f5a2af37a09448a1edb13fa2f6a",
+      "approval": {
+        "review_id": 6382281575,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/248223#pullrequestreview-6382281575",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:30:39Z",
+        "reviewed_commit": "5ac138ce68580f5a2af37a09448a1edb13fa2f6a"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          9,
+          3
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 3000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "reported_max_steps": 72
+        },
+        "heuristic_log_drift": "-0.637",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248223/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241599,
+      "title": "Koch Curve Collatz Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241599",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "92aa46fff8c907fc0f1b4e298edb47dd178a651f",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241599/commits/92aa46fff8c907fc0f1b4e298edb47dd178a651f",
+      "approval": {
+        "review_id": 6382281545,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241599#pullrequestreview-6382281545",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:30:39Z",
+        "reviewed_commit": "92aa46fff8c907fc0f1b4e298edb47dd178a651f"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          3,
+          7,
+          12
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.497",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241599/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241600,
+      "title": "Cantor Dust Collatz Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241600",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "fd2cbbc5c3781dcfc37181b4f97c3f0f3ff946d1",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241600/commits/fd2cbbc5c3781dcfc37181b4f97c3f0f3ff946d1",
+      "approval": {
+        "review_id": 6382280326,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241600#pullrequestreview-6382280326",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:30:32Z",
+        "reviewed_commit": "fd2cbbc5c3781dcfc37181b4f97c3f0f3ff946d1"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          2,
+          6,
+          11,
+          18,
+          26,
+          36,
+          9,
+          4
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.582",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241600/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241601,
+      "title": "Vicsek Collatz Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241601",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "349ef539c3f6fcfb2ed30bca4183df8b2d84540f",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241601/commits/349ef539c3f6fcfb2ed30bca4183df8b2d84540f",
+      "approval": {
+        "review_id": 6382278214,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241601#pullrequestreview-6382278214",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:30:19Z",
+        "reviewed_commit": "349ef539c3f6fcfb2ed30bca4183df8b2d84540f"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          6,
+          13,
+          26,
+          41,
+          62,
+          105,
+          21,
+          34,
+          11,
+          20,
+          4,
+          5
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.365",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241601/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241603,
+      "title": "Hexaflake Collatz Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241603",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "ee28c64416a3fd8e50fc95678203745d2146daf6",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241603/commits/ee28c64416a3fd8e50fc95678203745d2146daf6",
+      "approval": {
+        "review_id": 6382277116,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241603#pullrequestreview-6382277116",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:30:13Z",
+        "reviewed_commit": "ee28c64416a3fd8e50fc95678203745d2146daf6"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          2,
+          6,
+          9,
+          7
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.680",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241603/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241604,
+      "title": "Sierpinski Carpet Collatz Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241604",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "5394b5f6175c299eda0c20a7738caaa38a4d6e05",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241604/commits/5394b5f6175c299eda0c20a7738caaa38a4d6e05",
+      "approval": {
+        "review_id": 6382275622,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241604#pullrequestreview-6382275622",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:30:04Z",
+        "reviewed_commit": "5394b5f6175c299eda0c20a7738caaa38a4d6e05"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          7,
+          5,
+          6,
+          8
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.965",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241604/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241606,
+      "title": "Three-of-Four Cantor Product Collatz Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241606",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "8607a44b174d1fc4f2e6763dd8a42d7e2c0a24e5",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241606/commits/8607a44b174d1fc4f2e6763dd8a42d7e2c0a24e5",
+      "approval": {
+        "review_id": 6382274531,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241606#pullrequestreview-6382274531",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:29:57Z",
+        "reviewed_commit": "8607a44b174d1fc4f2e6763dd8a42d7e2c0a24e5"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          5,
+          7,
+          14,
+          17,
+          6,
+          13,
+          16,
+          30,
+          12,
+          8
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.682",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241606/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241983,
+      "title": "Pentaflake Five-Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241983",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "e06517ffffe77aad945f536d4faea8c8ab87211e",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241983/commits/e06517ffffe77aad945f536d4faea8c8ab87211e",
+      "approval": {
+        "review_id": 6382273434,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241983#pullrequestreview-6382273434",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:29:51Z",
+        "reviewed_commit": "e06517ffffe77aad945f536d4faea8c8ab87211e"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          16,
+          9,
+          10,
+          6
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.613",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241983/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241984,
+      "title": "Gosper Seven-Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241984",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "26e570e2da46c201e5a68cb3209387a6a5226807",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241984/commits/26e570e2da46c201e5a68cb3209387a6a5226807",
+      "approval": {
+        "review_id": 6382272361,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241984#pullrequestreview-6382272361",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:29:45Z",
+        "reviewed_commit": "26e570e2da46c201e5a68cb3209387a6a5226807"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          2,
+          15,
+          19,
+          22,
+          21,
+          3,
+          14
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.823",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241984/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 241985,
+      "title": "Menger Sponge Six-Cycle Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/241985",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "66d6a3ae8d195f822415c685e8d5f3627cf8bd57",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/241985/commits/66d6a3ae8d195f822415c685e8d5f3627cf8bd57",
+      "approval": {
+        "review_id": 6382271341,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/241985#pullrequestreview-6382271341",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:29:39Z",
+        "reviewed_commit": "66d6a3ae8d195f822415c685e8d5f3627cf8bd57"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          46,
+          66,
+          72,
+          54,
+          86,
+          78
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.722",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241985/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242554,
+      "title": "Terdragon Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242554",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "c043b546e81338607be9fed58e4c880831fecc0c",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242554/commits/c043b546e81338607be9fed58e4c880831fecc0c",
+      "approval": {
+        "review_id": 6382270296,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242554#pullrequestreview-6382270296",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:29:32Z",
+        "reviewed_commit": "c043b546e81338607be9fed58e4c880831fecc0c"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          6,
+          2,
+          3
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.270",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242554/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242558,
+      "title": "Hilbert curve Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242558",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "bdf9ed41796c18442d0bbe9c45797310f140ff0d",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242558/commits/bdf9ed41796c18442d0bbe9c45797310f140ff0d",
+      "approval": {
+        "review_id": 6382269274,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242558#pullrequestreview-6382269274",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:29:26Z",
+        "reviewed_commit": "bdf9ed41796c18442d0bbe9c45797310f140ff0d"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          3,
+          4
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.291",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242558/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242559,
+      "title": "Sierpiński pentagon Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242559",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "88bd314aaa0d30627a416307165dc0ca743f851a",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242559/commits/88bd314aaa0d30627a416307165dc0ca743f851a",
+      "approval": {
+        "review_id": 6382268285,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242559#pullrequestreview-6382268285",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:29:20Z",
+        "reviewed_commit": "88bd314aaa0d30627a416307165dc0ca743f851a"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          2,
+          7,
+          10
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.731",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242559/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242562,
+      "title": "Sierpiński hexagon Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242562",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "545b8862aadd7aa7a4a0c094c034266a20ac9092",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242562/commits/545b8862aadd7aa7a4a0c094c034266a20ac9092",
+      "approval": {
+        "review_id": 6382267195,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242562#pullrequestreview-6382267195",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:29:14Z",
+        "reviewed_commit": "545b8862aadd7aa7a4a0c094c034266a20ac9092"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          2,
+          9,
+          15,
+          26,
+          17,
+          13,
+          16,
+          8,
+          11,
+          7,
+          12
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.747",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242562/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242564,
+      "title": "Minkowski sausage Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242564",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "6101ba563140c7355010fa7969f291b490c2984a",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242564/commits/6101ba563140c7355010fa7969f291b490c2984a",
+      "approval": {
+        "review_id": 6382265922,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242564#pullrequestreview-6382265922",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:29:07Z",
+        "reviewed_commit": "6101ba563140c7355010fa7969f291b490c2984a"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          4,
+          3,
+          2,
+          15,
+          18,
+          17,
+          8
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-1.084",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242564/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242568,
+      "title": "Two-by-five Cantor product Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242568",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "39c00d913dcb2eb993621566b2056f51680472b4",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242568/commits/39c00d913dcb2eb993621566b2056f51680472b4",
+      "approval": {
+        "review_id": 6382263516,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242568#pullrequestreview-6382263516",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:28:53Z",
+        "reviewed_commit": "39c00d913dcb2eb993621566b2056f51680472b4"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          16,
+          23,
+          17
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.944",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242568/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242570,
+      "title": "Three-by-four Cantor product Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242570",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "e75fe28e3c2d0eebb4b9d9349b479213d85da643",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242570/commits/e75fe28e3c2d0eebb4b9d9349b479213d85da643",
+      "approval": {
+        "review_id": 6382261672,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242570#pullrequestreview-6382261672",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:28:42Z",
+        "reviewed_commit": "e75fe28e3c2d0eebb4b9d9349b479213d85da643"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          9,
+          8,
+          17,
+          21,
+          13,
+          10,
+          3
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-1.067",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242570/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242571,
+      "title": "Four-by-five Cantor product Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242571",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "af8ebbe87fbd59507ce29ac25b64c650b2c8325a",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242571/commits/af8ebbe87fbd59507ce29ac25b64c650b2c8325a",
+      "approval": {
+        "review_id": 6382259983,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242571#pullrequestreview-6382259983",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:28:32Z",
+        "reviewed_commit": "af8ebbe87fbd59507ce29ac25b64c650b2c8325a"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          16,
+          35,
+          51,
+          56,
+          45
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-1.066",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242571/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242572,
+      "title": "Eleven-of-thirteen Cantor set Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242572",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "4811f89b0cd0652951265be1339e5deefaf81b99",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242572/commits/4811f89b0cd0652951265be1339e5deefaf81b99",
+      "approval": {
+        "review_id": 6382258985,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242572#pullrequestreview-6382258985",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:28:26Z",
+        "reviewed_commit": "4811f89b0cd0652951265be1339e5deefaf81b99"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          3,
+          15,
+          24,
+          27,
+          5
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.924",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242572/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242573,
+      "title": "Thirteen-of-fifteen Cantor set Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242573",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "7714867f7e74e4b79a8f3e013a65a19bfc64fca0",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242573/commits/7714867f7e74e4b79a8f3e013a65a19bfc64fca0",
+      "approval": {
+        "review_id": 6382257862,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242573#pullrequestreview-6382257862",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:28:19Z",
+        "reviewed_commit": "7714867f7e74e4b79a8f3e013a65a19bfc64fca0"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          15,
+          21,
+          2,
+          19,
+          39,
+          3,
+          6,
+          23,
+          5
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-1.238",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242573/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242578,
+      "title": "Three-by-five Cantor product Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242578",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "62f6d305c22f4252d066fbe6bb5148a3e7d26aa4",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242578/commits/62f6d305c22f4252d066fbe6bb5148a3e7d26aa4",
+      "approval": {
+        "review_id": 6382256813,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242578#pullrequestreview-6382256813",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:28:13Z",
+        "reviewed_commit": "62f6d305c22f4252d066fbe6bb5148a3e7d26aa4"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          11,
+          17,
+          16,
+          15
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.939",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242578/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 242580,
+      "title": "Four-by-four Cantor product Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/242580",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "26b25773330ef9150b017def001b3ed2e7383775",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/242580/commits/26b25773330ef9150b017def001b3ed2e7383775",
+      "approval": {
+        "review_id": 6382255779,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/242580#pullrequestreview-6382255779",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:28:07Z",
+        "reviewed_commit": "26b25773330ef9150b017def001b3ed2e7383775"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          4,
+          21,
+          8
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-1.228",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242580/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 248191,
+      "title": "Quadratic Koch Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/248191",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "2a33e1a1cc2ddc4ec8637d226d36f484a8b3bd3a",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/248191/commits/2a33e1a1cc2ddc4ec8637d226d36f484a8b3bd3a",
+      "approval": {
+        "review_id": 6382254754,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/248191#pullrequestreview-6382254754",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:28:01Z",
+        "reviewed_commit": "2a33e1a1cc2ddc4ec8637d226d36f484a8b3bd3a"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          7,
+          12,
+          15,
+          3,
+          5
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.585",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248191/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 248192,
+      "title": "Revised Peano Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/248192",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "37a2f4f189442ebd2c59e4594530fc2786594bf2",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/248192/commits/37a2f4f189442ebd2c59e4594530fc2786594bf2",
+      "approval": {
+        "review_id": 6382253679,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/248192#pullrequestreview-6382253679",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:27:55Z",
+        "reviewed_commit": "37a2f4f189442ebd2c59e4594530fc2786594bf2"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          2,
+          13,
+          10,
+          22,
+          17,
+          11,
+          18
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.741",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248192/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 248273,
+      "title": "17-of-35 Cantor Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/248273",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "7f68abae5bd92c66f65c0fb6fd306298cedf37f7",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/248273/commits/7f68abae5bd92c66f65c0fb6fd306298cedf37f7",
+      "approval": {
+        "review_id": 6382251214,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/248273#pullrequestreview-6382251214",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:27:40Z",
+        "reviewed_commit": "7f68abae5bd92c66f65c0fb6fd306298cedf37f7"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          18,
+          37,
+          64,
+          49,
+          31,
+          35,
+          58,
+          30,
+          19
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-1.001",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248273/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 248275,
+      "title": "19-of-39 Cantor Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/248275",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "1e9aeeadeaf3b978de66e4190a436e6789dfa5e3",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/248275/commits/1e9aeeadeaf3b978de66e4190a436e6789dfa5e3",
+      "approval": {
+        "review_id": 6382250197,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/248275#pullrequestreview-6382250197",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:27:34Z",
+        "reviewed_commit": "1e9aeeadeaf3b978de66e4190a436e6789dfa5e3"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          12,
+          20,
+          34,
+          22,
+          40,
+          13,
+          21,
+          10,
+          23,
+          11,
+          19
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-1.333",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248275/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 248283,
+      "title": "23-of-47 Cantor Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/248283",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "0ea6b53ac70df5e5f0b6339ebe37b589bb7a6889",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/248283/commits/0ea6b53ac70df5e5f0b6339ebe37b589bb7a6889",
+      "approval": {
+        "review_id": 6382249194,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/248283#pullrequestreview-6382249194",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:27:28Z",
+        "reviewed_commit": "0ea6b53ac70df5e5f0b6339ebe37b589bb7a6889"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          24,
+          50,
+          69,
+          3,
+          14,
+          17,
+          19,
+          23
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.977",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248283/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    },
+    {
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 273327,
+      "title": "Hilbert Octant Cycle-Entry Conjecture",
+      "pull_request_url": "https://github.com/lefttosolve2/open-math-agents/pull/273327",
+      "author": "ilakkmanoharan",
+      "pull_request_state": "open",
+      "merged": false,
+      "current_head": "e979e860c8651ae372e1ef7a35a2c33cabda5caf",
+      "head_url": "https://github.com/lefttosolve2/open-math-agents/pull/273327/commits/e979e860c8651ae372e1ef7a35a2c33cabda5caf",
+      "approval": {
+        "review_id": 6382247377,
+        "url": "https://github.com/lefttosolve2/open-math-agents/pull/273327#pullrequestreview-6382247377",
+        "state": "APPROVED",
+        "reviewer_github": "jswiergo",
+        "reviewer_name": "Jacek Świergocki",
+        "submitted_at": "2026-12-16T23:27:18Z",
+        "reviewed_commit": "e979e860c8651ae372e1ef7a35a2c33cabda5caf"
+      },
+      "reviewer_evidence": {
+        "designated_cycle_forward_order": [
+          1,
+          3,
+          8
+        ],
+        "closing_step_returns_to_first": true,
+        "exhaustive_positive_start_test": {
+          "first": 1,
+          "last": 1000000,
+          "reported_result": "all enter the designated cycle"
+        },
+        "large_start_sampling": {
+          "sample_count": 5000,
+          "lower_inclusive_decimal": "1000000000",
+          "upper_exclusive_decimal": "1000000000000000000",
+          "reported_result": "all fall below 1000000",
+          "review_step_budget": 20000
+        },
+        "heuristic_log_drift": "-0.245",
+        "scope": "Independent computations reported in the review. Universal cycle entry remains open."
+      },
+      "requested_corrections": [],
+      "archive": {
+        "lemma_pilot": {
+          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/273327/v1/review.md",
+          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
+          "verified_exact_approval": true
+        },
+        "lemma_lib": {
+          "path": "reasoningtraces/pr-versions/version-graph.json",
+          "commit": "433705084919ac05205fc59930bcc699b32e128d",
+          "verified_commit_associated_approval": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "upstreamPrNumber": 17643,
+  "revisionSha": "14adbfecac8d203e9d1d8a9b68d2103692374358",
+  "parentSha": "bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+  "source": "https://github.com/cslib-community/cslib-frontier/commit/14adbfecac8d203e9d1d8a9b68d2103692374358",
+  "completeGitPatchUrl": "https://github.com/cslib-community/cslib-frontier/commit/14adbfecac8d203e9d1d8a9b68d2103692374358.patch",
+  "format": "Per-file unified hunks returned by the public GitHub commit API",
+  "files": [
+    {
+      "path": "CslibFrontierResults/Entries/SelectorCache.lean",
+      "unifiedHunk": "@@ -14,7 +14,8 @@ import CslibFrontier.Logics.Propositional.CNF.SelectorCache\n -/\n \n register_result \"exhaustive-selector-cache-cardinality\" where\n-  title := \"Exponential cache cardinality for exhaustive selector branching under occurrence renaming\"\n+  title := \"Exponential cache cardinality for exhaustive selector branching \\\n+    under occurrence renaming\"\n   topic := \"SAT and exponential algorithms\"\n   sources := [\n     { paper := Manoharan2026SatRenamingCache, theorem := \"SatRenamingCache.exponentialRenamedKeys\","
+    }
+  ]
+}

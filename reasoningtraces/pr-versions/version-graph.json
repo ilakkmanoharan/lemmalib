@@ -2,12 +2,731 @@
   "schemaVersion": 1,
   "asOf": "2026-12-16",
   "summary": {
-    "pullRequests": 165,
-    "revisions": 243,
-    "withEarlierHistory": 33,
+    "pullRequests": 179,
+    "revisions": 264,
+    "withEarlierHistory": 36,
     "unavailableSources": 0
   },
   "pullRequests": [
+    {
+      "id": "ilakkmanoharan/mathlib4#10",
+      "repository": "ilakkmanoharan/mathlib4",
+      "number": 10,
+      "venue": "ilakkmanoharan/mathlib4",
+      "title": "Review initial congruence from orbit residues in the Mathlib fork",
+      "url": "https://github.com/ilakkmanoharan/mathlib4/pull/10",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:27:54+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "2714a908b34805f0b3e9acee325564d5e12fafc4",
+          "number": 1,
+          "sha": "2714a908b34805f0b3e9acee325564d5e12fafc4",
+          "disposition": "current",
+          "observedAt": "2026-12-14T22:58:14+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/mathlib4/commit/2714a908b34805f0b3e9acee325564d5e12fafc4",
+          "parents": [
+            {
+              "sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415853479",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415853479"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/mathlib4#9",
+      "repository": "ilakkmanoharan/mathlib4",
+      "number": 9,
+      "venue": "ilakkmanoharan/mathlib4",
+      "title": "Review periodic entry from infinitely many finite-set visits",
+      "url": "https://github.com/ilakkmanoharan/mathlib4/pull/9",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:27:05+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5",
+          "number": 1,
+          "sha": "1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5",
+          "disposition": "current",
+          "observedAt": "2026-12-14T22:44:15+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/mathlib4/commit/1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5",
+          "parents": [
+            {
+              "sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49412836520",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49412836520"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/mathlib4#8",
+      "repository": "ilakkmanoharan/mathlib4",
+      "number": 8,
+      "venue": "ilakkmanoharan/mathlib4",
+      "title": "Review geometric-sum expansion of a constant affine recurrence",
+      "url": "https://github.com/ilakkmanoharan/mathlib4/pull/8",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:27:00+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "a8cafc69b1ff294dc83b140695ab9c38fea02f7b",
+          "number": 1,
+          "sha": "a8cafc69b1ff294dc83b140695ab9c38fea02f7b",
+          "disposition": "current",
+          "observedAt": "2026-12-14T22:41:15+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/mathlib4/commit/a8cafc69b1ff294dc83b140695ab9c38fea02f7b",
+          "parents": [
+            {
+              "sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49412827250",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49412827250"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/mathlib4#7",
+      "repository": "ilakkmanoharan/mathlib4",
+      "number": 7,
+      "venue": "ilakkmanoharan/mathlib4",
+      "title": "Review the ordered-ring endpoint bound for geometric sums",
+      "url": "https://github.com/ilakkmanoharan/mathlib4/pull/7",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:26:57+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "6b8840731b8a7dca26b368b49e193dbcc4060616",
+          "number": 1,
+          "sha": "6b8840731b8a7dca26b368b49e193dbcc4060616",
+          "disposition": "current",
+          "observedAt": "2026-12-14T23:12:27+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/mathlib4/commit/6b8840731b8a7dca26b368b49e193dbcc4060616",
+          "parents": [
+            {
+              "sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446288003",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446288003"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/mathlib4#6",
+      "repository": "ilakkmanoharan/mathlib4",
+      "number": 6,
+      "venue": "ilakkmanoharan/mathlib4",
+      "title": "Review iteration at a Birkhoff sum of variable step lengths",
+      "url": "https://github.com/ilakkmanoharan/mathlib4/pull/6",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:26:52+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "9d84104eaaaf287f171512852799acd668552067",
+          "number": 1,
+          "sha": "9d84104eaaaf287f171512852799acd668552067",
+          "disposition": "current",
+          "observedAt": "2026-12-14T22:57:45+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/mathlib4/commit/9d84104eaaaf287f171512852799acd668552067",
+          "parents": [
+            {
+              "sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415837420",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415837420"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/mathlib4#5",
+      "repository": "ilakkmanoharan/mathlib4",
+      "number": 5,
+      "venue": "ilakkmanoharan/mathlib4",
+      "title": "Review when delaying the start preserves the first hitting time",
+      "url": "https://github.com/ilakkmanoharan/mathlib4/pull/5",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:26:44+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "f588388f1d03eb371cd68cc64d937679c8a8818a",
+          "number": 1,
+          "sha": "f588388f1d03eb371cd68cc64d937679c8a8818a",
+          "disposition": "current",
+          "observedAt": "2026-12-14T22:57:53+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/mathlib4/commit/f588388f1d03eb371cd68cc64d937679c8a8818a",
+          "parents": [
+            {
+              "sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415843142",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49415843142"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/mathlib4#4",
+      "repository": "ilakkmanoharan/mathlib4",
+      "number": 4,
+      "venue": "ilakkmanoharan/mathlib4",
+      "title": "Review least and greatest elements of directed intersections",
+      "url": "https://github.com/ilakkmanoharan/mathlib4/pull/4",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:26:38+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d",
+          "number": 1,
+          "sha": "e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d",
+          "disposition": "current",
+          "observedAt": "2026-12-14T23:11:53+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/mathlib4/commit/e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d",
+          "parents": [
+            {
+              "sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446249380",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446249380"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/open-math-agents#21",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "number": 21,
+      "venue": "ilakkmanoharan/open-math-agents",
+      "title": "Review the UAC-086–088 symbolic Collatz evidence in the fork",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/21",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:22:42+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "71035eb73076234c1b13757ceae3a93a1aeef317",
+          "number": 1,
+          "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
+          "disposition": "original",
+          "observedAt": "2026-12-16T20:45:12+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/71035eb73076234c1b13757ceae3a93a1aeef317",
+          "parents": [
+            {
+              "sha": "3b52fc35726500aa963fd78171c17ca402b8dc47",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+          "number": 2,
+          "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T20:45:18+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+          "parents": [
+            {
+              "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
+              "nodeId": "71035eb73076234c1b13757ceae3a93a1aeef317",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+          "number": 3,
+          "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+          "disposition": "current",
+          "observedAt": "2026-12-16T20:45:41+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+          "parents": [
+            {
+              "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+              "nodeId": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/open-math-agents#20",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "number": 20,
+      "venue": "ilakkmanoharan/open-math-agents",
+      "title": "Review the checked mo-302997 Frobenius perturbation proof in the fork",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/20",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:22:36+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "00323b08f966f3d47fa660d1e8818e0416166ab5",
+          "number": 1,
+          "sha": "00323b08f966f3d47fa660d1e8818e0416166ab5",
+          "disposition": "current",
+          "observedAt": "2026-12-16T22:30:58+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/00323b08f966f3d47fa660d1e8818e0416166ab5",
+          "parents": [
+            {
+              "sha": "4224759b0d5aeb71f2ba049f19f1ed10ad532876",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49922065490/job/153863039030",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49922065490/job/153863039030"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/mathlib4#3",
+      "repository": "ilakkmanoharan/mathlib4",
+      "number": 3,
+      "venue": "ilakkmanoharan/mathlib4",
+      "title": "Review orbit injectivity on nonperiodic iterates in the Mathlib fork",
+      "url": "https://github.com/ilakkmanoharan/mathlib4/pull/3",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:21:01+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90",
+          "number": 1,
+          "sha": "aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90",
+          "disposition": "current",
+          "observedAt": "2026-12-14T23:17:01+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/mathlib4/commit/aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90",
+          "parents": [
+            {
+              "sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49522359881",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49522359881"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/mathlib4#2",
+      "repository": "ilakkmanoharan/mathlib4",
+      "number": 2,
+      "venue": "ilakkmanoharan/mathlib4",
+      "title": "Review well-founded orbit entry in the Mathlib fork",
+      "url": "https://github.com/ilakkmanoharan/mathlib4/pull/2",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:20:57+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804",
+          "number": 1,
+          "sha": "fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804",
+          "disposition": "current",
+          "observedAt": "2026-12-14T22:11:56+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/mathlib4/commit/fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804",
+          "parents": [
+            {
+              "sha": "28abb374316851c5ad0d846fde4dd78a8d818faf",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49405876300",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49405876300"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/cslib-frontier#2",
+      "repository": "ilakkmanoharan/cslib-frontier",
+      "number": 2,
+      "venue": "ilakkmanoharan/cslib-frontier",
+      "title": "feat(CNF): archive the exhaustive selector-cache cardinality proof",
+      "url": "https://github.com/ilakkmanoharan/cslib-frontier/pull/2",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:20:22+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "576fcef1f99228ea667a975c47281e9040a552f5",
+          "number": 1,
+          "sha": "576fcef1f99228ea667a975c47281e9040a552f5",
+          "disposition": "original",
+          "observedAt": "2026-12-16T06:08:54+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/cslib-frontier/commit/576fcef1f99228ea667a975c47281e9040a552f5",
+          "parents": [
+            {
+              "sha": "de3e869b867d29cd6d66838339c1ab4bb4e214d3",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "30b6004f0d5180be33a79431ccef161239c28852",
+          "number": 2,
+          "sha": "30b6004f0d5180be33a79431ccef161239c28852",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T21:06:08+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/cslib-frontier/commit/30b6004f0d5180be33a79431ccef161239c28852",
+          "parents": [
+            {
+              "sha": "576fcef1f99228ea667a975c47281e9040a552f5",
+              "nodeId": "576fcef1f99228ea667a975c47281e9040a552f5",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+          "number": 3,
+          "sha": "bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T22:44:48+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/cslib-frontier/commit/bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+          "parents": [
+            {
+              "sha": "30b6004f0d5180be33a79431ccef161239c28852",
+              "nodeId": "30b6004f0d5180be33a79431ccef161239c28852",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "14adbfecac8d203e9d1d8a9b68d2103692374358",
+          "number": 4,
+          "sha": "14adbfecac8d203e9d1d8a9b68d2103692374358",
+          "disposition": "current",
+          "observedAt": "2026-12-16T22:54:58+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/cslib-frontier/commit/14adbfecac8d203e9d1d8a9b68d2103692374358",
+          "parents": [
+            {
+              "sha": "bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+              "nodeId": "bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/cslib-community/cslib-frontier/actions/runs/49925914428",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/cslib-community/cslib-frontier/actions/runs/49925914428"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/cslib-frontier#1",
+      "repository": "ilakkmanoharan/cslib-frontier",
+      "number": 1,
+      "venue": "ilakkmanoharan/cslib-frontier",
+      "title": "feat(CNF): archive the anchored selector residual proof",
+      "url": "https://github.com/ilakkmanoharan/cslib-frontier/pull/1",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T00:20:18+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "f05df3c35c35ffc9f64b8a090ab9d46589d1c82e",
+          "number": 1,
+          "sha": "f05df3c35c35ffc9f64b8a090ab9d46589d1c82e",
+          "disposition": "original",
+          "observedAt": "2026-12-15T23:12:39+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/cslib-frontier/commit/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e",
+          "parents": [
+            {
+              "sha": "f3c03362e01258e08656d72e3f5bc6f5376edd18",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+          "number": 2,
+          "sha": "9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+          "disposition": "revision",
+          "observedAt": "2026-12-15T23:14:02+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/cslib-frontier/commit/9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+          "parents": [
+            {
+              "sha": "f05df3c35c35ffc9f64b8a090ab9d46589d1c82e",
+              "nodeId": "f05df3c35c35ffc9f64b8a090ab9d46589d1c82e",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "fdbaa867e6262547e6cab79655b120389d5c31b8",
+          "number": 3,
+          "sha": "fdbaa867e6262547e6cab79655b120389d5c31b8",
+          "disposition": "current",
+          "observedAt": "2026-12-16T03:17:04+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/cslib-frontier/commit/fdbaa867e6262547e6cab79655b120389d5c31b8",
+          "parents": [
+            {
+              "sha": "9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+              "nodeId": "9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "checks-passed",
+            "url": "https://github.com/cslib-community/cslib-frontier/actions/runs/49708986937",
+            "toolchain": "Lean 4.37.0-rc2"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/cslib-community/cslib-frontier/actions/runs/49708986937"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
     {
       "id": "ilakkmanoharan/lemmalib#3",
       "repository": "ilakkmanoharan/lemmalib",
@@ -1928,10 +2647,17 @@
             }
           ],
           "verification": {
-            "status": "unrecorded"
+            "status": "verified",
+            "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49922065490/job/153863039030",
+            "toolchain": "Lean 4.33.1"
           },
           "reviews": [],
-          "links": []
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49922065490/job/153863039030"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -6247,6 +6973,50 @@
           },
           "reviews": [],
           "links": []
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/open-math-agents#13",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "number": 13,
+      "venue": "ilakkmanoharan/open-math-agents",
+      "title": "Hilbert octant research: formalize the full strict initial basin",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-15T11:38:42+00:00",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
+          "number": 1,
+          "sha": "ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
+          "disposition": "current",
+          "observedAt": "2026-12-15T11:38:38+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
+          "parents": [
+            {
+              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/AXIOMS.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/AXIOMS.txt"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],

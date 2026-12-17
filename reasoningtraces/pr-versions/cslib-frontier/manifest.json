@@ -1,0 +1,613 @@
+{
+  "title": "CSLib Frontier selector residual and cache-cardinality source evidence",
+  "sourceRepository": "https://github.com/cslib-community/cslib-frontier",
+  "scope": "Public source from the author revisions of CSLib Frontier #17580 and #17643 and the landed #17580 squash revision",
+  "author": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416"
+  },
+  "sourceLicense": "Apache-2.0",
+  "licenseFile": "LICENSE",
+  "noticeFile": "NOTICE",
+  "canonicalIssue": "https://github.com/cslib-community/cslib-frontier/issues/17405",
+  "article": "https://sci-layer.vercel.app/articles/review-decisions-cycle-entry-and-lean-evidence",
+  "sourceAntecedents": [
+    {
+      "declaration": "SatRenamingCache.residualsDistinctUnderRenaming",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/a4b6be7d065ab797dac7c3460eab0f260081fbc7/research/pnp-resolution-replay/SatRenamingCache.lean#L484"
+    },
+    {
+      "declaration": "SatRenamingCache.exponentialRenamedKeys",
+      "url": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/a4b6be7d065ab797dac7c3460eab0f260081fbc7/research/pnp-resolution-replay/SatRenamingCache.lean#L552-L583"
+    }
+  ],
+  "pullRequests": [
+    {
+      "upstreamUrl": "https://github.com/cslib-community/cslib-frontier/pull/17580",
+      "upstreamState": "merged",
+      "upstreamSubmittedHead": "fdbaa867e6262547e6cab79655b120389d5c31b8",
+      "upstreamBaseAtRead": "f3c03362e01258e08656d72e3f5bc6f5376edd18",
+      "mergedSha": "30318ab2e16d882ed675d22c80e8ec53d15c331b",
+      "mergedAtUtc": "2026-12-16T04:06:59Z",
+      "archivalForkAlias": {
+        "url": "https://github.com/ilakkmanoharan/cslib-frontier/pull/1",
+        "state": "draft",
+        "sharedHeadSha": "fdbaa867e6262547e6cab79655b120389d5c31b8",
+        "comparisonBaseSha": "f3c03362e01258e08656d72e3f5bc6f5376edd18"
+      },
+      "reviewEvidenceUrl": "https://github.com/cslib-community/cslib-frontier/pull/17580#pullrequestreview-6364576258"
+    },
+    {
+      "upstreamUrl": "https://github.com/cslib-community/cslib-frontier/pull/17643",
+      "upstreamState": "open",
+      "upstreamSubmittedHead": "14adbfecac8d203e9d1d8a9b68d2103692374358",
+      "upstreamBaseAtRead": "451f20491abd381b116563519e17185f740e2129",
+      "archivalForkAlias": {
+        "url": "https://github.com/ilakkmanoharan/cslib-frontier/pull/2",
+        "state": "draft",
+        "sharedHeadSha": "14adbfecac8d203e9d1d8a9b68d2103692374358",
+        "comparisonBaseSha": "de3e869b867d29cd6d66838339c1ab4bb4e214d3"
+      },
+      "reviewEvidenceUrl": "https://github.com/cslib-community/cslib-frontier/pull/17643#issuecomment-7788166030"
+    }
+  ],
+  "authorRevisionCount": 7,
+  "landedRevisionCount": 1,
+  "revisions": [
+    {
+      "pullRequestNumber": 17580,
+      "stage": "opening",
+      "commitSha": "f05df3c35c35ffc9f64b8a090ab9d46589d1c82e",
+      "parentSha": "f3c03362e01258e08656d72e3f5bc6f5376edd18",
+      "commitUrl": "https://github.com/cslib-community/cslib-frontier/commit/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e",
+      "gitAuthorDateUtc": "2026-12-15T23:12:39Z",
+      "commitSummary": "feat(CNF): distinguish anchored selector residuals under renaming",
+      "changedPaths": [
+        "CslibFrontier.lean",
+        "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+      ],
+      "deltaPath": "deltas/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e.json",
+      "files": [
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+          "gitBlobSha": "4a5c055cc439438772b27690ce47c330450dcce3",
+          "objectPath": "objects/4a5c055cc439438772b27690ce47c330450dcce3/SelectorResidual.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+        },
+        {
+          "repositoryPath": "lean-toolchain",
+          "gitBlobSha": "59d793d54fbdeb8e69a34756319f6e8c5555398f",
+          "objectPath": "objects/59d793d54fbdeb8e69a34756319f6e8c5555398f/lean-toolchain",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e/lean-toolchain"
+        },
+        {
+          "repositoryPath": "lake-manifest.json",
+          "gitBlobSha": "27d77eadf9745a10b9c424899133f13183be4976",
+          "objectPath": "objects/27d77eadf9745a10b9c424899133f13183be4976/lake-manifest.json",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e/lake-manifest.json"
+        },
+        {
+          "repositoryPath": "LICENSE",
+          "gitBlobSha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "objectPath": "LICENSE",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e/LICENSE"
+        },
+        {
+          "repositoryPath": "NOTICE",
+          "gitBlobSha": "4a149569ba548563371544a0d4c6fc609eaa878b",
+          "objectPath": "NOTICE",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e/NOTICE"
+        }
+      ],
+      "checks": [
+        {
+          "name": "Guide",
+          "result": "failure",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49671393505"
+        },
+        {
+          "name": "Lean Action CI",
+          "result": "failure",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49671393511"
+        }
+      ]
+    },
+    {
+      "pullRequestNumber": 17580,
+      "stage": "first-review",
+      "commitSha": "9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+      "parentSha": "f05df3c35c35ffc9f64b8a090ab9d46589d1c82e",
+      "commitUrl": "https://github.com/cslib-community/cslib-frontier/commit/9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+      "gitAuthorDateUtc": "2026-12-15T23:14:02Z",
+      "commitSummary": "Satisfy Frontier simp style in the selector proof",
+      "changedPaths": [
+        "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+      ],
+      "deltaPath": "deltas/9eeea9edbe767409c0a06a606cb1b31c0e48bccd.json",
+      "files": [
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+          "gitBlobSha": "bed79943197bf898ed081735137e2fc9328c844a",
+          "objectPath": "objects/bed79943197bf898ed081735137e2fc9328c844a/SelectorResidual.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/9eeea9edbe767409c0a06a606cb1b31c0e48bccd/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+        },
+        {
+          "repositoryPath": "lean-toolchain",
+          "gitBlobSha": "59d793d54fbdeb8e69a34756319f6e8c5555398f",
+          "objectPath": "objects/59d793d54fbdeb8e69a34756319f6e8c5555398f/lean-toolchain",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/9eeea9edbe767409c0a06a606cb1b31c0e48bccd/lean-toolchain"
+        },
+        {
+          "repositoryPath": "lake-manifest.json",
+          "gitBlobSha": "27d77eadf9745a10b9c424899133f13183be4976",
+          "objectPath": "objects/27d77eadf9745a10b9c424899133f13183be4976/lake-manifest.json",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/9eeea9edbe767409c0a06a606cb1b31c0e48bccd/lake-manifest.json"
+        }
+      ],
+      "checks": [
+        {
+          "name": "PR title",
+          "result": "failure",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49708940875"
+        },
+        {
+          "name": "Lean Action CI",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49671636971"
+        },
+        {
+          "name": "Guide",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49671637042"
+        }
+      ]
+    },
+    {
+      "pullRequestNumber": 17580,
+      "stage": "accepted",
+      "commitSha": "fdbaa867e6262547e6cab79655b120389d5c31b8",
+      "parentSha": "9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+      "commitUrl": "https://github.com/cslib-community/cslib-frontier/commit/fdbaa867e6262547e6cab79655b120389d5c31b8",
+      "gitAuthorDateUtc": "2026-12-16T03:17:04Z",
+      "commitSummary": "fix(CNF): expose selector residuals and shorten the count proof",
+      "changedPaths": [
+        "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+      ],
+      "deltaPath": "deltas/fdbaa867e6262547e6cab79655b120389d5c31b8.json",
+      "files": [
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+          "gitBlobSha": "3000f0fdcb8eef6f24be4a66c6df29a4329e6fe2",
+          "objectPath": "objects/3000f0fdcb8eef6f24be4a66c6df29a4329e6fe2/SelectorResidual.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/fdbaa867e6262547e6cab79655b120389d5c31b8/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+        },
+        {
+          "repositoryPath": "lean-toolchain",
+          "gitBlobSha": "59d793d54fbdeb8e69a34756319f6e8c5555398f",
+          "objectPath": "objects/59d793d54fbdeb8e69a34756319f6e8c5555398f/lean-toolchain",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/fdbaa867e6262547e6cab79655b120389d5c31b8/lean-toolchain"
+        },
+        {
+          "repositoryPath": "lake-manifest.json",
+          "gitBlobSha": "27d77eadf9745a10b9c424899133f13183be4976",
+          "objectPath": "objects/27d77eadf9745a10b9c424899133f13183be4976/lake-manifest.json",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/fdbaa867e6262547e6cab79655b120389d5c31b8/lake-manifest.json"
+        }
+      ],
+      "checks": [
+        {
+          "name": "Guide",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49708986944"
+        },
+        {
+          "name": "Lean Action CI",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49708986937"
+        }
+      ]
+    },
+    {
+      "pullRequestNumber": 17580,
+      "stage": "landed",
+      "commitSha": "30318ab2e16d882ed675d22c80e8ec53d15c331b",
+      "parentSha": "4e6c554b37bd4b829fe6b2dfb7254e6988c61498",
+      "commitUrl": "https://github.com/cslib-community/cslib-frontier/commit/30318ab2e16d882ed675d22c80e8ec53d15c331b",
+      "gitAuthorDateUtc": "2026-12-16T03:55:27Z",
+      "commitSummary": "feat(CNF): distinguish anchored selector residuals under renaming (#17580)",
+      "changedPaths": [
+        "CslibFrontier.lean",
+        "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+      ],
+      "deltaPath": "deltas/30318ab2e16d882ed675d22c80e8ec53d15c331b.json",
+      "files": [
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+          "gitBlobSha": "3000f0fdcb8eef6f24be4a66c6df29a4329e6fe2",
+          "objectPath": "objects/3000f0fdcb8eef6f24be4a66c6df29a4329e6fe2/SelectorResidual.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/30318ab2e16d882ed675d22c80e8ec53d15c331b/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+        },
+        {
+          "repositoryPath": "lean-toolchain",
+          "gitBlobSha": "59d793d54fbdeb8e69a34756319f6e8c5555398f",
+          "objectPath": "objects/59d793d54fbdeb8e69a34756319f6e8c5555398f/lean-toolchain",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/30318ab2e16d882ed675d22c80e8ec53d15c331b/lean-toolchain"
+        },
+        {
+          "repositoryPath": "lake-manifest.json",
+          "gitBlobSha": "27d77eadf9745a10b9c424899133f13183be4976",
+          "objectPath": "objects/27d77eadf9745a10b9c424899133f13183be4976/lake-manifest.json",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/30318ab2e16d882ed675d22c80e8ec53d15c331b/lake-manifest.json"
+        }
+      ],
+      "checks": [
+        {
+          "name": "Merge-queue cleanup",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49715565645"
+        },
+        {
+          "name": "Lean Action CI",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49715565672"
+        }
+      ]
+    },
+    {
+      "pullRequestNumber": 17643,
+      "stage": "opening",
+      "commitSha": "576fcef1f99228ea667a975c47281e9040a552f5",
+      "parentSha": "de3e869b867d29cd6d66838339c1ab4bb4e214d3",
+      "commitUrl": "https://github.com/cslib-community/cslib-frontier/commit/576fcef1f99228ea667a975c47281e9040a552f5",
+      "gitAuthorDateUtc": "2026-12-16T06:08:54Z",
+      "commitSummary": "feat(proof-system): bound exhaustive selector cache cardinality",
+      "changedPaths": [
+        "CslibFrontier.lean",
+        "CslibFrontier/Computability/Complexity/ProofSystem/SelectorCache.lean"
+      ],
+      "deltaPath": "deltas/576fcef1f99228ea667a975c47281e9040a552f5.json",
+      "files": [
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+          "gitBlobSha": "3000f0fdcb8eef6f24be4a66c6df29a4329e6fe2",
+          "objectPath": "objects/3000f0fdcb8eef6f24be4a66c6df29a4329e6fe2/SelectorResidual.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/576fcef1f99228ea667a975c47281e9040a552f5/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+        },
+        {
+          "repositoryPath": "CslibFrontier/Computability/Complexity/ProofSystem/SelectorCache.lean",
+          "gitBlobSha": "a3bce38af88c652f1059d19d7463b70b5fb42c66",
+          "objectPath": "objects/a3bce38af88c652f1059d19d7463b70b5fb42c66/SelectorCache.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/576fcef1f99228ea667a975c47281e9040a552f5/CslibFrontier/Computability/Complexity/ProofSystem/SelectorCache.lean"
+        },
+        {
+          "repositoryPath": "lean-toolchain",
+          "gitBlobSha": "59d793d54fbdeb8e69a34756319f6e8c5555398f",
+          "objectPath": "objects/59d793d54fbdeb8e69a34756319f6e8c5555398f/lean-toolchain",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/576fcef1f99228ea667a975c47281e9040a552f5/lean-toolchain"
+        },
+        {
+          "repositoryPath": "lake-manifest.json",
+          "gitBlobSha": "27d77eadf9745a10b9c424899133f13183be4976",
+          "objectPath": "objects/27d77eadf9745a10b9c424899133f13183be4976/lake-manifest.json",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/576fcef1f99228ea667a975c47281e9040a552f5/lake-manifest.json"
+        }
+      ],
+      "checks": [
+        {
+          "name": "PR title",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49733879763"
+        },
+        {
+          "name": "Guide",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49733620402"
+        },
+        {
+          "name": "Lean Action CI",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49733620565"
+        }
+      ]
+    },
+    {
+      "pullRequestNumber": 17643,
+      "stage": "corrected-proof",
+      "commitSha": "30b6004f0d5180be33a79431ccef161239c28852",
+      "parentSha": "576fcef1f99228ea667a975c47281e9040a552f5",
+      "commitUrl": "https://github.com/cslib-community/cslib-frontier/commit/30b6004f0d5180be33a79431ccef161239c28852",
+      "gitAuthorDateUtc": "2026-12-16T21:06:08Z",
+      "commitSummary": "fix(cnf): match flattened selector cache renaming",
+      "changedPaths": [
+        "CslibFrontier.lean",
+        "CslibFrontier/Logics/Propositional/CNF/SelectorCache.lean",
+        "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+      ],
+      "deltaPath": "deltas/30b6004f0d5180be33a79431ccef161239c28852.json",
+      "files": [
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+          "gitBlobSha": "04573c60f471bb257c4bcf73e177a0ff28f28c69",
+          "objectPath": "objects/04573c60f471bb257c4bcf73e177a0ff28f28c69/SelectorResidual.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/30b6004f0d5180be33a79431ccef161239c28852/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+        },
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorCache.lean",
+          "gitBlobSha": "c4cdb771cb01a510b1872f0cf1723a8e3731d8d0",
+          "objectPath": "objects/c4cdb771cb01a510b1872f0cf1723a8e3731d8d0/SelectorCache.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/30b6004f0d5180be33a79431ccef161239c28852/CslibFrontier/Logics/Propositional/CNF/SelectorCache.lean"
+        },
+        {
+          "repositoryPath": "lean-toolchain",
+          "gitBlobSha": "59d793d54fbdeb8e69a34756319f6e8c5555398f",
+          "objectPath": "objects/59d793d54fbdeb8e69a34756319f6e8c5555398f/lean-toolchain",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/30b6004f0d5180be33a79431ccef161239c28852/lean-toolchain"
+        },
+        {
+          "repositoryPath": "lake-manifest.json",
+          "gitBlobSha": "27d77eadf9745a10b9c424899133f13183be4976",
+          "objectPath": "objects/27d77eadf9745a10b9c424899133f13183be4976/lake-manifest.json",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/30b6004f0d5180be33a79431ccef161239c28852/lake-manifest.json"
+        }
+      ],
+      "checks": [
+        {
+          "name": "PR title",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49905783629"
+        },
+        {
+          "name": "Guide",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49905674779"
+        },
+        {
+          "name": "Lean Action CI",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49905674571"
+        }
+      ]
+    },
+    {
+      "pullRequestNumber": 17643,
+      "stage": "registry-entry",
+      "commitSha": "bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+      "parentSha": "30b6004f0d5180be33a79431ccef161239c28852",
+      "commitUrl": "https://github.com/cslib-community/cslib-frontier/commit/bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+      "gitAuthorDateUtc": "2026-12-16T22:44:48Z",
+      "commitSummary": "docs(results): register exhaustive selector cache cardinality",
+      "changedPaths": [
+        "CslibFrontierResults.lean",
+        "CslibFrontierResults/Entries/SelectorCache.lean",
+        "references.bib"
+      ],
+      "deltaPath": "deltas/bd2e0277519c9d717177fe9656b4bdf2d26b798b.json",
+      "files": [
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+          "gitBlobSha": "04573c60f471bb257c4bcf73e177a0ff28f28c69",
+          "objectPath": "objects/04573c60f471bb257c4bcf73e177a0ff28f28c69/SelectorResidual.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+        },
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorCache.lean",
+          "gitBlobSha": "c4cdb771cb01a510b1872f0cf1723a8e3731d8d0",
+          "objectPath": "objects/c4cdb771cb01a510b1872f0cf1723a8e3731d8d0/SelectorCache.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/CslibFrontier/Logics/Propositional/CNF/SelectorCache.lean"
+        },
+        {
+          "repositoryPath": "CslibFrontierResults/Entries/SelectorCache.lean",
+          "gitBlobSha": "c4d4a1ba26d425f0ed11e2f6fea376619ec2f3f6",
+          "objectPath": "objects/c4d4a1ba26d425f0ed11e2f6fea376619ec2f3f6/SelectorCache.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/CslibFrontierResults/Entries/SelectorCache.lean"
+        },
+        {
+          "repositoryPath": "lean-toolchain",
+          "gitBlobSha": "59d793d54fbdeb8e69a34756319f6e8c5555398f",
+          "objectPath": "objects/59d793d54fbdeb8e69a34756319f6e8c5555398f/lean-toolchain",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/lean-toolchain"
+        },
+        {
+          "repositoryPath": "lake-manifest.json",
+          "gitBlobSha": "27d77eadf9745a10b9c424899133f13183be4976",
+          "objectPath": "objects/27d77eadf9745a10b9c424899133f13183be4976/lake-manifest.json",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/lake-manifest.json"
+        }
+      ],
+      "checks": [
+        {
+          "name": "Guide",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49924092395"
+        },
+        {
+          "name": "Lean Action CI",
+          "result": "failure",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49924092398"
+        }
+      ]
+    },
+    {
+      "pullRequestNumber": 17643,
+      "stage": "current",
+      "commitSha": "14adbfecac8d203e9d1d8a9b68d2103692374358",
+      "parentSha": "bd2e0277519c9d717177fe9656b4bdf2d26b798b",
+      "commitUrl": "https://github.com/cslib-community/cslib-frontier/commit/14adbfecac8d203e9d1d8a9b68d2103692374358",
+      "gitAuthorDateUtc": "2026-12-16T22:54:58Z",
+      "commitSummary": "style(results): wrap selector-cache registry title",
+      "changedPaths": [
+        "CslibFrontierResults/Entries/SelectorCache.lean"
+      ],
+      "deltaPath": "deltas/14adbfecac8d203e9d1d8a9b68d2103692374358.json",
+      "files": [
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+          "gitBlobSha": "04573c60f471bb257c4bcf73e177a0ff28f28c69",
+          "objectPath": "objects/04573c60f471bb257c4bcf73e177a0ff28f28c69/SelectorResidual.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean"
+        },
+        {
+          "repositoryPath": "CslibFrontier/Logics/Propositional/CNF/SelectorCache.lean",
+          "gitBlobSha": "c4cdb771cb01a510b1872f0cf1723a8e3731d8d0",
+          "objectPath": "objects/c4cdb771cb01a510b1872f0cf1723a8e3731d8d0/SelectorCache.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/CslibFrontier/Logics/Propositional/CNF/SelectorCache.lean"
+        },
+        {
+          "repositoryPath": "CslibFrontierResults/Entries/SelectorCache.lean",
+          "gitBlobSha": "a89200d7202bae6e3ca76e3c40560af5fa7fb915",
+          "objectPath": "objects/a89200d7202bae6e3ca76e3c40560af5fa7fb915/SelectorCache.lean",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/CslibFrontierResults/Entries/SelectorCache.lean"
+        },
+        {
+          "repositoryPath": "lean-toolchain",
+          "gitBlobSha": "59d793d54fbdeb8e69a34756319f6e8c5555398f",
+          "objectPath": "objects/59d793d54fbdeb8e69a34756319f6e8c5555398f/lean-toolchain",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/lean-toolchain"
+        },
+        {
+          "repositoryPath": "lake-manifest.json",
+          "gitBlobSha": "27d77eadf9745a10b9c424899133f13183be4976",
+          "objectPath": "objects/27d77eadf9745a10b9c424899133f13183be4976/lake-manifest.json",
+          "pinnedUrl": "https://github.com/cslib-community/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/lake-manifest.json"
+        }
+      ],
+      "checks": [
+        {
+          "name": "Lean Action CI",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49925914428"
+        },
+        {
+          "name": "Guide",
+          "result": "success",
+          "runUrl": "https://github.com/cslib-community/cslib-frontier/actions/runs/49925914294"
+        }
+      ]
+    }
+  ],
+  "sourceObjects": [
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "gitBlobSha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 8761,
+      "sha256": "5340e6622c89f963fe69c9b1f5ad74a5802393b9aeb860beb49a0870d4c33993",
+      "gitBlobSha": "4a149569ba548563371544a0d4c6fc609eaa878b"
+    },
+    {
+      "path": "objects/04573c60f471bb257c4bcf73e177a0ff28f28c69/SelectorResidual.lean",
+      "bytes": 18269,
+      "sha256": "b699679debcfdf6a0d45c25d213fb4bcc0ffb898187e6c72c4e905b5abb1fc18",
+      "gitBlobSha": "04573c60f471bb257c4bcf73e177a0ff28f28c69"
+    },
+    {
+      "path": "objects/27d77eadf9745a10b9c424899133f13183be4976/lake-manifest.json",
+      "bytes": 3493,
+      "sha256": "567258c8999ff436b049a3e9f22c5a2658959efe606a67e03bacdc4f1ca2a753",
+      "gitBlobSha": "27d77eadf9745a10b9c424899133f13183be4976"
+    },
+    {
+      "path": "objects/3000f0fdcb8eef6f24be4a66c6df29a4329e6fe2/SelectorResidual.lean",
+      "bytes": 16103,
+      "sha256": "5dbb41b99c45696ba6f375125527ca32ddd98f2ba7872c1d517a5d6e9c6d2225",
+      "gitBlobSha": "3000f0fdcb8eef6f24be4a66c6df29a4329e6fe2"
+    },
+    {
+      "path": "objects/4a5c055cc439438772b27690ce47c330450dcce3/SelectorResidual.lean",
+      "bytes": 16102,
+      "sha256": "d0ed3c1bcd3f52d854ddb0b9520f8c98894c07939dcd5ff4d5888c540d496300",
+      "gitBlobSha": "4a5c055cc439438772b27690ce47c330450dcce3"
+    },
+    {
+      "path": "objects/59d793d54fbdeb8e69a34756319f6e8c5555398f/lean-toolchain",
+      "bytes": 29,
+      "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+      "gitBlobSha": "59d793d54fbdeb8e69a34756319f6e8c5555398f"
+    },
+    {
+      "path": "objects/a3bce38af88c652f1059d19d7463b70b5fb42c66/SelectorCache.lean",
+      "bytes": 4849,
+      "sha256": "ea3d45d47752ed2cc5e82c5c13db953e216e70dcf4f74dde0af5f03e79435ffa",
+      "gitBlobSha": "a3bce38af88c652f1059d19d7463b70b5fb42c66"
+    },
+    {
+      "path": "objects/a89200d7202bae6e3ca76e3c40560af5fa7fb915/SelectorCache.lean",
+      "bytes": 1620,
+      "sha256": "023c1a7ab3665e1c54c6b241eca9ee378b7da2f52828a418793c3427f8a9648e",
+      "gitBlobSha": "a89200d7202bae6e3ca76e3c40560af5fa7fb915"
+    },
+    {
+      "path": "objects/bed79943197bf898ed081735137e2fc9328c844a/SelectorResidual.lean",
+      "bytes": 16100,
+      "sha256": "695ee4762d7d9cdadb51a0a8676a3d9616babe9d42a9e67848ee2c6c41708567",
+      "gitBlobSha": "bed79943197bf898ed081735137e2fc9328c844a"
+    },
+    {
+      "path": "objects/c4cdb771cb01a510b1872f0cf1723a8e3731d8d0/SelectorCache.lean",
+      "bytes": 5741,
+      "sha256": "cd96937dfda066722f4f8c265e096ee92fbed1404c4de4c95f63f2ff22be6330",
+      "gitBlobSha": "c4cdb771cb01a510b1872f0cf1723a8e3731d8d0"
+    },
+    {
+      "path": "objects/c4d4a1ba26d425f0ed11e2f6fea376619ec2f3f6/SelectorCache.lean",
+      "bytes": 1614,
+      "sha256": "18ebae1183c62d1c966e14274ec5e67b92734c37e492e06c25e43104f926b65c",
+      "gitBlobSha": "c4d4a1ba26d425f0ed11e2f6fea376619ec2f3f6"
+    }
+  ],
+  "supportingFiles": [
+    {
+      "path": "deltas/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e.json",
+      "bytes": 18167,
+      "sha256": "f3233498739140aab50ca77c90b38c26646b674f874b04ad9050fe693b404c86"
+    },
+    {
+      "path": "deltas/9eeea9edbe767409c0a06a606cb1b31c0e48bccd.json",
+      "bytes": 1035,
+      "sha256": "c0452b7869fdedd581563a72af56a204e0fd6c022513fecbafc0a8895e079ee0"
+    },
+    {
+      "path": "deltas/fdbaa867e6262547e6cab79655b120389d5c31b8.json",
+      "bytes": 12894,
+      "sha256": "a5b87058adcc2fbd72fa592c2f7d98a6c03094c83bea24cc0c9d8f4e0cd8e530"
+    },
+    {
+      "path": "deltas/30318ab2e16d882ed675d22c80e8ec53d15c331b.json",
+      "bytes": 18136,
+      "sha256": "bc7aea47fe6a0c588d26085b0f54a96c459b7e0c605f64ec76e2c04d53604f03"
+    },
+    {
+      "path": "deltas/576fcef1f99228ea667a975c47281e9040a552f5.json",
+      "bytes": 6410,
+      "sha256": "c66ee2b2d9fb4f9ff48b2c07cae4f44a3c9d81cc0e36b324bb1067429e85f9a9"
+    },
+    {
+      "path": "deltas/30b6004f0d5180be33a79431ccef161239c28852.json",
+      "bytes": 13397,
+      "sha256": "555dd4eb16a70ad31201566e5e223a919f65a85f85ff4e635cb67959c3719823"
+    },
+    {
+      "path": "deltas/bd2e0277519c9d717177fe9656b4bdf2d26b798b.json",
+      "bytes": 3703,
+      "sha256": "b1ac467f370de5f4da0132d6588a297c8d95fc73a8658f1cbd52b6a911c1a843"
+    },
+    {
+      "path": "deltas/14adbfecac8d203e9d1d8a9b68d2103692374358.json",
+      "bytes": 1138,
+      "sha256": "61d9f120cc52c5f69412bb504950da3f4573af635ef68f3801977ff84015fe3d"
+    },
+    {
+      "path": "audits/frontier-17643-importing-module.lean",
+      "bytes": 3797,
+      "sha256": "dc440a21eb4441c91d9981a0bddd62572f1ee7114d56359e4cb820aed1962e28",
+      "origin": "https://github.com/cslib-community/cslib-frontier/pull/17643",
+      "originDescription": "The public PR's downstream audit Lean code block",
+      "checkedAt": "30b6004f0d5180be33a79431ccef161239c28852"
+    }
+  ]
+}

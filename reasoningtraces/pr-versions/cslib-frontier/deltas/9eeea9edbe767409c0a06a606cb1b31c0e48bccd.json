@@ -1,0 +1,14 @@
+{
+  "upstreamPrNumber": 17580,
+  "revisionSha": "9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+  "parentSha": "f05df3c35c35ffc9f64b8a090ab9d46589d1c82e",
+  "source": "https://github.com/cslib-community/cslib-frontier/commit/9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
+  "completeGitPatchUrl": "https://github.com/cslib-community/cslib-frontier/commit/9eeea9edbe767409c0a06a606cb1b31c0e48bccd.patch",
+  "format": "Per-file unified hunks returned by the public GitHub commit API",
+  "files": [
+    {
+      "path": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+      "unifiedHunk": "@@ -218,7 +218,7 @@ private theorem blockAnchorPosDegree {n : Nat} (i j : Fin n) (s : Option Bool) :\n     | none => simp [choice, markerClause, degree, extraPos, List.count_cons, pos, neg]\n     | some b =>\n         cases b <;> simp [choice, markerClause, degree, extraPos, List.count_cons, pos]\n-  simp [base, chosen]\n+  rw [base, chosen]\n   split <;> simp_all\n \n private theorem tailNegBound {n : Nat} (v : Vertex n) :"
+    }
+  ]
+}

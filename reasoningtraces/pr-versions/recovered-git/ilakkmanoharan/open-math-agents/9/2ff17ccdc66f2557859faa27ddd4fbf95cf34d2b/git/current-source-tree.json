@@ -1,0 +1,31 @@
+{
+  "sha": "f01730d82458230d8ddf72e56d3d8e6aefa7ec37",
+  "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/f01730d82458230d8ddf72e56d3d8e6aefa7ec37",
+  "tree": [
+    {
+      "path": "AXIOMS.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f74db41ecc1072099e853d98ab05b92192ae28b0",
+      "size": 652,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/f74db41ecc1072099e853d98ab05b92192ae28b0"
+    },
+    {
+      "path": "OctantBoundary.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b811ac4aea0c51b1dbc8327cf94cc1b0972a822",
+      "size": 819,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/4b811ac4aea0c51b1dbc8327cf94cc1b0972a822"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae51f187814acfa32e2841beef22b1b36ce53d5b",
+      "size": 4483,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/ae51f187814acfa32e2841beef22b1b36ce53d5b"
+    }
+  ],
+  "truncated": false
+}

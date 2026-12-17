@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "author": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416"
+  },
+  "retrieved_at_utc": "2026-12-17T00:33:18Z",
+  "repository": "ilakkmanoharan/open-math-agents",
+  "pull_request_number": 1,
+  "pull_request": "https://github.com/ilakkmanoharan/open-math-agents/pull/1",
+  "commit": "d58a9b9914549f4456b4b589d5932c4bd99c2918",
+  "parent": "aa0e8fbe7753c9af50c61a4d39e8f4125feea18a",
+  "git_subject": "Bound RUP clause additions even with fresh variables",
+  "public_commit_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/d58a9b9914549f4456b4b589d5932c4bd99c2918",
+  "public_git_commit_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/d58a9b9914549f4456b4b589d5932c4bd99c2918",
+  "git_tree": "c7718cb6a14b892aa4c4ab0a830d4bf6dc77d5b4",
+  "parent_git_tree": "833b19e32882b37a5c32a8c6978e5f7dd0c676dc",
+  "trees": [
+    {
+      "path": "git/current-root-tree.json",
+      "git_tree": "c7718cb6a14b892aa4c4ab0a830d4bf6dc77d5b4",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/c7718cb6a14b892aa4c4ab0a830d4bf6dc77d5b4"
+    },
+    {
+      "path": "git/current-research-tree.json",
+      "git_tree": "c379a1d72d339eb8305312114388abc983892887",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/c379a1d72d339eb8305312114388abc983892887"
+    },
+    {
+      "path": "git/current-source-tree.json",
+      "git_tree": "5cfb234ef3e86779525d231bd3350e3857a72b18",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/5cfb234ef3e86779525d231bd3350e3857a72b18"
+    },
+    {
+      "path": "git/parent-root-tree.json",
+      "git_tree": "833b19e32882b37a5c32a8c6978e5f7dd0c676dc",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/833b19e32882b37a5c32a8c6978e5f7dd0c676dc"
+    },
+    {
+      "path": "git/parent-research-tree.json",
+      "git_tree": "e319324d23988112b38cb70061fcb708973a1985",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/e319324d23988112b38cb70061fcb708973a1985"
+    },
+    {
+      "path": "git/parent-source-tree.json",
+      "git_tree": "7585388945f4de9956676ea3b74a882e7a3a2d75",
+      "public_git_tree_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/7585388945f4de9956676ea3b74a882e7a3a2d75"
+    }
+  ],
+  "parent_source_directory": "present",
+  "files": [
+    {
+      "repository_path": "research/pnp-resolution-replay/check.sh",
+      "archive_path": "files/research/pnp-resolution-replay/check.sh",
+      "status": "modified",
+      "mode": "100644",
+      "bytes": 503,
+      "git_blob": "2e8e8f676f343644dfd7b4aa7a7fdaa6aadf94fb",
+      "prior_git_blob": "7f92cc3880b13377cd0a57c2152c217d00eb2878",
+      "sha256": "456e33c6da4d349fd70f8c51fd3c0d4fd7f856358de3e63483be50de27f4c40a",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/d58a9b9914549f4456b4b589d5932c4bd99c2918/research/pnp-resolution-replay/check.sh",
+      "public_git_blob_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/2e8e8f676f343644dfd7b4aa7a7fdaa6aadf94fb"
+    },
+    {
+      "repository_path": "research/pnp-resolution-replay/README.md",
+      "archive_path": "files/research/pnp-resolution-replay/README.md",
+      "status": "modified",
+      "mode": "100644",
+      "bytes": 5942,
+      "git_blob": "835528c352f1f8e16e0a721e6dec91ec76d441d5",
+      "prior_git_blob": "90714cf9e6bef1e9e1e35e0b98e413474ab01191",
+      "sha256": "b7d81bcd99edfe619c1520c84291b4579b38324d954612dc863204a7367416e1",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/d58a9b9914549f4456b4b589d5932c4bd99c2918/research/pnp-resolution-replay/README.md",
+      "public_git_blob_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/835528c352f1f8e16e0a721e6dec91ec76d441d5"
+    },
+    {
+      "repository_path": "research/pnp-resolution-replay/SatResolutionRupAdditions.lean",
+      "archive_path": "files/research/pnp-resolution-replay/SatResolutionRupAdditions.lean",
+      "status": "added",
+      "mode": "100644",
+      "bytes": 17413,
+      "git_blob": "08ada6e230c92936e144a16252dc3b9c546535c8",
+      "prior_git_blob": null,
+      "sha256": "48eed6f530c12c1f43d1498bd4dbe1c6f80bccf727a5faf46bd097cc666549dd",
+      "origin_url": "https://github.com/ilakkmanoharan/open-math-agents/blob/d58a9b9914549f4456b4b589d5932c4bd99c2918/research/pnp-resolution-replay/SatResolutionRupAdditions.lean",
+      "public_git_blob_api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/08ada6e230c92936e144a16252dc3b9c546535c8"
+    }
+  ]
+}
