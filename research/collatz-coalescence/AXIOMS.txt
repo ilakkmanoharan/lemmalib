@@ -1,0 +1,37 @@
+GitHub Codespaces, December 16, 2026 (America/Chicago)
+Lean 4.33.1, release 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Formal Conjectures: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Left to Solve checker and merged prerequisite pin: 8e4bac0a3114f77bb77394cca4ad9e1d600a9ff0
+Signed Left to Solve submission: 1c234f6ae5d5bea99b413f171cf52c693c82ba11
+Left to Solve pull request: https://github.com/lefttosolve2/open-math-agents/pull/304872
+
+Exact #print axioms results, normalized to one line per declaration
+
+CollatzCoalescence.reaches_anchor_endpoint: [propext, Quot.sound]
+CollatzCoalescence.exists_anchor_with_few_misses: [propext, Classical.choice, Quot.sound]
+CollatzCoalescence.bounded_common_target_of_pair_misses: [propext, Classical.choice, Quot.sound]
+CollatzCoalescence.registered_near_universal_from_sparse_anchor_pairs: [propext, Classical.choice, Quot.sound]
+CollatzCoalescence.collatz_of_sparse_anchor_pairs: [propext, Classical.choice, Quot.sound]
+CollatzCycleModThree.iterate_multiple_three_trace: [propext, Classical.choice, Quot.sound]
+CollatzCycleModThree.periodic_not_multiple_three: [propext, Classical.choice, Quot.sound]
+CollatzCycleModThree.periodic_minimum_mod96: [propext, Classical.choice, Quot.sound]
+CollatzCycleModThree.periodic_descent_of_mod96: [propext, Classical.choice, Quot.sound]
+CollatzCycleModThree.nontrivial_periodic_minimum_mod96: [propext, Classical.choice, Quot.sound]
+CollatzCycleModThree.periodic_descent_of_two_mod96_families: [propext, Classical.choice, Quot.sound]
+OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R4_H2_R3.main: [propext, Classical.choice, Quot.sound]
+OMA.R_CollatzConjecture_collatz_conjecture_R1_H2_R1_H3_R3_H3_R3.main: [propext, Classical.choice, Quot.sound]
+
+Final Lean source SHA-256
+29124a52ea18c5cc98e76a0c190f8990622f8321a800d45cd92e0e36814927c4  ./AsynchronousPair.lean
+c96129a45bc22c97a543d5f7f8f526d58df34fa3c611947d09279436d595e4c9  ./CollatzConjecture.collatz_conjecture.R1.H2.R1.H3.R3.H3.R3.lean
+d77b52bb71bfd5c364900e1391f707e159ba6e144a22a22075da4b9d7200801e  ./CollatzConjecture.collatz_conjecture.R3.H1.R4.H2.R3.lean
+fae9a3a3eecf0f3828d38f6b5fb9c437b59ea5459d2e2f0c96d774645d567434  ./CommonTarget.lean
+8e8c9433a8ec134d74ef582389010c5d6beb723e4bb8cf9fc922e0dcd6b2dcee  ./CycleModThree.lean
+
+The generic module compiled independently with its original imports. The
+remaining declaration audits used focused imports, the verbatim pinned
+ordinary Collatz definition, and the exact merged hypotheses. The focused
+replay writes the root declaration's quantified type explicitly. The current
+Left to Solve linter reported ok for both final submission files. Full
+checker verdict and merge status are tracked on the batch pull request.
