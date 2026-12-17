@@ -2,7 +2,7 @@
   "author": "Ilakkuvaselvi Manoharan",
   "affiliation": "Independent Researcher, Naperville, Illinois, USA",
   "orcid": "0009-0008-8073-5416",
-  "scope": "Changed research files and available toolchain files at exact public revisions.",
+  "scope": "Exact changed research files and available toolchain files at each public revision. Optional configuration paths absent at a revision are listed when checked.",
   "pull_requests": [
     {
       "repository": "ilakkmanoharan/cslib-frontier",
@@ -36,14 +36,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "567258c8999ff436b049a3e9f22c5a2658959efe606a67e03bacdc4f1ca2a753",
               "bytes": 3493,
@@ -58,8 +50,18 @@
               "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e/lakefile.toml",
               "archive_path": "blobs/32/32b5abd550da3b86802fe60841267f9d624c2d6e36a8d0b7072a3d9e19e97960",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/f05df3c35c35ffc9f64b8a090ab9d46589d1c82e/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         },
         {
           "version": "v2",
@@ -70,19 +72,20 @@
           "source": "https://github.com/ilakkmanoharan/cslib-frontier/commit/9eeea9edbe767409c0a06a606cb1b31c0e48bccd",
           "files": [
             {
+              "path": "CslibFrontier.lean",
+              "git_blob": "cbd1204646c495f5d6f5387cdda62cb4d13350fa",
+              "sha256": "a310504483c4bbbf9a11d0a2c160c70e9e29084ca12914e49e47b98217e8cfab",
+              "bytes": 1377825,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/9eeea9edbe767409c0a06a606cb1b31c0e48bccd/CslibFrontier.lean",
+              "archive_path": "blobs/a3/a310504483c4bbbf9a11d0a2c160c70e9e29084ca12914e49e47b98217e8cfab.gz",
+              "encoding": "gzip"
+            },
+            {
               "path": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
               "sha256": "695ee4762d7d9cdadb51a0a8676a3d9616babe9d42a9e67848ee2c6c41708567",
               "bytes": 16100,
               "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/9eeea9edbe767409c0a06a606cb1b31c0e48bccd/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
               "archive_path": "blobs/69/695ee4762d7d9cdadb51a0a8676a3d9616babe9d42a9e67848ee2c6c41708567",
-              "encoding": "raw"
-            },
-            {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/9eeea9edbe767409c0a06a606cb1b31c0e48bccd/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
               "encoding": "raw"
             },
             {
@@ -100,8 +103,18 @@
               "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/9eeea9edbe767409c0a06a606cb1b31c0e48bccd/lakefile.toml",
               "archive_path": "blobs/32/32b5abd550da3b86802fe60841267f9d624c2d6e36a8d0b7072a3d9e19e97960",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/9eeea9edbe767409c0a06a606cb1b31c0e48bccd/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         },
         {
           "version": "v3",
@@ -112,14 +125,6 @@
           "source": "https://github.com/ilakkmanoharan/cslib-frontier/commit/fdbaa867e6262547e6cab79655b120389d5c31b8",
           "files": [
             {
-              "path": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
-              "sha256": "5dbb41b99c45696ba6f375125527ca32ddd98f2ba7872c1d517a5d6e9c6d2225",
-              "bytes": 16103,
-              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/fdbaa867e6262547e6cab79655b120389d5c31b8/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
-              "archive_path": "blobs/5d/5dbb41b99c45696ba6f375125527ca32ddd98f2ba7872c1d517a5d6e9c6d2225",
-              "encoding": "raw"
-            },
-            {
               "path": "CslibFrontier.lean",
               "sha256": "a310504483c4bbbf9a11d0a2c160c70e9e29084ca12914e49e47b98217e8cfab",
               "bytes": 1377825,
@@ -128,11 +133,11 @@
               "encoding": "gzip"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/fdbaa867e6262547e6cab79655b120389d5c31b8/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "path": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+              "sha256": "5dbb41b99c45696ba6f375125527ca32ddd98f2ba7872c1d517a5d6e9c6d2225",
+              "bytes": 16103,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/fdbaa867e6262547e6cab79655b120389d5c31b8/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+              "archive_path": "blobs/5d/5dbb41b99c45696ba6f375125527ca32ddd98f2ba7872c1d517a5d6e9c6d2225",
               "encoding": "raw"
             },
             {
@@ -150,8 +155,18 @@
               "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/fdbaa867e6262547e6cab79655b120389d5c31b8/lakefile.toml",
               "archive_path": "blobs/32/32b5abd550da3b86802fe60841267f9d624c2d6e36a8d0b7072a3d9e19e97960",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/fdbaa867e6262547e6cab79655b120389d5c31b8/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -187,14 +202,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/576fcef1f99228ea667a975c47281e9040a552f5/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "567258c8999ff436b049a3e9f22c5a2658959efe606a67e03bacdc4f1ca2a753",
               "bytes": 3493,
@@ -209,8 +216,18 @@
               "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/576fcef1f99228ea667a975c47281e9040a552f5/lakefile.toml",
               "archive_path": "blobs/32/32b5abd550da3b86802fe60841267f9d624c2d6e36a8d0b7072a3d9e19e97960",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/576fcef1f99228ea667a975c47281e9040a552f5/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         },
         {
           "version": "v2",
@@ -245,14 +262,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/30b6004f0d5180be33a79431ccef161239c28852/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "567258c8999ff436b049a3e9f22c5a2658959efe606a67e03bacdc4f1ca2a753",
               "bytes": 3493,
@@ -267,8 +276,18 @@
               "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/30b6004f0d5180be33a79431ccef161239c28852/lakefile.toml",
               "archive_path": "blobs/32/32b5abd550da3b86802fe60841267f9d624c2d6e36a8d0b7072a3d9e19e97960",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/30b6004f0d5180be33a79431ccef161239c28852/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         },
         {
           "version": "v3",
@@ -278,6 +297,33 @@
           ],
           "source": "https://github.com/ilakkmanoharan/cslib-frontier/commit/bd2e0277519c9d717177fe9656b4bdf2d26b798b",
           "files": [
+            {
+              "path": "CslibFrontier.lean",
+              "git_blob": "dc6811193cb455af3af0485035291a42a005a17a",
+              "sha256": "9e07a2b815934b2ac4715a281137566b6906a12d482fd25b4709e1364ca75c3b",
+              "bytes": 1388440,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/CslibFrontier.lean",
+              "archive_path": "blobs/9e/9e07a2b815934b2ac4715a281137566b6906a12d482fd25b4709e1364ca75c3b.gz",
+              "encoding": "gzip"
+            },
+            {
+              "path": "CslibFrontier/Logics/Propositional/CNF/SelectorCache.lean",
+              "git_blob": "c4cdb771cb01a510b1872f0cf1723a8e3731d8d0",
+              "sha256": "cd96937dfda066722f4f8c265e096ee92fbed1404c4de4c95f63f2ff22be6330",
+              "bytes": 5741,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/CslibFrontier/Logics/Propositional/CNF/SelectorCache.lean",
+              "archive_path": "blobs/cd/cd96937dfda066722f4f8c265e096ee92fbed1404c4de4c95f63f2ff22be6330",
+              "encoding": "raw"
+            },
+            {
+              "path": "CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+              "git_blob": "04573c60f471bb257c4bcf73e177a0ff28f28c69",
+              "sha256": "b699679debcfdf6a0d45c25d213fb4bcc0ffb898187e6c72c4e905b5abb1fc18",
+              "bytes": 18269,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/CslibFrontier/Logics/Propositional/CNF/SelectorResidual.lean",
+              "archive_path": "blobs/b6/b699679debcfdf6a0d45c25d213fb4bcc0ffb898187e6c72c4e905b5abb1fc18",
+              "encoding": "raw"
+            },
             {
               "path": "CslibFrontierResults.lean",
               "sha256": "ab9847a6ddc761bab217d982b6165d07f966a6e745347db710c58e2c51464b45",
@@ -295,14 +341,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "567258c8999ff436b049a3e9f22c5a2658959efe606a67e03bacdc4f1ca2a753",
               "bytes": 3493,
@@ -317,8 +355,27 @@
               "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/lakefile.toml",
               "archive_path": "blobs/32/32b5abd550da3b86802fe60841267f9d624c2d6e36a8d0b7072a3d9e19e97960",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
+            },
+            {
+              "path": "references.bib",
+              "git_blob": "8e68ccbf5af999f1c1f49ca0fb8a98b7983eb9c5",
+              "sha256": "f58f0253da0235872b9bfbe90fa1358087679cd5de20d252cf5e43caf131b805",
+              "bytes": 1149072,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/bd2e0277519c9d717177fe9656b4bdf2d26b798b/references.bib",
+              "archive_path": "blobs/f5/f58f0253da0235872b9bfbe90fa1358087679cd5de20d252cf5e43caf131b805.gz",
+              "encoding": "gzip"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         },
         {
           "version": "v4",
@@ -328,14 +385,6 @@
           ],
           "source": "https://github.com/ilakkmanoharan/cslib-frontier/commit/14adbfecac8d203e9d1d8a9b68d2103692374358",
           "files": [
-            {
-              "path": "CslibFrontierResults/Entries/SelectorCache.lean",
-              "sha256": "023c1a7ab3665e1c54c6b241eca9ee378b7da2f52828a418793c3427f8a9648e",
-              "bytes": 1620,
-              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/CslibFrontierResults/Entries/SelectorCache.lean",
-              "archive_path": "blobs/02/023c1a7ab3665e1c54c6b241eca9ee378b7da2f52828a418793c3427f8a9648e",
-              "encoding": "raw"
-            },
             {
               "path": "CslibFrontier.lean",
               "sha256": "9e07a2b815934b2ac4715a281137566b6906a12d482fd25b4709e1364ca75c3b",
@@ -369,11 +418,11 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "path": "CslibFrontierResults/Entries/SelectorCache.lean",
+              "sha256": "023c1a7ab3665e1c54c6b241eca9ee378b7da2f52828a418793c3427f8a9648e",
+              "bytes": 1620,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/CslibFrontierResults/Entries/SelectorCache.lean",
+              "archive_path": "blobs/02/023c1a7ab3665e1c54c6b241eca9ee378b7da2f52828a418793c3427f8a9648e",
               "encoding": "raw"
             },
             {
@@ -391,8 +440,27 @@
               "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/lakefile.toml",
               "archive_path": "blobs/32/32b5abd550da3b86802fe60841267f9d624c2d6e36a8d0b7072a3d9e19e97960",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
+            },
+            {
+              "path": "references.bib",
+              "git_blob": "8e68ccbf5af999f1c1f49ca0fb8a98b7983eb9c5",
+              "sha256": "f58f0253da0235872b9bfbe90fa1358087679cd5de20d252cf5e43caf131b805",
+              "bytes": 1149072,
+              "public_source": "https://github.com/ilakkmanoharan/cslib-frontier/blob/14adbfecac8d203e9d1d8a9b68d2103692374358/references.bib",
+              "archive_path": "blobs/f5/f58f0253da0235872b9bfbe90fa1358087679cd5de20d252cf5e43caf131b805.gz",
+              "encoding": "gzip"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -420,14 +488,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "0f8c970a8b7c5f41aa63aefe3a7921069545b95df918850d50d6a51feaa413d8",
               "bytes": 2815,
@@ -442,8 +502,18 @@
               "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804/lakefile.lean",
               "archive_path": "blobs/aa/aaa2a60f182e3ad6f6ed453303551026c07d75946e08fe1997e1934052eaa4d4",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -471,14 +541,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "0f8c970a8b7c5f41aa63aefe3a7921069545b95df918850d50d6a51feaa413d8",
               "bytes": 2815,
@@ -493,8 +555,18 @@
               "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90/lakefile.lean",
               "archive_path": "blobs/aa/aaa2a60f182e3ad6f6ed453303551026c07d75946e08fe1997e1934052eaa4d4",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -514,14 +586,48 @@
           "source": "https://github.com/ilakkmanoharan/open-math-agents/commit/ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
           "files": [
             {
+              "path": "research/hilbert-octant-strict-basin/AXIOMS.txt",
+              "git_blob": "4261186a725394ccfd854340600746fa983e4d2a",
+              "sha256": "f3327ae90dc526ebfbdf28d4219cd849f5ac7f626776c86229b993b07ff520bf",
+              "bytes": 451,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/AXIOMS.txt",
+              "archive_path": "blobs/f3/f3327ae90dc526ebfbdf28d4219cd849f5ac7f626776c86229b993b07ff520bf",
+              "encoding": "raw"
+            },
+            {
+              "path": "research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+              "git_blob": "cb35b1e3f96a888379117d99c5d45d9f58433c62",
+              "sha256": "88ef12f8e78fb178b40168982f235399218c372c5d51e0e35d1677a64519e2dc",
+              "bytes": 5396,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+              "archive_path": "blobs/88/88ef12f8e78fb178b40168982f235399218c372c5d51e0e35d1677a64519e2dc",
+              "encoding": "raw"
+            },
+            {
               "path": "research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
               "sha256": "026eac6fae43156a6d6fde7ea72ed5b2520cc9769a7e5edbe718d5aba0e66903",
               "bytes": 1188,
               "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
               "archive_path": "blobs/02/026eac6fae43156a6d6fde7ea72ed5b2520cc9769a7e5edbe718d5aba0e66903",
               "encoding": "raw"
+            },
+            {
+              "path": "research/hilbert-octant-strict-basin/README.md",
+              "git_blob": "c7b0c41e3b0c020a9416d0185d9987e12db41b4a",
+              "sha256": "0286ce803bcbf98f216d9ce9140b8534e0508739704c15abad8c4f3556e9dce4",
+              "bytes": 2828,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/README.md",
+              "archive_path": "blobs/02/0286ce803bcbf98f216d9ce9140b8534e0508739704c15abad8c4f3556e9dce4",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [
+            "lean-toolchain",
+            "lake-manifest.json",
+            "lakefile.lean",
+            "lakefile.toml"
+          ],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -539,7 +645,24 @@
             "4224759b0d5aeb71f2ba049f19f1ed10ad532876"
           ],
           "source": "https://github.com/ilakkmanoharan/open-math-agents/commit/00323b08f966f3d47fa660d1e8818e0416166ab5",
-          "files": []
+          "files": [
+            {
+              "path": "proofs/mo-302997.lean",
+              "git_blob": "80f85393b522bcf8b034df20284b208d05f7076c",
+              "sha256": "69f3b39407171472debdc5feaed93725d533e63210ce21350cbe8e04f4f4f947",
+              "bytes": 2387,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/00323b08f966f3d47fa660d1e8818e0416166ab5/proofs/mo-302997.lean",
+              "archive_path": "blobs/69/69f3b39407171472debdc5feaed93725d533e63210ce21350cbe8e04f4f4f947",
+              "encoding": "raw"
+            }
+          ],
+          "absent_optional_paths": [
+            "lean-toolchain",
+            "lake-manifest.json",
+            "lakefile.lean",
+            "lakefile.toml"
+          ],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -557,7 +680,24 @@
             "3b52fc35726500aa963fd78171c17ca402b8dc47"
           ],
           "source": "https://github.com/ilakkmanoharan/open-math-agents/commit/71035eb73076234c1b13757ceae3a93a1aeef317",
-          "files": []
+          "files": [
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "git_blob": "87fa542d066ad2f4ed404e11aaf9706d4f0bfacb",
+              "sha256": "212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "bytes": 4034,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/71035eb73076234c1b13757ceae3a93a1aeef317/research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "archive_path": "blobs/21/212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "encoding": "raw"
+            }
+          ],
+          "absent_optional_paths": [
+            "lean-toolchain",
+            "lake-manifest.json",
+            "lakefile.lean",
+            "lakefile.toml"
+          ],
+          "unavailable_optional_paths": []
         },
         {
           "version": "v2",
@@ -566,7 +706,33 @@
             "71035eb73076234c1b13757ceae3a93a1aeef317"
           ],
           "source": "https://github.com/ilakkmanoharan/open-math-agents/commit/9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-          "files": []
+          "files": [
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+              "git_blob": "cd8285b03589b59741b2b2ec93992fbfe6b367b0",
+              "sha256": "907c39f6375262fe92607aacb7ecca25e1598ef574710e86fe84dcb8e5b620c4",
+              "bytes": 1184,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/9ae4ba45b6186716be9a9efc4bc8a19144afa8ea/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+              "archive_path": "blobs/90/907c39f6375262fe92607aacb7ecca25e1598ef574710e86fe84dcb8e5b620c4",
+              "encoding": "raw"
+            },
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "git_blob": "87fa542d066ad2f4ed404e11aaf9706d4f0bfacb",
+              "sha256": "212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "bytes": 4034,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/9ae4ba45b6186716be9a9efc4bc8a19144afa8ea/research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "archive_path": "blobs/21/212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "encoding": "raw"
+            }
+          ],
+          "absent_optional_paths": [
+            "lean-toolchain",
+            "lake-manifest.json",
+            "lakefile.lean",
+            "lakefile.toml"
+          ],
+          "unavailable_optional_paths": []
         },
         {
           "version": "v3",
@@ -583,8 +749,33 @@
               "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
               "archive_path": "blobs/90/907c39f6375262fe92607aacb7ecca25e1598ef574710e86fe84dcb8e5b620c4",
               "encoding": "raw"
+            },
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "git_blob": "87fa542d066ad2f4ed404e11aaf9706d4f0bfacb",
+              "sha256": "212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "bytes": 4034,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "archive_path": "blobs/21/212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "encoding": "raw"
+            },
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.md",
+              "git_blob": "5efccde44f6c6b4105d17aae030477567729fa7f",
+              "sha256": "c6720d8fe639cabba0f12c0e52de3927f6ad330495078358f8690c25ed6b2ddb",
+              "bytes": 3580,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.md",
+              "archive_path": "blobs/c6/c6720d8fe639cabba0f12c0e52de3927f6ad330495078358f8690c25ed6b2ddb",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [
+            "lean-toolchain",
+            "lake-manifest.json",
+            "lakefile.lean",
+            "lakefile.toml"
+          ],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -612,14 +803,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "0f8c970a8b7c5f41aa63aefe3a7921069545b95df918850d50d6a51feaa413d8",
               "bytes": 2815,
@@ -634,8 +817,18 @@
               "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d/lakefile.lean",
               "archive_path": "blobs/aa/aaa2a60f182e3ad6f6ed453303551026c07d75946e08fe1997e1934052eaa4d4",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -663,14 +856,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/f588388f1d03eb371cd68cc64d937679c8a8818a/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "0f8c970a8b7c5f41aa63aefe3a7921069545b95df918850d50d6a51feaa413d8",
               "bytes": 2815,
@@ -685,8 +870,18 @@
               "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/f588388f1d03eb371cd68cc64d937679c8a8818a/lakefile.lean",
               "archive_path": "blobs/aa/aaa2a60f182e3ad6f6ed453303551026c07d75946e08fe1997e1934052eaa4d4",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/f588388f1d03eb371cd68cc64d937679c8a8818a/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -714,14 +909,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/9d84104eaaaf287f171512852799acd668552067/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "0f8c970a8b7c5f41aa63aefe3a7921069545b95df918850d50d6a51feaa413d8",
               "bytes": 2815,
@@ -736,8 +923,18 @@
               "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/9d84104eaaaf287f171512852799acd668552067/lakefile.lean",
               "archive_path": "blobs/aa/aaa2a60f182e3ad6f6ed453303551026c07d75946e08fe1997e1934052eaa4d4",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/9d84104eaaaf287f171512852799acd668552067/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -765,14 +962,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/6b8840731b8a7dca26b368b49e193dbcc4060616/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "0f8c970a8b7c5f41aa63aefe3a7921069545b95df918850d50d6a51feaa413d8",
               "bytes": 2815,
@@ -787,8 +976,18 @@
               "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/6b8840731b8a7dca26b368b49e193dbcc4060616/lakefile.lean",
               "archive_path": "blobs/aa/aaa2a60f182e3ad6f6ed453303551026c07d75946e08fe1997e1934052eaa4d4",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/6b8840731b8a7dca26b368b49e193dbcc4060616/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -816,14 +1015,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/a8cafc69b1ff294dc83b140695ab9c38fea02f7b/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "0f8c970a8b7c5f41aa63aefe3a7921069545b95df918850d50d6a51feaa413d8",
               "bytes": 2815,
@@ -838,8 +1029,18 @@
               "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/a8cafc69b1ff294dc83b140695ab9c38fea02f7b/lakefile.lean",
               "archive_path": "blobs/aa/aaa2a60f182e3ad6f6ed453303551026c07d75946e08fe1997e1934052eaa4d4",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/a8cafc69b1ff294dc83b140695ab9c38fea02f7b/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -867,14 +1068,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "0f8c970a8b7c5f41aa63aefe3a7921069545b95df918850d50d6a51feaa413d8",
               "bytes": 2815,
@@ -889,8 +1082,18 @@
               "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5/lakefile.lean",
               "archive_path": "blobs/aa/aaa2a60f182e3ad6f6ed453303551026c07d75946e08fe1997e1934052eaa4d4",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     },
@@ -926,14 +1129,6 @@
               "encoding": "raw"
             },
             {
-              "path": "lean-toolchain",
-              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "bytes": 29,
-              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/2714a908b34805f0b3e9acee325564d5e12fafc4/lean-toolchain",
-              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
-              "encoding": "raw"
-            },
-            {
               "path": "lake-manifest.json",
               "sha256": "0f8c970a8b7c5f41aa63aefe3a7921069545b95df918850d50d6a51feaa413d8",
               "bytes": 2815,
@@ -948,8 +1143,18 @@
               "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/2714a908b34805f0b3e9acee325564d5e12fafc4/lakefile.lean",
               "archive_path": "blobs/aa/aaa2a60f182e3ad6f6ed453303551026c07d75946e08fe1997e1934052eaa4d4",
               "encoding": "raw"
+            },
+            {
+              "path": "lean-toolchain",
+              "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "bytes": 29,
+              "public_source": "https://github.com/ilakkmanoharan/mathlib4/blob/2714a908b34805f0b3e9acee325564d5e12fafc4/lean-toolchain",
+              "archive_path": "blobs/dd/dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+              "encoding": "raw"
             }
-          ]
+          ],
+          "absent_optional_paths": [],
+          "unavailable_optional_paths": []
         }
       ]
     }

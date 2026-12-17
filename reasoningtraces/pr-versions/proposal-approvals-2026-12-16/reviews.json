@@ -18,11 +18,8 @@
     "merged": 0
   },
   "reconciliation": {
-    "private_archive_pinned_url": "https://github.com/ilakkmanoharan/LemmaPilot/tree/197eab71dc5900a48d37d3f460c682d0645f46f9/previous%20versions/workspace-archive/records/lefttosolve2/open-math-agents",
     "public_version_index_pinned_url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/reasoningtraces/pr-versions/version-graph.json",
-    "matching_private_records": 30,
-    "matching_public_records": 30,
-    "older_activity_exports_lacking_review": 30
+    "matching_public_records": 30
   },
   "records": [
     {
@@ -72,11 +69,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241198/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -127,11 +119,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241598/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -182,11 +169,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248223/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -237,11 +219,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241599/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -298,11 +275,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241600/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -363,11 +335,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241601/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -420,11 +387,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241603/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -477,11 +439,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241604/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -539,11 +496,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241606/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -596,11 +548,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241983/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -655,11 +602,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241984/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -713,11 +655,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/241985/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -769,11 +706,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242554/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -824,11 +756,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242558/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -879,11 +806,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242559/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -942,11 +864,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242562/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1002,11 +919,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242564/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1057,11 +969,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242568/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1117,11 +1024,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242570/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1174,11 +1076,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242571/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1231,11 +1128,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242572/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1293,11 +1185,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242573/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1350,11 +1237,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242578/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1405,11 +1287,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/242580/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1463,11 +1340,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248191/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1522,11 +1394,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248192/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1583,11 +1450,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248273/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1647,11 +1509,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248275/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1708,11 +1565,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/248283/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
@@ -1763,11 +1615,6 @@
       },
       "requested_corrections": [],
       "archive": {
-        "lemma_pilot": {
-          "path": "previous versions/workspace-archive/records/lefttosolve2/open-math-agents/273327/v1/review.md",
-          "commit": "197eab71dc5900a48d37d3f460c682d0645f46f9",
-          "verified_exact_approval": true
-        },
         "lemma_lib": {
           "path": "reasoningtraces/pr-versions/version-graph.json",
           "commit": "433705084919ac05205fc59930bcc699b32e128d",
