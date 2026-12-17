@@ -25,4 +25,4 @@ Replay the proofs in GitHub Codespaces with Lean 4.33.1 and Mathlib `0df444a360e
 bash verify.sh PINNED_SOURCES MATHLIB_PROJECT PATH_TO_CANDIDATE
 ```
 
-The linter audit of a prospective candidate uses a fixture containing the proposed prerequisites. Upstream registration and checker acceptance are separate observations.
+`NATIVE-CHECK.txt` records a second Codespaces run using the original imports and the pinned Left to Solve `tools/check.sh`. To reproduce it, use a disposable checkout of the pinned Formal Conjectures commit with the Mathlib cache and a checkout of the listed checker pin. Stage the two exact prerequisite files from #305626 and the four candidates under the checker’s `reductions/` directory. From the checker checkout, run `OMA_FC=FORMAL_CONJECTURES OMA_LINT_MERGED=1 bash tools/check.sh reductions/CANDIDATE.lean VERDICT.json` for each candidate. All four local checker runs passed the exact-target guard and the axiom audit. The catalogue still needs to register the parent hypotheses before the four follow-ups can be filed upstream.
