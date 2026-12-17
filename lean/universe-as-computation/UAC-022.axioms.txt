@@ -1,0 +1,14 @@
+GitHub Codespaces kernel verification, December 16, 2026
+
+LemmaLib checkout 11ed31dd966487e5786705fd53d16f3bf57146d5
+Lean 4.33.1 · Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Reproduce in lean/universe-as-computation after lake build.
+lake env lean -j 2 -DElab.async=false -DwarningAsError=true UAC022.lean
+
+Source SHA-256 da4bdb60af03ff371f1d7f518d5b808a7f31ca5e68b77f424a90d104ca0aeb3d
+Lean output SHA-256 dea1dc0f3ab9cbb8abc9e3b555e4239319e4eec53680a91fd2610ba1a9071909
+
+'UniverseAsComputation.composeIntertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.composeStrongLumpable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.composeUniqueKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.finiteThreeStageExample' depends on axioms: [propext, Classical.choice, Quot.sound]
