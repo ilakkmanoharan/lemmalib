@@ -1,0 +1,20 @@
+GitHub Codespaces, 2026-12-16
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib revision: 0df444a360eaa60ab8c11dca51a86af692955474
+SymbolicCollatz.lean SHA-256: 212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939
+ParityWord.lean SHA-256: e78f39b60dda6c9252e01614ae3cb9a975340dee7e347fb373b2d7994b983ed6
+Descent.lean SHA-256: f42772ef7de6dc3ffe58f6031d45dd3fd7aaffda9e3780d183cc971817dfc595
+Exit status: 0
+
+'UniverseAsComputation.SymbolicCollatz.finiteParityPrecision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.SymbolicCollatz.fixedPowerTwoObstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniverseAsComputation.SymbolicCollatz.noFixedPowerTwoFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.SymbolicCollatz.reachesTargetOfStrictDescent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniverseAsComputation.SymbolicCollatz.shortcutReachesOneOfStrictDescent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

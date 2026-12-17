@@ -1,0 +1,11 @@
+GitHub Codespaces
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+No warnings under -DwarningAsError=true.
+
+Fractal59.lean commit ce7bda42ac3a58215bc873d59582a1e3433f8ed6
+Fractal59.lean SHA-256 9a17240cd94b992026f0a332810d6cbc38b9cafdc2d9cef33dc0ddd509cebfbd
+OctantBoundary.lean SHA-256 00ab945e594b29f4388d511185ba2ba893cd35d336dd6e2c069de34b9e8ee24f
+
+'HilbertOctantBasin.boundary_first_block_grows' does not depend on any axioms
+'HilbertOctantBasin.boundary_no_early_entry' depends on axioms: [propext, Quot.sound]
+'HilbertOctantBasin.boundary_entry' depends on axioms: [propext, Quot.sound]

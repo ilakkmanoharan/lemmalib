@@ -1,0 +1,109 @@
+# Resolution replay and the pigeonhole principle
+
+Research for the Left to Solve problem `ComplexityTheory.P_ne_NP`.
+
+The replay model turns a refutation built from ordinary steps and cached local
+resolution proofs into ordinary DAG resolution. Its line budget is
+`A + (M + 1) * 2^s`, with `A` ordinary candidate clauses, `M` renamed clause
+bodies, and a common guard footprint of `s` literal occurrences.
+
+The Lean files define the unary pigeonhole CNF for `n+1` pigeons and `n` holes,
+check the row-major variable encoding, count input clause and literal
+occurrences, and prove unsatisfiability. The theorem
+`SatResolutionPigeonhole.transfer` converts any all-line lower bound `L` for
+pure resolution into the replay lower bound `L - inputClauseCount`.
+`SatResolutionPigeonhole.superpolynomialReplay` then proves the
+superpolynomial transfer, including the adjustment for input axiom lines.
+
+The theorem `SatResolutionRestriction.pigeonholeSuperpolynomialResolution`
+discharges that source premise inside Lean. For the formula with `n` holes,
+`pigeonholeExponentialOfLe` gives a lower bound of `2^m` inference lines
+whenever `m ≥ 1` and `144*m ≤ n`. The theorem
+`pigeonholeSuperpolynomialReplay` instantiates the replay transfer using the
+proved source bound. These results concern resolution and this replay model.
+P versus NP remains open.
+
+The proof follows the critical-assignment and restriction approach of
+[Beame and Pitassi](https://homes.cs.washington.edu/~beame/papers/focsclause.pdf)
+to [Haken's lower bound](https://doi.org/10.1016/0304-3975%2885%2990144-6).
+
+## Reproduce
+
+Run `sh check.sh` with Lean 4.33.1 on PATH, or pass the absolute path to Lean as
+the first argument. The check compiles all modules with trust level zero using
+only Lean's bundled Std library. The printed axiom dependencies are
+`propext`, `Classical.choice` where needed, and `Quot.sound`.
+
+- `SatResolutionCache.lean` transports and lifts individual cache proofs.
+- `SatResolutionDag.lean` assembles and shares their proof lines.
+- `SatResolutionSlice.lean` trims guards, bounds the output, and removes weakening.
+- `SatResolutionParameters.lean` gives exact line counts for a smaller unit-propagation family.
+- `SatResolutionPigeonhole.lean` formalizes the unary encoding and the lower-bound transfer.
+
+- `SatResolutionCritical.lean` verifies monotone expansion, the width bottleneck,
+  and the greedy counting inequality.
+- `SatResolutionRestriction.lean` transports the full inference DAG to each
+  smaller grid, preserves the empty clause and the axiom condition, and derives
+  the exponential and superpolynomial bounds.
+
+At a fixed width threshold the greedy restriction removes at least a
+`1/72` fraction of the tracked wide lines in the range used by the proof.
+For every 72 restrictions the surviving count is at most half the initial
+count of that block. The smaller grid still has a wide line by the width
+bottleneck. Reversing the count gives the exponential bound.
+
+## Bounded-fan-in semantic clause proofs
+
+The DAG proof now allows an arbitrary fan-in bound `r`. A derived clause can
+follow by any rule sound on the critical matchings, which includes ordinary
+Boolean semantic entailment from the same premises. The root bound for this
+system is at least `2^m` inference lines when
+`4(r+1)(2r+3)m ≤ n`, where `n` is the number of holes. This specializes to
+`144*m ≤ n` at fan-in three.
+
+`SatResolutionStrong.lean` checks admissibility of the usual functionality
+and onto axioms, the exponential bound with both sets of axioms, and a
+growing-fan-in family. For positive `k), that family allows `k` premises,
+uses at most `12(k+1)^3` holes, and still needs at least `2^k` lines.
+If fan-in can cover the entire input, one semantic inference suffices.
+The bound measures clausal inference lines under the stated fan-in condition.
+
+## Reverse unit propagation
+
+`SatResolutionRup.lean` models RUP with explicit propagation reasons,
+deletions, and tautological additions. The hypotheses of a RUP check are the
+negated literals of the proposed clause. The budget counts assignments of
+fresh unit literals made during propagation. It excludes the assumptions,
+deletions, tautologies, and checks that detect an already falsified clause.
+
+Backward conflict analysis compiles a RUP refutation to a pure-resolution DAG
+with at most one inference per propagated unit. A RUP addition that detects a
+conflict immediately can reuse an available subclause at zero cost. Conversely,
+each pure-resolution inference is a RUP addition using at most one propagated
+unit. Thus the two proof systems admit refutations under exactly the same
+budgets with this accounting.
+
+For unary PHP with `n` holes and any positive `m` satisfying `144*m ≤ n`,
+the total propagated-unit count is at least `2^m`. The Lean development also
+checks the superpolynomial corollary. This result is about the RUP
+unit-propagation budget.
+
+For the RUP definition, see Baek, Carneiro and Heule,
+[FRAT](https://www.cs.cmu.edu/~mheule/publications/FRAT-TACAS.pdf), §2.
+
+## RUP clause additions with fresh variables
+
+`SatResolutionRupAdditions.lean` leaves learned clauses free to use any
+natural-number variable index. It fixes all variables outside the input
+vocabulary to false, drops satisfied clauses, and removes fixed false literals.
+The restricted RUP check either preserves the remaining propagations or finds
+an earlier conflict. Deletions and tautological additions are preserved by
+this projection.
+
+Each projected addition propagates at most one unit for each input variable,
+regardless of the variable indices or number of fresh variables in the source
+proof. On unary PHP with `n` holes and `a` clause additions, Lean verifies
+`2^m ≤ a*(n+1)*n` for positive `m` with `144*m ≤ n`. Consequently
+`a ≥ 2^(n/288)` for `n ≥ 9216`, with integer division in the exponent.
+The original addition count charges learned and tautological clauses, and
+deletions are free.

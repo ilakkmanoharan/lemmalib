@@ -1,0 +1,31 @@
+{
+  "sha": "d58a9b9914549f4456b4b589d5932c4bd99c2918",
+  "node_id": "C_kwDOWEqfMNoAKGQ1OGE5Yjk5MTQ1NDlmNDQ1NmI0YjU4OWQ1OTMyYzRiZDk5YzI5MTg",
+  "api_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/d58a9b9914549f4456b4b589d5932c4bd99c2918",
+  "public_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/d58a9b9914549f4456b4b589d5932c4bd99c2918",
+  "author": {
+    "name": "ilakkmanoharan",
+    "date": "2026-12-05T15:10:19Z"
+  },
+  "committer": {
+    "name": "ilakkmanoharan",
+    "date": "2026-12-05T15:10:19Z"
+  },
+  "tree": {
+    "sha": "c7718cb6a14b892aa4c4ab0a830d4bf6dc77d5b4",
+    "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/c7718cb6a14b892aa4c4ab0a830d4bf6dc77d5b4"
+  },
+  "parents": [
+    {
+      "sha": "aa0e8fbe7753c9af50c61a4d39e8f4125feea18a",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/aa0e8fbe7753c9af50c61a4d39e8f4125feea18a",
+      "html_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/aa0e8fbe7753c9af50c61a4d39e8f4125feea18a"
+    }
+  ],
+  "message": "Bound RUP clause additions even with fresh variables",
+  "signature": {
+    "github_verified": false,
+    "github_reason": "unsigned"
+  },
+  "scope": "Selected provenance fields from the public Git commit API. Git author and committer email addresses and raw signature payload are omitted from these display metadata."
+}

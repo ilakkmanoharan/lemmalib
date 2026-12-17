@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-17T00:34:13Z",
+  "environment": "GitHub Codespaces",
+  "status": "passed",
+  "verified": {
+    "public_commit_and_parent_chains": 2,
+    "git_tree_objects_rehashed": 10,
+    "complete_file_blobs_rehashed": 6,
+    "sha256_digests_recomputed": 6
+  },
+  "scope": "GitHub API commit and parent relationships, independently recomputed Git tree and blob object IDs, and SHA-256 of the stored file bytes. No new Lean build was performed."
+}

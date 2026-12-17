@@ -1,0 +1,2520 @@
+{
+  "schema_version": 1,
+  "source_repository": "ilakkmanoharan/lemmalib",
+  "source_commit": "433705084919ac05205fc59930bcc699b32e128d",
+  "public_version_graph": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/reasoningtraces/pr-versions/version-graph.json",
+  "public_left_to_solve_file_manifest": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/left-to-solve/manifest.json",
+  "public_historical_patch_graph": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/research/pr-versions/graph.json",
+  "graph": {
+    "public_pull_requests": 165,
+    "revision_nodes": 243,
+    "exact_commit_url_associations": 243,
+    "distinct_commit_urls": 239,
+    "malformed_or_unpinned_urls": 0,
+    "explicitly_unavailable_source_urls": 0
+  },
+  "source_copies": {
+    "method": "In GitHub Codespaces, download the exact pinned LemmaLib tree and read its published file manifest. Recompute every pinned-file SHA-256 and compare with both the manifest's origin and archive digests. Match each file's origin SHA to the owning PR/version in the public graph.",
+    "copies": 213,
+    "pr_revisions_with_stored_copies": 110,
+    "copies_associated_with_graph_nodes": 209,
+    "graph_nodes_with_stored_file_copies": 109,
+    "graph_nodes_for_which_all_manifest_listed_files_are_pinned_copies": 102,
+    "additional_exact_copies_on_owner_fork_pr_13": 4,
+    "named_file_associations": [
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 291923,
+        "head": "749b6d673c050a0b300e26577ea0dbbb10b3b878",
+        "exact": [
+          {
+            "path": "content/proposals/collatz-four-block-escape.json",
+            "archivePath": "left-to-solve/sources/upstream/291923/content/proposals/collatz-four-block-escape.json",
+            "sha256": "fc3d334a5b52eb789f6b130ebec212b2b44af30dd8a540de644514bf084d14fd",
+            "git_blob": "d2193a46f2941c0e58d0d5abe9eb6e41d09ece78",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/749b6d673c050a0b300e26577ea0dbbb10b3b878/content/proposals/collatz-four-block-escape.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 291916,
+        "head": "d834bd91466186dbcba356970fed704cec94df44",
+        "exact": [
+          {
+            "path": "reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R1.H2.R2.lean",
+            "archivePath": "left-to-solve/sources/upstream/291916/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R1.H2.R2.lean",
+            "sha256": "b49d118e588e28a593565d7e6a4a7059f7f7b87bb88e310363fab24affab2f86",
+            "git_blob": "6d86003c6af28f373aeb5191632d498eb4633afe",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/d834bd91466186dbcba356970fed704cec94df44/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R1.H2.R2.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 291799,
+        "head": "723fd6b4ede6e5711855cbea697a8b7ffcf71b73",
+        "exact": [
+          {
+            "path": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+            "archivePath": "left-to-solve/sources/upstream/291799/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+            "sha256": "70fad7a698f953822e64b6a8df62425e76c730bab34211fdb2c315ae0e916382",
+            "git_blob": "04bfedd2bd7c757dfb15050f32351f2f22e0951a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/723fd6b4ede6e5711855cbea697a8b7ffcf71b73/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 291754,
+        "head": "c9a3cd244a0e9ef862669f790d0bae822648e17a",
+        "exact": [
+          {
+            "path": "reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R2.H2.R2.lean",
+            "archivePath": "left-to-solve/sources/upstream/291754/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R2.H2.R2.lean",
+            "sha256": "7dd04e101b1aa106d0f3a0545d9f97a35f785ac68996910aa7f18b06c504a50d",
+            "git_blob": "7bd806b2642437afea52cee3d3912eb66114e8ff",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c9a3cd244a0e9ef862669f790d0bae822648e17a/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R2.H2.R2.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 291503,
+        "head": "37e6a9e1d6b86d6e42634df25a5e2e877c2c0fea",
+        "exact": [
+          {
+            "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R2.lean",
+            "archivePath": "left-to-solve/sources/upstream/291503/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R2.lean",
+            "sha256": "5a06f1b0b410aae550eedd04c29c5bfa1fa377515ca1dd282d535828ff289e94",
+            "git_blob": "92c4b01c9e4a321e1a23abad4ef255a3d602dbd3",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/37e6a9e1d6b86d6e42634df25a5e2e877c2c0fea/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R2.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 289230,
+        "head": "7efdc657db82ff459b9a235f313c16913b88c6ac",
+        "exact": [
+          {
+            "path": "research/collatz-odd-window/Formal/AXIOMS-OddWindowArithmetic.txt",
+            "archivePath": "left-to-solve/sources/upstream/289230/research/collatz-odd-window/Formal/AXIOMS-OddWindowArithmetic.txt",
+            "sha256": "ae3f12f8d8223bc0a03e3d4eb9e55e816c03a635c9226219b9aeb28349cabce4",
+            "git_blob": "3c0a8164cef715935e5a9bd685ee45bc8f3866d6",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7efdc657db82ff459b9a235f313c16913b88c6ac/research/collatz-odd-window/Formal/AXIOMS-OddWindowArithmetic.txt"
+          },
+          {
+            "path": "research/collatz-odd-window/Formal/OddWindowArithmetic.lean",
+            "archivePath": "left-to-solve/sources/upstream/289230/research/collatz-odd-window/Formal/OddWindowArithmetic.lean",
+            "sha256": "e378eadbfd1e95df73709cfdfd491251c79e2968be70cbf35ee96d09878d105c",
+            "git_blob": "4df868a9dc28c078a011d85673d2f26a02c06d11",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7efdc657db82ff459b9a235f313c16913b88c6ac/research/collatz-odd-window/Formal/OddWindowArithmetic.lean"
+          },
+          {
+            "path": "research/collatz-odd-window/README.md",
+            "archivePath": "left-to-solve/sources/upstream/289230/research/collatz-odd-window/README.md",
+            "sha256": "3583350ee4eaea5ad0f2830f9256d5582d292f4f66f653e98c7617e14f0f4262",
+            "git_blob": "d767ad0ced4395cfe9b940f537f4e0a327b4dd1a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7efdc657db82ff459b9a235f313c16913b88c6ac/research/collatz-odd-window/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 289164,
+        "head": "2610231e9efa04e1b909b3efe8c5d828427df394",
+        "exact": [
+          {
+            "path": "research/collatz-harmonic-descent/Formal/AXIOMS-HarmonicCriterion.txt",
+            "archivePath": "left-to-solve/sources/upstream/289164/research/collatz-harmonic-descent/Formal/AXIOMS-HarmonicCriterion.txt",
+            "sha256": "6e47811e870832456045714856fc336a25bccbcdb6aca7fc9ae1a21045cfa8ed",
+            "git_blob": "e5c36d9eddf869f79679eef930499201963fe1d4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent/Formal/AXIOMS-HarmonicCriterion.txt"
+          },
+          {
+            "path": "research/collatz-harmonic-descent/Formal/HarmonicCriterion.lean",
+            "archivePath": "left-to-solve/sources/upstream/289164/research/collatz-harmonic-descent/Formal/HarmonicCriterion.lean",
+            "sha256": "471cb0b4dfd7902a8ca23cf6d6450ec67c9155b2c5c35a8817623b9820a5c487",
+            "git_blob": "bd0f7656992c3740ee7e543a585d031a56097e14",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent/Formal/HarmonicCriterion.lean"
+          },
+          {
+            "path": "research/collatz-harmonic-descent/README.md",
+            "archivePath": "left-to-solve/sources/upstream/289164/research/collatz-harmonic-descent/README.md",
+            "sha256": "27ccbdbababd65ddf683b551000a64b873a5b4d3fac8a13c091c7f5ecb470e82",
+            "git_blob": "57b0be47fb46daa8d2ebbb07bc563980b9d8be0b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 289150,
+        "head": "c0229fcdbe9d8360077fe521359a8c162ce264df",
+        "exact": [
+          {
+            "path": "research/collatz-survivor-dirichlet-energy/Formal/AXIOMS-SurvivorExhaustion.txt",
+            "archivePath": "left-to-solve/sources/upstream/289150/research/collatz-survivor-dirichlet-energy/Formal/AXIOMS-SurvivorExhaustion.txt",
+            "sha256": "510682a8ed2047f5498d98da1c14714270a1c27cae7af5c39c8c7afa6fbf7801",
+            "git_blob": "f3c4454ffe963c232329ed4dace7b40a914b23b7",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy/Formal/AXIOMS-SurvivorExhaustion.txt"
+          },
+          {
+            "path": "research/collatz-survivor-dirichlet-energy/Formal/SurvivorExhaustion.lean",
+            "archivePath": "left-to-solve/sources/upstream/289150/research/collatz-survivor-dirichlet-energy/Formal/SurvivorExhaustion.lean",
+            "sha256": "95f5dcba53e01c7a97195eec800aeebb6a6df38a9a35877186678b84724d2622",
+            "git_blob": "3866c0b2ddd93fa8816798efb68d8ec48d9c1888",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy/Formal/SurvivorExhaustion.lean"
+          },
+          {
+            "path": "research/collatz-survivor-dirichlet-energy/README.md",
+            "archivePath": "left-to-solve/sources/upstream/289150/research/collatz-survivor-dirichlet-energy/README.md",
+            "sha256": "6db8bbc1da628b0940da040642e6192703e30f64c71525baf0426fdd1e6274ef",
+            "git_blob": "0f56692a91bf7ee8139d87122b5a8dbdbbed8137",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 288015,
+        "head": "b7983166c314fff20b22af2a330c5ac7be3a6d98",
+        "exact": [
+          {
+            "path": "research/collatz-frontier-prefix-bounds/AXIOMS-PREFIX.txt",
+            "archivePath": "left-to-solve/sources/upstream/288015/research/collatz-frontier-prefix-bounds/AXIOMS-PREFIX.txt",
+            "sha256": "c5dc666e40a59055354fd34d3651f5abd3775bde0c93d58e41db984aa6ea4f8f",
+            "git_blob": "13623ca7a8181434486a4e6cd61fda38dc5a8b3a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/AXIOMS-PREFIX.txt"
+          },
+          {
+            "path": "research/collatz-frontier-prefix-bounds/AXIOMS-SMALL.txt",
+            "archivePath": "left-to-solve/sources/upstream/288015/research/collatz-frontier-prefix-bounds/AXIOMS-SMALL.txt",
+            "sha256": "4b8c4a438cffda6203897d2cd43c0598ac75879d6ae0bc2d602852d6c441f63b",
+            "git_blob": "2a966384d62e64aa05ef256e57b7c2c2fbfb2d80",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/AXIOMS-SMALL.txt"
+          },
+          {
+            "path": "research/collatz-frontier-prefix-bounds/CollatzFrontierDelay.lean",
+            "archivePath": "left-to-solve/sources/upstream/288015/research/collatz-frontier-prefix-bounds/CollatzFrontierDelay.lean",
+            "sha256": "dc66eb631256c459c69a47f84168218439770b7f2a09e6a853799f7b8b7ebc7a",
+            "git_blob": "4a3f338459ed64a15e98318dea4c7c90e1083f57",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/CollatzFrontierDelay.lean"
+          },
+          {
+            "path": "research/collatz-frontier-prefix-bounds/CollatzTailDensity.lean",
+            "archivePath": "left-to-solve/sources/upstream/288015/research/collatz-frontier-prefix-bounds/CollatzTailDensity.lean",
+            "sha256": "473654422dc1129be43f2e0e9d46c743b38539605abecf91013308150d126a15",
+            "git_blob": "74bef592684bcdf252c9b4ab2d2367b541ffe9d4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/CollatzTailDensity.lean"
+          },
+          {
+            "path": "research/collatz-frontier-prefix-bounds/PrefixBounds.lean",
+            "archivePath": "left-to-solve/sources/upstream/288015/research/collatz-frontier-prefix-bounds/PrefixBounds.lean",
+            "sha256": "fcf87d1005f243afedf61dbdaa58652b44467c925ded8d7562f858286885c807",
+            "git_blob": "bc1b4a0aec73750e5298c58bdb55d0e7a9b62c2f",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/PrefixBounds.lean"
+          },
+          {
+            "path": "research/collatz-frontier-prefix-bounds/README.md",
+            "archivePath": "left-to-solve/sources/upstream/288015/research/collatz-frontier-prefix-bounds/README.md",
+            "sha256": "67da3be69d2221a312231494e3d4b6f143db73411ba77c02b6145124346fe205",
+            "git_blob": "96c1df1c3ac2c7bb133576b9fbf693f3ea7b89f6",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/README.md"
+          },
+          {
+            "path": "research/collatz-frontier-prefix-bounds/Residue27PrefixBounds.lean",
+            "archivePath": "left-to-solve/sources/upstream/288015/research/collatz-frontier-prefix-bounds/Residue27PrefixBounds.lean",
+            "sha256": "dc6d82b30ac292e7a39bd3348e73d1ad8c9f34c3f64537229b2ab6926b6fbec8",
+            "git_blob": "3c262a4e129adb61ea588f2d4de52e3ccfb8b083",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/Residue27PrefixBounds.lean"
+          },
+          {
+            "path": "research/collatz-frontier-prefix-bounds/SmallOrbit.lean",
+            "archivePath": "left-to-solve/sources/upstream/288015/research/collatz-frontier-prefix-bounds/SmallOrbit.lean",
+            "sha256": "48dae9ded591d482792ddf6972f70544f0c912a7b0a8467fb6aac712dcf41e08",
+            "git_blob": "1977700a37503b0f1cc3e4d67f9240b75ec2590c",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/SmallOrbit.lean"
+          }
+        ],
+        "scopedFileCount": 8
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 278119,
+        "head": "cff282a91b6a81fa84d9a5214eb47380a481dc50",
+        "exact": [
+          {
+            "path": "research/collatz-cofinal-amplification/Formal/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/upstream/278119/research/collatz-cofinal-amplification/Formal/AXIOMS.txt",
+            "sha256": "799787528c7c785d821963ff096960fa590c9f72d12892eb45b5a425a9e25bd9",
+            "git_blob": "4d94b1c8b7c653defdf3e0cc64d83ce0e32e194c",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/cff282a91b6a81fa84d9a5214eb47380a481dc50/research/collatz-cofinal-amplification/Formal/AXIOMS.txt"
+          },
+          {
+            "path": "research/collatz-cofinal-amplification/Formal/SurplusCounting.lean",
+            "archivePath": "left-to-solve/sources/upstream/278119/research/collatz-cofinal-amplification/Formal/SurplusCounting.lean",
+            "sha256": "7856d1d54bba41653c5e3d2f9f5b5c819ea3c9433a9be89790b73efe3a2b16b3",
+            "git_blob": "48b4e5ccc811df04ff0c2277dc51a016577d91cd",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/cff282a91b6a81fa84d9a5214eb47380a481dc50/research/collatz-cofinal-amplification/Formal/SurplusCounting.lean"
+          },
+          {
+            "path": "research/collatz-cofinal-amplification/README.md",
+            "archivePath": "left-to-solve/sources/upstream/278119/research/collatz-cofinal-amplification/README.md",
+            "sha256": "97de46b9f76508dc8a13e87541d9572614e05044c4214865566945b8e06f25d9",
+            "git_blob": "f43593f7ea3d523d936bd0eaaa445631dbbcff1e",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/cff282a91b6a81fa84d9a5214eb47380a481dc50/research/collatz-cofinal-amplification/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 278116,
+        "head": "df26e7a60c1291058c6614265e0d2875f155fd88",
+        "exact": [
+          {
+            "path": "research/collatz-maximal-halving-blocks/Formal/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/upstream/278116/research/collatz-maximal-halving-blocks/Formal/AXIOMS.txt",
+            "sha256": "3ab5fc05abb2fe48bad58246cecb2f854d48b9b7f21fef72686ce0bdf349670d",
+            "git_blob": "d7041652d806f205b102029a7d26bfd6ba50c9d0",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/df26e7a60c1291058c6614265e0d2875f155fd88/research/collatz-maximal-halving-blocks/Formal/AXIOMS.txt"
+          },
+          {
+            "path": "research/collatz-maximal-halving-blocks/Formal/CollatzHalvingBlocks.lean",
+            "archivePath": "left-to-solve/sources/upstream/278116/research/collatz-maximal-halving-blocks/Formal/CollatzHalvingBlocks.lean",
+            "sha256": "d219ebe141c2f5eaff28ce28c0afbaad40215d0619aab901a2d2c8ce557ae3da",
+            "git_blob": "2827e403b49c8dbac3de29d1a886deaa9b3b2c38",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/df26e7a60c1291058c6614265e0d2875f155fd88/research/collatz-maximal-halving-blocks/Formal/CollatzHalvingBlocks.lean"
+          },
+          {
+            "path": "research/collatz-maximal-halving-blocks/README.md",
+            "archivePath": "left-to-solve/sources/upstream/278116/research/collatz-maximal-halving-blocks/README.md",
+            "sha256": "f7fedbcc3a813891f1a3945487b0b39e12e2998c2875b779167067b9690d486a",
+            "git_blob": "f5119dd696a3ee390582dc8a755c3313eb8d1ba5",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/df26e7a60c1291058c6614265e0d2875f155fd88/research/collatz-maximal-halving-blocks/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 278106,
+        "head": "1463adbc54cd37a39439412615693e148c88ef78",
+        "exact": [
+          {
+            "path": "research/collatz-log-potential-fixed-horizon/Formal/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/upstream/278106/research/collatz-log-potential-fixed-horizon/Formal/AXIOMS.txt",
+            "sha256": "cd2cf5c6f8e6c7588cb3ab53aecbf8cc14baddc6b043254f8bc49221417e9660",
+            "git_blob": "483431c37255f396a3a4206ebc6c722ae9e328c1",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1463adbc54cd37a39439412615693e148c88ef78/research/collatz-log-potential-fixed-horizon/Formal/AXIOMS.txt"
+          },
+          {
+            "path": "research/collatz-log-potential-fixed-horizon/Formal/FixedHorizon.lean",
+            "archivePath": "left-to-solve/sources/upstream/278106/research/collatz-log-potential-fixed-horizon/Formal/FixedHorizon.lean",
+            "sha256": "76d3fb4fcf153010ac12f6654e799a207de79d4d5a6069ef700b3e6580f0b384",
+            "git_blob": "50eee57984d344c94af5cc5fbb3d10eb123a0316",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1463adbc54cd37a39439412615693e148c88ef78/research/collatz-log-potential-fixed-horizon/Formal/FixedHorizon.lean"
+          },
+          {
+            "path": "research/collatz-log-potential-fixed-horizon/README.md",
+            "archivePath": "left-to-solve/sources/upstream/278106/research/collatz-log-potential-fixed-horizon/README.md",
+            "sha256": "680ab7296114a3109c5f0f7375d0dd9e58c85555766b95a1a79ed03e429b0e39",
+            "git_blob": "97a8fe5dc24e965a3e087292ec09f584263d3bb0",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1463adbc54cd37a39439412615693e148c88ef78/research/collatz-log-potential-fixed-horizon/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 278104,
+        "head": "44519d3176bb51fc407086895a168689b6dac1d9",
+        "exact": [
+          {
+            "path": "research/collatz-stopped-transport/Formal/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/upstream/278104/research/collatz-stopped-transport/Formal/AXIOMS.txt",
+            "sha256": "a5774b116a55c363d2fce656dca5a4b2699913268a1af60aabc295c7f3e58137",
+            "git_blob": "8a1dcba96e9a6804c09a981e05aa8fc29e438617",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/AXIOMS.txt"
+          },
+          {
+            "path": "research/collatz-stopped-transport/Formal/StoppedTransport.lean",
+            "archivePath": "left-to-solve/sources/upstream/278104/research/collatz-stopped-transport/Formal/StoppedTransport.lean",
+            "sha256": "b45c30971e21778e24fa236b47098f4d422a4f64b245dbeac40986969b1e0738",
+            "git_blob": "e386c03b54eb881be618fd7f92cf5e420d53c55c",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/StoppedTransport.lean"
+          },
+          {
+            "path": "research/collatz-stopped-transport/README.md",
+            "archivePath": "left-to-solve/sources/upstream/278104/research/collatz-stopped-transport/README.md",
+            "sha256": "a94068a5c5b5d4f0030216543c0bd928f3992508b5989fb4ebbfcd76b9e3f4fe",
+            "git_blob": "b4825e50322e5bef0345028e190657fec44155b9",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 278103,
+        "head": "01e6f8d9a02e30d702a71c0bf9127be83173c4e4",
+        "exact": [
+          {
+            "path": "research/collatz-accelerated-survivor-cutoff/Formal/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/upstream/278103/research/collatz-accelerated-survivor-cutoff/Formal/AXIOMS.txt",
+            "sha256": "a29f5e24058d84d37953746dde6d0ffe55394d24c3e0d18ab5c82958591feec5",
+            "git_blob": "18dd2ea4aeb8569bca3634b835fbcfe3b4a4e6e4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/01e6f8d9a02e30d702a71c0bf9127be83173c4e4/research/collatz-accelerated-survivor-cutoff/Formal/AXIOMS.txt"
+          },
+          {
+            "path": "research/collatz-accelerated-survivor-cutoff/Formal/CollatzAffineSurvivors.lean",
+            "archivePath": "left-to-solve/sources/upstream/278103/research/collatz-accelerated-survivor-cutoff/Formal/CollatzAffineSurvivors.lean",
+            "sha256": "09ddb9e26a5833a7f47199bdb6009e6c153223bbbe59f81a138718e7a8e47942",
+            "git_blob": "97acdb38592c83d2e02948f35b1b4d6fa86e4479",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/01e6f8d9a02e30d702a71c0bf9127be83173c4e4/research/collatz-accelerated-survivor-cutoff/Formal/CollatzAffineSurvivors.lean"
+          },
+          {
+            "path": "research/collatz-accelerated-survivor-cutoff/README.md",
+            "archivePath": "left-to-solve/sources/upstream/278103/research/collatz-accelerated-survivor-cutoff/README.md",
+            "sha256": "03bb17554f720ddbbb51476b11347298820fed618db411fb0a315558f8a616be",
+            "git_blob": "7947b81ea62125a63e031ca3b135c4cc1fb9aaa1",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/01e6f8d9a02e30d702a71c0bf9127be83173c4e4/research/collatz-accelerated-survivor-cutoff/README.md"
+          },
+          {
+            "path": "research/collatz-accelerated-survivor-cutoff/manuscript.md",
+            "archivePath": "left-to-solve/sources/upstream/278103/research/collatz-accelerated-survivor-cutoff/manuscript.md",
+            "sha256": "344d96fe9e4567c04ccbb9b185f00d36f81cd4d91ab58ef531314e33eaa687d9",
+            "git_blob": "92d7391238818e5f9efa416d3dc25d6fde4e3948",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/01e6f8d9a02e30d702a71c0bf9127be83173c4e4/research/collatz-accelerated-survivor-cutoff/manuscript.md"
+          }
+        ],
+        "scopedFileCount": 4
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 277443,
+        "head": "c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb",
+        "exact": [
+          {
+            "path": "research/collatz-residue27-credit/CollatzTailDensity.lean",
+            "archivePath": "left-to-solve/sources/upstream/277443/research/collatz-residue27-credit/CollatzTailDensity.lean",
+            "sha256": "473654422dc1129be43f2e0e9d46c743b38539605abecf91013308150d126a15",
+            "git_blob": "74bef592684bcdf252c9b4ab2d2367b541ffe9d4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb/research/collatz-residue27-credit/CollatzTailDensity.lean"
+          },
+          {
+            "path": "research/collatz-residue27-credit/Residue27.lean",
+            "archivePath": "left-to-solve/sources/upstream/277443/research/collatz-residue27-credit/Residue27.lean",
+            "sha256": "0ba7c7d974f1673d2b1f98c3987287b2f024feed1f53f4fcc7cb67bd8fd21b48",
+            "git_blob": "a4a8372d690368782f3ab908bd488d986dac012e",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb/research/collatz-residue27-credit/Residue27.lean"
+          }
+        ],
+        "scopedFileCount": 2
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 277424,
+        "head": "8eca5a20431a137ea2ccc88fa8451e26dcafb1a7",
+        "exact": [
+          {
+            "path": "research/collatz-four-block-rigidity/FourBlockRigidity.lean",
+            "archivePath": "left-to-solve/sources/upstream/277424/research/collatz-four-block-rigidity/FourBlockRigidity.lean",
+            "sha256": "70193cb46570142cc1cf5b1c4c2df3b8dc6da31addf42ba93a12b933e98c5833",
+            "git_blob": "0280615fc1e59a1a2132f59a7e9e750e7bcdc893",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8eca5a20431a137ea2ccc88fa8451e26dcafb1a7/research/collatz-four-block-rigidity/FourBlockRigidity.lean"
+          },
+          {
+            "path": "research/collatz-four-block-rigidity/four-block-rigidity.md",
+            "archivePath": "left-to-solve/sources/upstream/277424/research/collatz-four-block-rigidity/four-block-rigidity.md",
+            "sha256": "86376ac9532af42bfdf3d59f4943380c972dbf449eef3e375c9f776b1d1b2e56",
+            "git_blob": "b64458ed2c63e347614d8d81cbd2fdf99b5a95c5",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8eca5a20431a137ea2ccc88fa8451e26dcafb1a7/research/collatz-four-block-rigidity/four-block-rigidity.md"
+          }
+        ],
+        "scopedFileCount": 2
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 277414,
+        "head": "5bd217299386dfa2a9a77ef1346bf69bdc02f686",
+        "exact": [
+          {
+            "path": "research/collatz-finite-wave-correction/FiniteCorrection.lean",
+            "archivePath": "left-to-solve/sources/upstream/277414/research/collatz-finite-wave-correction/FiniteCorrection.lean",
+            "sha256": "51070c92cb7cfa6f7db9d2b62eaa9e89da3845e5c8a796a6d9149c6c7c238bd7",
+            "git_blob": "e3bc8ba8af8f29581c3ed34973fa17e0c702555f",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5bd217299386dfa2a9a77ef1346bf69bdc02f686/research/collatz-finite-wave-correction/FiniteCorrection.lean"
+          },
+          {
+            "path": "research/collatz-finite-wave-correction/axioms.txt",
+            "archivePath": "left-to-solve/sources/upstream/277414/research/collatz-finite-wave-correction/axioms.txt",
+            "sha256": "709be7809a1f598028f33ea4a2c8a54986c846570bc097e324ad84fee6c3f5cc",
+            "git_blob": "99f94afa7866341c66808586e1c70ba5f44c83cf",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5bd217299386dfa2a9a77ef1346bf69bdc02f686/research/collatz-finite-wave-correction/axioms.txt"
+          },
+          {
+            "path": "research/collatz-finite-wave-correction/finite-correction.md",
+            "archivePath": "left-to-solve/sources/upstream/277414/research/collatz-finite-wave-correction/finite-correction.md",
+            "sha256": "109f38f0006918957085fdb89bcec24c83f57a0df9983f39284927a66606bb8d",
+            "git_blob": "fe2ad35aaaa3696afb5bf04df427a540b9426cd6",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5bd217299386dfa2a9a77ef1346bf69bdc02f686/research/collatz-finite-wave-correction/finite-correction.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 274551,
+        "head": "a6d0a4820c64bce820430065135fa1ad0c6fe886",
+        "exact": [
+          {
+            "path": "reductions/WeierstrassCurve.Affine.Rat.strongBSD.R1.lean",
+            "archivePath": "left-to-solve/sources/upstream/274551/reductions/WeierstrassCurve.Affine.Rat.strongBSD.R1.lean",
+            "sha256": "319e43a12ff3bd67b302857ccebfd69f8a251ca65db0b3229056100651fa50df",
+            "git_blob": "4ddfbe6c086abb95f3603fb6c88a2a7108dca405",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/a6d0a4820c64bce820430065135fa1ad0c6fe886/reductions/WeierstrassCurve.Affine.Rat.strongBSD.R1.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273950,
+        "head": "96308b529fe9ec192055a6d2d54960901526856d",
+        "exact": [
+          {
+            "path": "research/bsd-level32-sha-three/README.md",
+            "archivePath": "left-to-solve/sources/upstream/273950/research/bsd-level32-sha-three/README.md",
+            "sha256": "7173f38fefe344907ba0b2896dacf7258df711af9ae0ce22e3a6add75ba090d2",
+            "git_blob": "a59d0b8ab34cac4203f02b7fcb4256376f5c4cd3",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/96308b529fe9ec192055a6d2d54960901526856d/research/bsd-level32-sha-three/README.md"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273896,
+        "head": "41a21758ab48ea2d4417004034fc13ce6bdd7ff3",
+        "exact": [
+          {
+            "path": "research/bsd-level32-sha-three/AXIOMS.md",
+            "archivePath": "left-to-solve/sources/upstream/273896/research/bsd-level32-sha-three/AXIOMS.md",
+            "sha256": "b5f845a78ac8f0062ba67b1ff393fd7fda21488375d5e5d02c02a96f53bc27ae",
+            "git_blob": "7c6dc7ae2568811651785bba611259a92b7bbe8a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/AXIOMS.md"
+          },
+          {
+            "path": "research/bsd-level32-sha-three/Level32ShaCocycleReduction.lean",
+            "archivePath": "left-to-solve/sources/upstream/273896/research/bsd-level32-sha-three/Level32ShaCocycleReduction.lean",
+            "sha256": "e2735d492ee9382fe8ac19da1a641dd82733058899998d296860d482c40d6227",
+            "git_blob": "bfcc4d2030831f0392f70691486e6959e930e640",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/Level32ShaCocycleReduction.lean"
+          },
+          {
+            "path": "research/bsd-level32-sha-three/Level32ShaFormalReduction.lean",
+            "archivePath": "left-to-solve/sources/upstream/273896/research/bsd-level32-sha-three/Level32ShaFormalReduction.lean",
+            "sha256": "8e597f3a9801f317f5246c779bbfd0458fa4bdd046f6186b22edda3941244402",
+            "git_blob": "55b3ead7ddb3a08bb445f368216165cf255e4bb3",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/Level32ShaFormalReduction.lean"
+          },
+          {
+            "path": "research/bsd-level32-sha-three/Level32ThreeDivision.lean",
+            "archivePath": "left-to-solve/sources/upstream/273896/research/bsd-level32-sha-three/Level32ThreeDivision.lean",
+            "sha256": "8777b0b31d125a66612bdef71fb5904faa118561fc4e9d65c01e5d43fe4efe0f",
+            "git_blob": "b439658c28dfea4fb41b2cdf61053e4bebd7a942",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/Level32ThreeDivision.lean"
+          },
+          {
+            "path": "research/bsd-level32-sha-three/README.md",
+            "archivePath": "left-to-solve/sources/upstream/273896/research/bsd-level32-sha-three/README.md",
+            "sha256": "97bfcb3e2ac3a2b71341d39a12d168922112e6216bf3de3c3c6e2376813d90b9",
+            "git_blob": "f08ab93193f6d1a877081b16b6eba49fedc211fc",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/README.md"
+          },
+          {
+            "path": "research/bsd-level32-sha-three/RESEARCH.md",
+            "archivePath": "left-to-solve/sources/upstream/273896/research/bsd-level32-sha-three/RESEARCH.md",
+            "sha256": "c5c2e28663a6734a6933c6f559968d72afb31f8cb7b072db1a83a71a1360b979",
+            "git_blob": "108f61cc00d6af37c94a1ec49e44c7e00e0fc247",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/RESEARCH.md"
+          }
+        ],
+        "scopedFileCount": 6
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273404,
+        "head": "758248110d970c1384f40b919d27a30614fc64fa",
+        "exact": [
+          {
+            "path": "content/proposals/koch-turns-at-two-scales-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273404/content/proposals/koch-turns-at-two-scales-cycle-entry-conjecture.json",
+            "sha256": "ade9635625afdb9976325cc50219472bbf23095cdf243e3891f7bb7f35f53283",
+            "git_blob": "c5e907ff5406ef62a768dc5cda9b1d3e61e796b8",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/758248110d970c1384f40b919d27a30614fc64fa/content/proposals/koch-turns-at-two-scales-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273403,
+        "head": "24740956a2b63801d76ad118f4405e5f994600e5",
+        "exact": [
+          {
+            "path": "content/proposals/sierpinski-tetrahedron-omitted-corners-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273403/content/proposals/sierpinski-tetrahedron-omitted-corners-cycle-entry-conjecture.json",
+            "sha256": "923855c2fbc360f1aed9e41434adfce5b44b325237d9562e2ab293a3e8e1efd3",
+            "git_blob": "fce3991f21b9d1345f81b72e800cbc6621b9889c",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/24740956a2b63801d76ad118f4405e5f994600e5/content/proposals/sierpinski-tetrahedron-omitted-corners-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273400,
+        "head": "3b7db3bce247d4679c85293d7c89789a571721c1",
+        "exact": [
+          {
+            "path": "content/proposals/rauzy-substitution-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273400/content/proposals/rauzy-substitution-cycle-entry-conjecture.json",
+            "sha256": "1ca4f6f82572aef0ae47d87e71c9f12dfb6a511b70be6d01ca0e834c428f1eb1",
+            "git_blob": "5e907ae627cbaaf140bf0f8afbaa19591953f315",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/3b7db3bce247d4679c85293d7c89789a571721c1/content/proposals/rauzy-substitution-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273399,
+        "head": "b7afb23309747f96b9edfb9f81d4863f38ad30ca",
+        "exact": [
+          {
+            "path": "content/proposals/vicsek-cross-adjacency-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273399/content/proposals/vicsek-cross-adjacency-cycle-entry-conjecture.json",
+            "sha256": "f795851fb98c54df72f1efd12191b19eed90f1d47d5757289863b0e946091b1a",
+            "git_blob": "a2ae2527b1cd256531ec6f6206eeaa1faa3caa12",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7afb23309747f96b9edfb9f81d4863f38ad30ca/content/proposals/vicsek-cross-adjacency-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273398,
+        "head": "47781416ebeb1771f4ccbaf28161b1831c34827e",
+        "exact": [
+          {
+            "path": "content/proposals/paperfolding-dragon-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273398/content/proposals/paperfolding-dragon-cycle-entry-conjecture.json",
+            "sha256": "c3e887c3cea43414a14c2162b84f31aaf24b3aef370e9a8021fc2547106aebb0",
+            "git_blob": "a4105db26250df3c70728d4d781410cb21550b7f",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/47781416ebeb1771f4ccbaf28161b1831c34827e/content/proposals/paperfolding-dragon-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273396,
+        "head": "b592c024b48e6d592a993a57867f35c070358b4b",
+        "exact": [
+          {
+            "path": "content/proposals/pascal-cells-modulo-3-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273396/content/proposals/pascal-cells-modulo-3-cycle-entry-conjecture.json",
+            "sha256": "cc321fec29babda072071d1e34b653eddc6ad857d8514fa2ee7c224519f52655",
+            "git_blob": "18d9feb83f3603df8f5b0fe3b9114df9a1e9da07",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b592c024b48e6d592a993a57867f35c070358b4b/content/proposals/pascal-cells-modulo-3-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273395,
+        "head": "3e3777b2f69996ffec8a5cac683157c2c813a45a",
+        "exact": [
+          {
+            "path": "content/proposals/fibonacci-word-curve-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273395/content/proposals/fibonacci-word-curve-cycle-entry-conjecture.json",
+            "sha256": "398c40dae0dc08918c54b8622550cfd5a82f5580abdc6dd997e774e22b8e0be4",
+            "git_blob": "2d723b900aebd526ede64fc66a709fa0abbdadfe",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/3e3777b2f69996ffec8a5cac683157c2c813a45a/content/proposals/fibonacci-word-curve-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273394,
+        "head": "48058741120e3a4e17dfaab669870a697ab7078e",
+        "exact": [
+          {
+            "path": "content/proposals/bedford-mcmullen-carpet-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273394/content/proposals/bedford-mcmullen-carpet-cycle-entry-conjecture.json",
+            "sha256": "37c576edb44cf2d3e91ece46dacbf4e6e146b804df34c4601ebc9e65527e623e",
+            "git_blob": "a2d2cc2e2f8f4dbc20ed555d595e290a07fe7b51",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/48058741120e3a4e17dfaab669870a697ab7078e/content/proposals/bedford-mcmullen-carpet-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273390,
+        "head": "0bdd63d48e76d28cd1d28ea159d2d6ed6134d3b4",
+        "exact": [
+          {
+            "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-8.json",
+            "archivePath": "left-to-solve/sources/upstream/273390/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-8.json",
+            "sha256": "c869809f113eeea5d8da9a1b476996269bcb2f092da214f1e1c9fed3cbc54071",
+            "git_blob": "13ee768d0555e0de6f86c02f89e0850f15005cb5",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/0bdd63d48e76d28cd1d28ea159d2d6ed6134d3b4/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-8.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273389,
+        "head": "22a4afe23f7de297fcd746e9e1db0ffcf3003ac0",
+        "exact": [
+          {
+            "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-10.json",
+            "archivePath": "left-to-solve/sources/upstream/273389/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-10.json",
+            "sha256": "36ce89b75ece9fac6cdb3b59884dd9a1df7540f8ec00f767de2c61ec8aafc44f",
+            "git_blob": "4f16b78833c2a8ec153b46823f8e034133cebb5a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/22a4afe23f7de297fcd746e9e1db0ffcf3003ac0/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-10.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273387,
+        "head": "13383c73d85bb085b18bee02de915e15bb7e58d0",
+        "exact": [
+          {
+            "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-9.json",
+            "archivePath": "left-to-solve/sources/upstream/273387/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-9.json",
+            "sha256": "67574f8c415c99a106b6570e4515e40581fc44b3425a99e545343ac40808a199",
+            "git_blob": "41dfe2c8946abf49f6c7f9b8fa1488c6cbb13a69",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/13383c73d85bb085b18bee02de915e15bb7e58d0/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-9.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273383,
+        "head": "acc3528f1b78496a16704a67faca1b18e20e7156",
+        "exact": [
+          {
+            "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-6.json",
+            "archivePath": "left-to-solve/sources/upstream/273383/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-6.json",
+            "sha256": "1721dcdefff50e047cd0dc70e5eebb923ceb611e50ae3830c5b58aef6a4e6765",
+            "git_blob": "12262fd15f9fce8fb51d2227bc978f9017a2e723",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/acc3528f1b78496a16704a67faca1b18e20e7156/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-6.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273382,
+        "head": "ed7eee1d20d83b4048463aff9d50b9aac1e8007a",
+        "exact": [
+          {
+            "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json",
+            "archivePath": "left-to-solve/sources/upstream/273382/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json",
+            "sha256": "da240b146c9692098400e79ab824e4e01f55c1ca9ea9f6926f2cffd292381fcd",
+            "git_blob": "f0d97c33dfe7e6d1770199aa0e07a6f47a7cad67",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ed7eee1d20d83b4048463aff9d50b9aac1e8007a/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273380,
+        "head": "8c0243d4d28265f3532d0ccd607cd5b196f2916b",
+        "exact": [
+          {
+            "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-5.json",
+            "archivePath": "left-to-solve/sources/upstream/273380/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-5.json",
+            "sha256": "4ce3c564e0f1f12214aec7317dfebc6cab6d4ff47b231877bbfb67664252e881",
+            "git_blob": "e6252558470d5d442b676d53e48bde3df62d5807",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8c0243d4d28265f3532d0ccd607cd5b196f2916b/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-5.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273376,
+        "head": "7900567cf1faaa89091e7c5d3a6e090999a31509",
+        "exact": [
+          {
+            "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-3.json",
+            "archivePath": "left-to-solve/sources/upstream/273376/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-3.json",
+            "sha256": "582171c3c1c8d78c9ed44f5854ab10e3e46071e1e663e5b8ab719683e6b3e21d",
+            "git_blob": "a2e69ebde6ed4526547b5b284c9d42c930308935",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7900567cf1faaa89091e7c5d3a6e090999a31509/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-3.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273375,
+        "head": "241309ff1c65c094348645788ef99b467af7957e",
+        "exact": [
+          {
+            "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-4.json",
+            "archivePath": "left-to-solve/sources/upstream/273375/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-4.json",
+            "sha256": "3f31191548c4c5ca0e5eeb6e80b3aadfc0079806a416620a21cb633c0f2da065",
+            "git_blob": "f3b2b7eff60d06670f91f81e1ddf8b125e89f442",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/241309ff1c65c094348645788ef99b467af7957e/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-4.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273373,
+        "head": "b3941aeb1f0ad7b35f14540362910b74c56c3758",
+        "exact": [
+          {
+            "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-2.json",
+            "archivePath": "left-to-solve/sources/upstream/273373/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-2.json",
+            "sha256": "a9409425821c9d32cc891c895d1617dd9eed703d02f5c16b20f22696a824a528",
+            "git_blob": "c0fd255a5e68a59f5bba316bafd88e6b028e75ff",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b3941aeb1f0ad7b35f14540362910b74c56c3758/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-2.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273369,
+        "head": "ae31e03b00e7a7595c7693a1db5eb3f14798343c",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-10.json",
+            "archivePath": "left-to-solve/sources/upstream/273369/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-10.json",
+            "sha256": "b01bfc389fedfe08b415d04d38b2b8e10c1a764e4f0b15924368cba5d6cc4f29",
+            "git_blob": "f37aabaf038d1104721e9a4fe25cc06a03dd7765",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae31e03b00e7a7595c7693a1db5eb3f14798343c/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-10.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273368,
+        "head": "dfb575984a5f094d530d2797b0504fed87a54c0b",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-8.json",
+            "archivePath": "left-to-solve/sources/upstream/273368/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-8.json",
+            "sha256": "92252ce4b632eaf99f7b9d81dc266eab31296699f39bdd452188b587d4f99b3c",
+            "git_blob": "3a1d62df70a15fa80b8d8762e83b5bb043b81cc8",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/dfb575984a5f094d530d2797b0504fed87a54c0b/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-8.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273367,
+        "head": "b72248d7a0e2941fa187eda8569bd4666c1619d2",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-9.json",
+            "archivePath": "left-to-solve/sources/upstream/273367/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-9.json",
+            "sha256": "b821ba3122097c99ffb91de6609f249023016583cdff9d9ab8dc4645ce35847b",
+            "git_blob": "c869ac5b220c485f8772ec8956d5c494c89804af",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b72248d7a0e2941fa187eda8569bd4666c1619d2/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-9.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273360,
+        "head": "bd8add4fb5961af6221f1699dc50944ece259317",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-5.json",
+            "archivePath": "left-to-solve/sources/upstream/273360/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-5.json",
+            "sha256": "541d3cbc2ced9c5e7067dccd29b986cc8a487a9fc1cd77fea8caa204d10f1cc2",
+            "git_blob": "d6e983521c45f3fb4394c23b878e0d4deb13f0e4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/bd8add4fb5961af6221f1699dc50944ece259317/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-5.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273359,
+        "head": "686453edeb97d06a3d482c1d92c360f06439f850",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-7.json",
+            "archivePath": "left-to-solve/sources/upstream/273359/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-7.json",
+            "sha256": "bb6ecaee09a51f8421567e95741463e638ecf439ef8b8321506ecd5d1759222f",
+            "git_blob": "fdd80f77e365b888cf325e4246882e4987da54a1",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/686453edeb97d06a3d482c1d92c360f06439f850/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-7.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273358,
+        "head": "481b0a37ef09746118709a5b92526f7581f930d5",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-6.json",
+            "archivePath": "left-to-solve/sources/upstream/273358/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-6.json",
+            "sha256": "c1a7a8822ca60ac6a280725568ff642020fb75e066f6bc8c9e7025fc14b7f074",
+            "git_blob": "cac2e4df17db266e6c7fa835b1e8d1229e289d30",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/481b0a37ef09746118709a5b92526f7581f930d5/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-6.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273350,
+        "head": "445e6e137a30b1efa881b36d5ce363e7c153bff3",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-4.json",
+            "archivePath": "left-to-solve/sources/upstream/273350/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-4.json",
+            "sha256": "7165589b87a7eea06b010e6f38de04cffe7b6d58c3e006f7fd7f7335ce33f41f",
+            "git_blob": "8a5e382dd8c4387f5578faef4fda21524cfa0e30",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/445e6e137a30b1efa881b36d5ce363e7c153bff3/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-4.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273347,
+        "head": "3ec6b509f4df2369ccfacfd5e97aa1e6b88f335b",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-3.json",
+            "archivePath": "left-to-solve/sources/upstream/273347/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-3.json",
+            "sha256": "4c8cb11e1a087536859ea5668732909d6d7d70c1cc042b1c0e5f4bd251e78ae2",
+            "git_blob": "ec28ee0669b8456116664e0359ed5c714c01539d",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/3ec6b509f4df2369ccfacfd5e97aa1e6b88f335b/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-3.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273343,
+        "head": "8d80c6267e2700f59d77899dec7b50a1dd5db635",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-2.json",
+            "archivePath": "left-to-solve/sources/upstream/273343/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-2.json",
+            "sha256": "0c1797bb9fe3eda9ecadd3dcac66d653085cc0150c0060bb5f17f7cc0fb2a191",
+            "git_blob": "b5e69e73166f37133dee9fda22b74d3d62733c26",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8d80c6267e2700f59d77899dec7b50a1dd5db635/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-2.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273338,
+        "head": "00c9065f36c83bcb78fe37f4a3dba45535a30def",
+        "exact": [
+          {
+            "path": "content/proposals/binary-sierpinski-triangle-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273338/content/proposals/binary-sierpinski-triangle-cycle-entry-conjecture.json",
+            "sha256": "07f818fed0a021bc959c35e1567778a7f5e11056273a3247381756d14dd285d0",
+            "git_blob": "9e928836cc6928ba4ac7b92824ae9432250b2872",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/00c9065f36c83bcb78fe37f4a3dba45535a30def/content/proposals/binary-sierpinski-triangle-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273334,
+        "head": "047c6e30d92f48b9a9d97c94ac313459a14c1d91",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-cantor-endpoints-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273334/content/proposals/ternary-cantor-endpoints-cycle-entry-conjecture.json",
+            "sha256": "00683c09c524fd132628d65990f13cf62e0db38f52ffcb4902600719ce92be98",
+            "git_blob": "d974be9af60ce3fba9dcc830277fc18dfbde668d",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/047c6e30d92f48b9a9d97c94ac313459a14c1d91/content/proposals/ternary-cantor-endpoints-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273332,
+        "head": "d90cb9e981a26c168c48a5ec183d8832fd6f283b",
+        "exact": [
+          {
+            "path": "content/proposals/vicsek-corners-and-center-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273332/content/proposals/vicsek-corners-and-center-cycle-entry-conjecture.json",
+            "sha256": "35c9bad67ed96151384acdd691373e6fc02d8504a8fbfc254dae7009e64b3020",
+            "git_blob": "77bced2b6acdf3cd7a1b822413241cdac285d619",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/d90cb9e981a26c168c48a5ec183d8832fd6f283b/content/proposals/vicsek-corners-and-center-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 273327,
+        "head": "e979e860c8651ae372e1ef7a35a2c33cabda5caf",
+        "exact": [
+          {
+            "path": "content/proposals/hilbert-octant-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/273327/content/proposals/hilbert-octant-cycle-entry-conjecture.json",
+            "sha256": "16296e827a4d5067e785d2321148cf0c5f0fd84366e1716d240f61f1f863a77a",
+            "git_blob": "fa2830b38d73d93fd0e987fb2dda5a142c398624",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/e979e860c8651ae372e1ef7a35a2c33cabda5caf/content/proposals/hilbert-octant-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 251173,
+        "head": "09b6343b52fe3870cc05109c9b4bf48b3610b124",
+        "exact": [
+          {
+            "path": "research/collatz-repeat-residue/CollatzRepeatResidue.lean",
+            "archivePath": "left-to-solve/sources/upstream/251173/research/collatz-repeat-residue/CollatzRepeatResidue.lean",
+            "sha256": "cab9b4dfbf099430d6a2dfcbba7b461f754a5d22ed61cd0029b7a1545d2c13b4",
+            "git_blob": "8944867eef1182235f15ae4c048b92f2e62257e2",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/09b6343b52fe3870cc05109c9b4bf48b3610b124/research/collatz-repeat-residue/CollatzRepeatResidue.lean"
+          },
+          {
+            "path": "research/collatz-repeat-residue/CollatzTailDensity.lean",
+            "archivePath": "left-to-solve/sources/upstream/251173/research/collatz-repeat-residue/CollatzTailDensity.lean",
+            "sha256": "473654422dc1129be43f2e0e9d46c743b38539605abecf91013308150d126a15",
+            "git_blob": "74bef592684bcdf252c9b4ab2d2367b541ffe9d4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/09b6343b52fe3870cc05109c9b4bf48b3610b124/research/collatz-repeat-residue/CollatzTailDensity.lean"
+          },
+          {
+            "path": "research/collatz-repeat-residue/CollatzTailDensityCutoff.lean",
+            "archivePath": "left-to-solve/sources/upstream/251173/research/collatz-repeat-residue/CollatzTailDensityCutoff.lean",
+            "sha256": "48c4bcd92e4789e9b14f4dcc0f45cc0ba9acdb16f257a94a9c35af71f1c68420",
+            "git_blob": "281c327cb6b0b1e3f25e141ec30c89faa4206dfd",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/09b6343b52fe3870cc05109c9b4bf48b3610b124/research/collatz-repeat-residue/CollatzTailDensityCutoff.lean"
+          },
+          {
+            "path": "research/collatz-repeat-residue/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251173/research/collatz-repeat-residue/README.md",
+            "sha256": "c5db64104f3549bee2058076c0e256a3ce6b4577e09f9c5ee7c0441c83661409",
+            "git_blob": "5d2eede8b4045fbee15097525fe7e7bb8a354c23",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/09b6343b52fe3870cc05109c9b4bf48b3610b124/research/collatz-repeat-residue/README.md"
+          }
+        ],
+        "scopedFileCount": 4
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 251078,
+        "head": "4e15fb470ba9bdfe1077a6d66c31285f8a19b18c",
+        "exact": [
+          {
+            "path": "research/ternary-seven-cycle-least-period/CollatzMaps.lean",
+            "archivePath": "left-to-solve/sources/upstream/251078/research/ternary-seven-cycle-least-period/CollatzMaps.lean",
+            "sha256": "60e02b8fb81cf9657bc8607065c8931bad6c9c2cf5ee40beae752f11da61695d",
+            "git_blob": "ac03c195c8de8bd31f39854e5aeb76c7adc63500",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/4e15fb470ba9bdfe1077a6d66c31285f8a19b18c/research/ternary-seven-cycle-least-period/CollatzMaps.lean"
+          },
+          {
+            "path": "research/ternary-seven-cycle-least-period/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251078/research/ternary-seven-cycle-least-period/README.md",
+            "sha256": "b868d95ce46fa376856aff37bf83cd130b690a78d56024d8e1b8ae84f5e29e13",
+            "git_blob": "a43fc019dbf08e0db59b670ae4614520303ace18",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/4e15fb470ba9bdfe1077a6d66c31285f8a19b18c/research/ternary-seven-cycle-least-period/README.md"
+          },
+          {
+            "path": "research/ternary-seven-cycle-least-period/TernarySevenCycle.lean",
+            "archivePath": "left-to-solve/sources/upstream/251078/research/ternary-seven-cycle-least-period/TernarySevenCycle.lean",
+            "sha256": "86e44d060f660148bb47a71367c936f522c482ba0d24810ab7fdf4bb520d8e0f",
+            "git_blob": "cd429b7056023901f158044ac5b7e0bf8ea433e9",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/4e15fb470ba9bdfe1077a6d66c31285f8a19b18c/research/ternary-seven-cycle-least-period/TernarySevenCycle.lean"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 251065,
+        "head": "11444f53a728d8404756e9c68ba7ab81bee5ed69",
+        "exact": [
+          {
+            "path": "research/ternary-cycle-research-evidence/AXIOMS.md",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/AXIOMS.md",
+            "sha256": "4d4027e3c7f6f887bfbd715af547bda66b1a83085dbff7bc72a37558ce301588",
+            "git_blob": "4709dc091386f6f6ba458e9c2819e2ed52161d6a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/AXIOMS.md"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/README.md",
+            "sha256": "a35aa5c8e78ced2d336c98a8f9b840624a7802eb315b43b187f51c3198bc3b95",
+            "git_blob": "4ac659794d5f2a3a5a73961fd1955089f6363b49",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/README.md"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/TernarySignedErrors.lean",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/TernarySignedErrors.lean",
+            "sha256": "5643ab859a5c20330f35b9c66acc0cb4951004cf8b8c6b6425f56f4b9016c648",
+            "git_blob": "9e4523af6daca26285273257b978736e65bc0a81",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/TernarySignedErrors.lean"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/pr8/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/pr8/README.md",
+            "sha256": "5a8f5e154436ca9719b8c52a81479d49d4283b760a774a49f830ac3aec71760b",
+            "git_blob": "0802e73dbfe3be7375e5243e623ce8caa17c2b92",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/README.md"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/pr8/TernaryExactStopping.lean",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/pr8/TernaryExactStopping.lean",
+            "sha256": "0b99656dbfeff4bb74f758f1a03b4543fa54d8d75d50cae53650abebc521a00d",
+            "git_blob": "f80af963d304d5e112605b715ab159471de10d20",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/TernaryExactStopping.lean"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/pr8/TernaryExpandingBlocks.lean",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/pr8/TernaryExpandingBlocks.lean",
+            "sha256": "c8de042635e788c21d2eab9b1488817720f32d93ac56d6e347f70817e430960b",
+            "git_blob": "6f2b4ff525d4e80e8e3a89d7e2380e894c93f93d",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/TernaryExpandingBlocks.lean"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/pr8/TernaryFractionalWindows.lean",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/pr8/TernaryFractionalWindows.lean",
+            "sha256": "83ff8d15f3d1a2fcc4638094edb338f6ab8cf527be62fd4fb10bc076984dd8fa",
+            "git_blob": "7d16f16535add98ed56b2822056ddad6365bc7da",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/TernaryFractionalWindows.lean"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/pr8/TernaryPairedCeiling.lean",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/pr8/TernaryPairedCeiling.lean",
+            "sha256": "af1db9d762456dfb7c7ee78f4c983a9f39e381f842922966b75b678cf3106914",
+            "git_blob": "da2fb4f64ac0c3848c609d784cecf06d73f144b4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/TernaryPairedCeiling.lean"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/pr8/exact-stopping.md",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/pr8/exact-stopping.md",
+            "sha256": "df9eda83be1adc2ea5d826232f5247ad980c4de8ec7161a15a400e4f6baf246e",
+            "git_blob": "97b8748bfe0edfa3eef430c744fee8def1e463a8",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/exact-stopping.md"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/pr8/fractional-windows.md",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/pr8/fractional-windows.md",
+            "sha256": "9ff9f85a6ad42d10aa9bb3034918aebf7a63252cd32fe214ff71febe4e022dfe",
+            "git_blob": "2aa9b2640a4b37bfd7a4a616e59fe6d9f4d7077a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/fractional-windows.md"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/pr8/paired-ceiling.md",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/pr8/paired-ceiling.md",
+            "sha256": "426b539314176732d12669f4265044fb2960c90e1dcd5787896bc0693c2745b0",
+            "git_blob": "34929c3273b10b958a6512e8aac7b8cd6a8c5e0b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/paired-ceiling.md"
+          },
+          {
+            "path": "research/ternary-cycle-research-evidence/signed-errors.md",
+            "archivePath": "left-to-solve/sources/upstream/251065/research/ternary-cycle-research-evidence/signed-errors.md",
+            "sha256": "2586b3535b653aba8901ee3166572de8763a57624cedcd84eb0760f59554577a",
+            "git_blob": "93fd64992db71032c59587cb465238a9836e5fa6",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/signed-errors.md"
+          }
+        ],
+        "scopedFileCount": 13
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 251064,
+        "head": "60295fdd7698a849bc1a5d9b163f722ea3416402",
+        "exact": [
+          {
+            "path": "research/lonely-runner-interval-evidence/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251064/research/lonely-runner-interval-evidence/README.md",
+            "sha256": "5250725c9c5c98c7b1e55e047da50358efb915a7c1a2e048762c4f1419bdbe4d",
+            "git_blob": "fc230d70810c585e7de70fe8e52da5d7b24492b5",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/60295fdd7698a849bc1a5d9b163f722ea3416402/research/lonely-runner-interval-evidence/README.md"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 251063,
+        "head": "1bac561f9da03761317a5b59944d1b64a48c7d9f",
+        "exact": [
+          {
+            "path": "research/hilbert-cycle-residue-evidence/AXIOMS.md",
+            "archivePath": "left-to-solve/sources/upstream/251063/research/hilbert-cycle-residue-evidence/AXIOMS.md",
+            "sha256": "f56e37f5afc6e65adc851bca737fee9c456beb336086f5a8f154f710c442daae",
+            "git_blob": "973b65f7dda8ee56f2f31cae8ba16b4e97496a55",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1bac561f9da03761317a5b59944d1b64a48c7d9f/research/hilbert-cycle-residue-evidence/AXIOMS.md"
+          },
+          {
+            "path": "research/hilbert-cycle-residue-evidence/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251063/research/hilbert-cycle-residue-evidence/README.md",
+            "sha256": "c5cfaf33251ca354538d9078318a9aafd2e664261f3bd09223e9934551536142",
+            "git_blob": "5c1afb8033ade47e9d860f9f4152b8f45e18f6a1",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1bac561f9da03761317a5b59944d1b64a48c7d9f/research/hilbert-cycle-residue-evidence/README.md"
+          },
+          {
+            "path": "research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean",
+            "archivePath": "left-to-solve/sources/upstream/251063/research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean",
+            "sha256": "e066e36af34819eeb6209011aa101bd1236a96e2668611cb03cf6b8f0e40d956",
+            "git_blob": "9d3a785795bc58102c4215b232d48e08443de929",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1bac561f9da03761317a5b59944d1b64a48c7d9f/research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 251062,
+        "head": "fe76609a4f24221acd694e59ce677cae8dd90a9f",
+        "exact": [
+          {
+            "path": "research/sat-cache-research-evidence/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251062/research/sat-cache-research-evidence/README.md",
+            "sha256": "d067e81c7ab0b9970cbf7e360262ff3052e4bd85a06cd2fa81e7daa5d699c132",
+            "git_blob": "7e3b5d4cc6792609d3277dfbac19b5693352b80a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fe76609a4f24221acd694e59ce677cae8dd90a9f/research/sat-cache-research-evidence/README.md"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 251061,
+        "head": "0cf23fbb3c643a0d82860a1676dfacd5c072502d",
+        "exact": [
+          {
+            "path": "research/ternary-phase-gaps/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251061/research/ternary-phase-gaps/README.md",
+            "sha256": "2f7dcc6b2b37035285cb6717a4a1709c99459a8e3afb665da8894a323203fb0c",
+            "git_blob": "ac471b3d468d67961f73595bc79d25101b52b33a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/0cf23fbb3c643a0d82860a1676dfacd5c072502d/research/ternary-phase-gaps/README.md"
+          },
+          {
+            "path": "research/ternary-phase-gaps/TernaryPhaseGaps.lean",
+            "archivePath": "left-to-solve/sources/upstream/251061/research/ternary-phase-gaps/TernaryPhaseGaps.lean",
+            "sha256": "2de35315a963ef82484cb138b985b8ddd843b30216b6aad7e59d453af0f62224",
+            "git_blob": "0e4c336f4988dbf2b9bee5dcb3066c090258418c",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/0cf23fbb3c643a0d82860a1676dfacd5c072502d/research/ternary-phase-gaps/TernaryPhaseGaps.lean"
+          }
+        ],
+        "scopedFileCount": 2
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 251056,
+        "head": "44b980b0005e5fd7ce5f5db84b29d7edb62cfda4",
+        "exact": [
+          {
+            "path": "research/collatz-aperiodic-residue/CollatzAperiodicResidue.lean",
+            "archivePath": "left-to-solve/sources/upstream/251056/research/collatz-aperiodic-residue/CollatzAperiodicResidue.lean",
+            "sha256": "c8fce19fd59cd3608210f1786efe8724dcf0df79f83be9bae6776b7daec490e7",
+            "git_blob": "c327192df34fb5ee8b75dbbb7b7e1c1d816eda97",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44b980b0005e5fd7ce5f5db84b29d7edb62cfda4/research/collatz-aperiodic-residue/CollatzAperiodicResidue.lean"
+          },
+          {
+            "path": "research/collatz-aperiodic-residue/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251056/research/collatz-aperiodic-residue/README.md",
+            "sha256": "0010bbda4903d04bb6f91bb6cce3b287d074d0ce871723d94a1a930a8cfc903a",
+            "git_blob": "05928c47c085a606f57f230226df072342f630d2",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44b980b0005e5fd7ce5f5db84b29d7edb62cfda4/research/collatz-aperiodic-residue/README.md"
+          }
+        ],
+        "scopedFileCount": 2
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 251049,
+        "head": "359c041e306b2a1e8511432be5cef899f8064cfe",
+        "exact": [
+          {
+            "path": "research/collatz-repeating-parity/CollatzPeriodicParity.lean",
+            "archivePath": "left-to-solve/sources/upstream/251049/research/collatz-repeating-parity/CollatzPeriodicParity.lean",
+            "sha256": "a79c6a1d516c93c3e11ffc25c9cd81610bddf1fff8189eca63a5f8f59fa65046",
+            "git_blob": "dfa6d98cb5ac770d01f71091b4b71eeb55ce1694",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/359c041e306b2a1e8511432be5cef899f8064cfe/research/collatz-repeating-parity/CollatzPeriodicParity.lean"
+          },
+          {
+            "path": "research/collatz-repeating-parity/README.md",
+            "archivePath": "left-to-solve/sources/upstream/251049/research/collatz-repeating-parity/README.md",
+            "sha256": "a1a7ac0c24547b0368682c0a734833dd9c128e6b14a2a35035c4880d6d9a2b44",
+            "git_blob": "0837f3059f420712b1051c4d222aa57d5ff9186f",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/359c041e306b2a1e8511432be5cef899f8064cfe/research/collatz-repeating-parity/README.md"
+          }
+        ],
+        "scopedFileCount": 2
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 250974,
+        "head": "a34479601e6e13102e648f1d2d59a0f6fd9bdb53",
+        "exact": [
+          {
+            "path": "research/ternary-exit-phase/README.md",
+            "archivePath": "left-to-solve/sources/upstream/250974/research/ternary-exit-phase/README.md",
+            "sha256": "625d40998226bc5a861d996c936093d3bedd5b9fe6d8d8db5f6478aa098351d7",
+            "git_blob": "0348eadfa05a703cd77d07b70c7c251c0b9abb13",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/a34479601e6e13102e648f1d2d59a0f6fd9bdb53/research/ternary-exit-phase/README.md"
+          },
+          {
+            "path": "research/ternary-exit-phase/TernaryExitPhase.lean",
+            "archivePath": "left-to-solve/sources/upstream/250974/research/ternary-exit-phase/TernaryExitPhase.lean",
+            "sha256": "30c7e77bade372dee71aa61fd683e0b4d6d12e1a020509a83f9b6d291ce9106b",
+            "git_blob": "1eef818fdccb2393c0be4048a8db5e78c4a374dc",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/a34479601e6e13102e648f1d2d59a0f6fd9bdb53/research/ternary-exit-phase/TernaryExitPhase.lean"
+          }
+        ],
+        "scopedFileCount": 2
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 248283,
+        "head": "0ea6b53ac70df5e5f0b6339ebe37b589bb7a6889",
+        "exact": [
+          {
+            "path": "content/proposals/23-of-47-cantor-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/248283/content/proposals/23-of-47-cantor-cycle-entry-conjecture.json",
+            "sha256": "e4e4c857b7e89ed62901b7da06bf97e24b8f6a7bafb7d0d6fe1f0b30b39cd979",
+            "git_blob": "e7e5a1aa4bde663d642593794a5054b6a9df7c91",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/0ea6b53ac70df5e5f0b6339ebe37b589bb7a6889/content/proposals/23-of-47-cantor-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 248275,
+        "head": "1e9aeeadeaf3b978de66e4190a436e6789dfa5e3",
+        "exact": [
+          {
+            "path": "content/proposals/19-of-39-cantor-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/248275/content/proposals/19-of-39-cantor-cycle-entry-conjecture.json",
+            "sha256": "95659450e6d73a6329b280de572b163d294cfe5dbc4ae2b3363270a3c6a82458",
+            "git_blob": "62c8f7862e8ed6364a7593e88cd210b165889a1d",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1e9aeeadeaf3b978de66e4190a436e6789dfa5e3/content/proposals/19-of-39-cantor-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 248273,
+        "head": "7f68abae5bd92c66f65c0fb6fd306298cedf37f7",
+        "exact": [
+          {
+            "path": "content/proposals/17-of-35-cantor-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/248273/content/proposals/17-of-35-cantor-cycle-entry-conjecture.json",
+            "sha256": "80de8daa903c255e790948af085efff8850a6378a5b90d783a34b332e435335e",
+            "git_blob": "99b166bdac00108a17461b6554ae547060d88e86",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7f68abae5bd92c66f65c0fb6fd306298cedf37f7/content/proposals/17-of-35-cantor-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 248223,
+        "head": "5ac138ce68580f5a2af37a09448a1edb13fa2f6a",
+        "exact": [
+          {
+            "path": "content/proposals/revised-sierpinski-arrowhead-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/248223/content/proposals/revised-sierpinski-arrowhead-cycle-entry-conjecture.json",
+            "sha256": "e1edfeab38c5dff710bd1cc2e70edd6fdcc637b25d3de456191c33ad88cf0dfa",
+            "git_blob": "fd1f36438b8b055550e8b61339983a024d7dc02c",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5ac138ce68580f5a2af37a09448a1edb13fa2f6a/content/proposals/revised-sierpinski-arrowhead-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 248192,
+        "head": "37a2f4f189442ebd2c59e4594530fc2786594bf2",
+        "exact": [
+          {
+            "path": "content/proposals/revised-peano-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/248192/content/proposals/revised-peano-cycle-entry-conjecture.json",
+            "sha256": "54fb8a97306b71e468730f026a22fc32d9ebcacb165056cf3a05b906d2ff4cda",
+            "git_blob": "ef755e01c46478c2683a7a2640d79327db8449b4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/37a2f4f189442ebd2c59e4594530fc2786594bf2/content/proposals/revised-peano-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 248191,
+        "head": "2a33e1a1cc2ddc4ec8637d226d36f484a8b3bd3a",
+        "exact": [
+          {
+            "path": "content/proposals/quadratic-koch-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/248191/content/proposals/quadratic-koch-cycle-entry-conjecture.json",
+            "sha256": "e2350bbd2f2e355908c60de3fac8f73c79e2b61074314ea93482a9041b80c8c4",
+            "git_blob": "197dfa316e00ff73971e71cce680b53f42d53c0a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2a33e1a1cc2ddc4ec8637d226d36f484a8b3bd3a/content/proposals/quadratic-koch-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 248096,
+        "head": "62a104a1aa13c5df3da83b12465259dd2a5e8efe",
+        "exact": [
+          {
+            "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.lean",
+            "archivePath": "left-to-solve/sources/upstream/248096/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.lean",
+            "sha256": "6d243e51a18f6ae617e253017b311c577425405190bd582c9fe5ec7fb622cc03",
+            "git_blob": "844d68c7fad2b1f0832d9a4e7f01cac238af07b4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/62a104a1aa13c5df3da83b12465259dd2a5e8efe/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 244462,
+        "head": "d3cb14e9508980c7e4f4875c5a985567768668e3",
+        "exact": [
+          {
+            "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.lean",
+            "archivePath": "left-to-solve/sources/upstream/244462/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.lean",
+            "sha256": "80480b24de1ecb544d211b4d14535eaae717a502cedd1b2dcfab1d9d8aa24aea",
+            "git_blob": "165489003b786cd959a92d092d0a5a07554ecc4b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/d3cb14e9508980c7e4f4875c5a985567768668e3/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 244188,
+        "head": "9419bfa19f98e172bc2a8110d6ddbe37996ecc81",
+        "exact": [
+          {
+            "path": "reductions/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.lean",
+            "archivePath": "left-to-solve/sources/upstream/244188/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.lean",
+            "sha256": "c16e82b1baa47761e1a2bafa356be93784b9c9f6a89c2b898aaf96181f39b98b",
+            "git_blob": "1820f6a3880a9554ca209547da3761b58a24c7ff",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/9419bfa19f98e172bc2a8110d6ddbe37996ecc81/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242580,
+        "head": "26b25773330ef9150b017def001b3ed2e7383775",
+        "exact": [
+          {
+            "path": "content/proposals/four-by-four-cantor-product-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242580/content/proposals/four-by-four-cantor-product-cycle-entry-conjecture.json",
+            "sha256": "767f939e508ba492c0baf5d933c5e732d25f9f8fef3ece2f8c995cddee7aaa84",
+            "git_blob": "6c659cdc5200326a33b17ad369edb6b38e2a2115",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/26b25773330ef9150b017def001b3ed2e7383775/content/proposals/four-by-four-cantor-product-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242578,
+        "head": "62f6d305c22f4252d066fbe6bb5148a3e7d26aa4",
+        "exact": [
+          {
+            "path": "content/proposals/three-by-five-cantor-product-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242578/content/proposals/three-by-five-cantor-product-cycle-entry-conjecture.json",
+            "sha256": "b89e16f18634746fc7e8237ce85f9c9d0b34988daaed26cb0430b8d369365f9e",
+            "git_blob": "b7848a814ef2add93649a7391f46c3fdf4cf88e7",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/62f6d305c22f4252d066fbe6bb5148a3e7d26aa4/content/proposals/three-by-five-cantor-product-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242573,
+        "head": "7714867f7e74e4b79a8f3e013a65a19bfc64fca0",
+        "exact": [
+          {
+            "path": "content/proposals/thirteen-of-fifteen-cantor-set-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242573/content/proposals/thirteen-of-fifteen-cantor-set-cycle-entry-conjecture.json",
+            "sha256": "d661cb0692945876f49b79e8792e902c99813f6661ddc4d35b0a8e248eba8203",
+            "git_blob": "e9e2607ad9b5f0e2aea3d55cc4fb44b21af570f2",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7714867f7e74e4b79a8f3e013a65a19bfc64fca0/content/proposals/thirteen-of-fifteen-cantor-set-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242572,
+        "head": "4811f89b0cd0652951265be1339e5deefaf81b99",
+        "exact": [
+          {
+            "path": "content/proposals/eleven-of-thirteen-cantor-set-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242572/content/proposals/eleven-of-thirteen-cantor-set-cycle-entry-conjecture.json",
+            "sha256": "84509569989968f1c92e395a7ac4639066d3a2decac2f1cf5080ecd601d3850d",
+            "git_blob": "789e17ac354847ad0ad7f162b21a390e9e8154ed",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/4811f89b0cd0652951265be1339e5deefaf81b99/content/proposals/eleven-of-thirteen-cantor-set-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242571,
+        "head": "af8ebbe87fbd59507ce29ac25b64c650b2c8325a",
+        "exact": [
+          {
+            "path": "content/proposals/four-by-five-cantor-product-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242571/content/proposals/four-by-five-cantor-product-cycle-entry-conjecture.json",
+            "sha256": "382d88c085b270264cb14556be3e3cc8fe151f0547eeb1c41875bc4cea09a1b2",
+            "git_blob": "6b8df6d31bb639befe206507136f77b2f686746a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/af8ebbe87fbd59507ce29ac25b64c650b2c8325a/content/proposals/four-by-five-cantor-product-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242570,
+        "head": "e75fe28e3c2d0eebb4b9d9349b479213d85da643",
+        "exact": [
+          {
+            "path": "content/proposals/three-by-four-cantor-product-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242570/content/proposals/three-by-four-cantor-product-cycle-entry-conjecture.json",
+            "sha256": "24f832cbd7b83a8ffd9e90ee98364d76eab20b7c0b39fad913e285756fcedf62",
+            "git_blob": "142df8b664b4a915d5ec627346023653734e8b20",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/e75fe28e3c2d0eebb4b9d9349b479213d85da643/content/proposals/three-by-four-cantor-product-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242568,
+        "head": "39c00d913dcb2eb993621566b2056f51680472b4",
+        "exact": [
+          {
+            "path": "content/proposals/two-by-five-cantor-product-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242568/content/proposals/two-by-five-cantor-product-cycle-entry-conjecture.json",
+            "sha256": "150af9965f45914e2c179d2eca423569db2817a683d2b99438b2e347d580267e",
+            "git_blob": "7a2a3d6a81249fd334d31cea08f8870c94155e54",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/39c00d913dcb2eb993621566b2056f51680472b4/content/proposals/two-by-five-cantor-product-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242565,
+        "head": "79fc0c49975c8829758c8ea97e8ae4a6a3086521",
+        "exact": [
+          {
+            "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+            "archivePath": "left-to-solve/sources/upstream/242565/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+            "sha256": "92d4beba4154449f1054d95414038aee10c29a7b3575abc1fc9678723d65c483",
+            "git_blob": "92563cfc58636050537308c7cd8c94e6cc929bd6",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/79fc0c49975c8829758c8ea97e8ae4a6a3086521/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242564,
+        "head": "6101ba563140c7355010fa7969f291b490c2984a",
+        "exact": [
+          {
+            "path": "content/proposals/minkowski-sausage-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242564/content/proposals/minkowski-sausage-cycle-entry-conjecture.json",
+            "sha256": "cb36c2df0dba77d681e102555fb0b245a5798eacb3ef45f55fad8223eb4df9f9",
+            "git_blob": "4a2f78627f7d745852efee4cfeacbca50047d40f",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/6101ba563140c7355010fa7969f291b490c2984a/content/proposals/minkowski-sausage-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242562,
+        "head": "545b8862aadd7aa7a4a0c094c034266a20ac9092",
+        "exact": [
+          {
+            "path": "content/proposals/sierpinski-hexagon-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242562/content/proposals/sierpinski-hexagon-cycle-entry-conjecture.json",
+            "sha256": "ddd97c51b450d9f3c8b1ff7478ad1f97497ef8f773cddb5f2cfd22f89e800c01",
+            "git_blob": "f40ca1a5975c5314cbe537e25cdcfe5d8c8efd90",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/545b8862aadd7aa7a4a0c094c034266a20ac9092/content/proposals/sierpinski-hexagon-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242559,
+        "head": "88bd314aaa0d30627a416307165dc0ca743f851a",
+        "exact": [
+          {
+            "path": "content/proposals/sierpinski-pentagon-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242559/content/proposals/sierpinski-pentagon-cycle-entry-conjecture.json",
+            "sha256": "e8f9d327c41ceb1cc98c812594bdda03456dd6b6f392382eefc74a0780d01300",
+            "git_blob": "22e7eb88e3a7ccf9a0f3cd9bc0ae6e3676e7a348",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/88bd314aaa0d30627a416307165dc0ca743f851a/content/proposals/sierpinski-pentagon-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242558,
+        "head": "bdf9ed41796c18442d0bbe9c45797310f140ff0d",
+        "exact": [
+          {
+            "path": "content/proposals/hilbert-curve-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242558/content/proposals/hilbert-curve-cycle-entry-conjecture.json",
+            "sha256": "57518f6bad52feb7c1b0b88b0db2e22a6960b658f7cfed2c41103c85dc7c3cf6",
+            "git_blob": "bd7ea9a4974e07d509c79424860636335a7642ee",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/bdf9ed41796c18442d0bbe9c45797310f140ff0d/content/proposals/hilbert-curve-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 242554,
+        "head": "c043b546e81338607be9fed58e4c880831fecc0c",
+        "exact": [
+          {
+            "path": "content/proposals/terdragon-cycle-entry-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/242554/content/proposals/terdragon-cycle-entry-conjecture.json",
+            "sha256": "dc32f1eb879dc88545dad8c7d4ab49a96f4fc7e381e074e1b5f9bc6df75d22f8",
+            "git_blob": "689bf6ad3599fb9ac54fb5054eb0b14e2553b5bc",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c043b546e81338607be9fed58e4c880831fecc0c/content/proposals/terdragon-cycle-entry-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241985,
+        "head": "66d6a3ae8d195f822415c685e8d5f3627cf8bd57",
+        "exact": [
+          {
+            "path": "content/proposals/menger-sponge-six-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241985/content/proposals/menger-sponge-six-cycle-conjecture.json",
+            "sha256": "29bd48a19b457c7b17209c5a5cacea7b3a9368c45a9d181fb6753fc9ae800fec",
+            "git_blob": "efbdfa2d48aa0d3dbf153563e5ba2c367f9e7a81",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/66d6a3ae8d195f822415c685e8d5f3627cf8bd57/content/proposals/menger-sponge-six-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241984,
+        "head": "26e570e2da46c201e5a68cb3209387a6a5226807",
+        "exact": [
+          {
+            "path": "content/proposals/gosper-seven-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241984/content/proposals/gosper-seven-cycle-conjecture.json",
+            "sha256": "7a41314eefed38fff02c84df904b12bb776434fedef005bcdd459dc41f0107bd",
+            "git_blob": "809370f4bff48cedc91d05f65f4cd28fa2219e01",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/26e570e2da46c201e5a68cb3209387a6a5226807/content/proposals/gosper-seven-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241983,
+        "head": "e06517ffffe77aad945f536d4faea8c8ab87211e",
+        "exact": [
+          {
+            "path": "content/proposals/pentaflake-five-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241983/content/proposals/pentaflake-five-cycle-conjecture.json",
+            "sha256": "17a181d4bc12ae59391b4fcb7f5a16531e67565645f1eea15a311813e54d95c1",
+            "git_blob": "6565d5feee31ec864c5c51edfeea74a0ffd1be63",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/e06517ffffe77aad945f536d4faea8c8ab87211e/content/proposals/pentaflake-five-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241606,
+        "head": "8607a44b174d1fc4f2e6763dd8a42d7e2c0a24e5",
+        "exact": [
+          {
+            "path": "content/proposals/three-of-four-cantor-product-collatz-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241606/content/proposals/three-of-four-cantor-product-collatz-cycle-conjecture.json",
+            "sha256": "e0605bb44a1a92a06b8b8f432eaafbb8f0d0e857b80e2a86d3089e13299e149f",
+            "git_blob": "9ed0c8cfbf0be5265d235723c28500963e33a7e9",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8607a44b174d1fc4f2e6763dd8a42d7e2c0a24e5/content/proposals/three-of-four-cantor-product-collatz-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241604,
+        "head": "5394b5f6175c299eda0c20a7738caaa38a4d6e05",
+        "exact": [
+          {
+            "path": "content/proposals/sierpinski-carpet-collatz-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241604/content/proposals/sierpinski-carpet-collatz-cycle-conjecture.json",
+            "sha256": "3665db5418417a867bf6b0c4ef240336ee07e01ad8e6278a75c81b6227019789",
+            "git_blob": "d9bbad7c3abf743f6601fe503d8d1a95b2674c7a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5394b5f6175c299eda0c20a7738caaa38a4d6e05/content/proposals/sierpinski-carpet-collatz-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241603,
+        "head": "ee28c64416a3fd8e50fc95678203745d2146daf6",
+        "exact": [
+          {
+            "path": "content/proposals/hexaflake-collatz-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241603/content/proposals/hexaflake-collatz-cycle-conjecture.json",
+            "sha256": "7cde3791a7a308c998f337aa94683d521b7dddd8054d401529122b43be67ebc5",
+            "git_blob": "845af7515d5eb781e9d307f64594efc38b8babed",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ee28c64416a3fd8e50fc95678203745d2146daf6/content/proposals/hexaflake-collatz-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241601,
+        "head": "349ef539c3f6fcfb2ed30bca4183df8b2d84540f",
+        "exact": [
+          {
+            "path": "content/proposals/vicsek-collatz-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241601/content/proposals/vicsek-collatz-cycle-conjecture.json",
+            "sha256": "f27a5e4fd798b33d2ae9a0728e8a38e9f44cbe66f2d69ae717fec602b42c0de8",
+            "git_blob": "726cc999af3bd2299d9cc0a88eefc05259b55593",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/349ef539c3f6fcfb2ed30bca4183df8b2d84540f/content/proposals/vicsek-collatz-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241600,
+        "head": "fd2cbbc5c3781dcfc37181b4f97c3f0f3ff946d1",
+        "exact": [
+          {
+            "path": "content/proposals/cantor-dust-collatz-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241600/content/proposals/cantor-dust-collatz-cycle-conjecture.json",
+            "sha256": "31c4342e53229845bd7b5cfe6173c673345e77ef356a5a57a56769da71b9eeb1",
+            "git_blob": "393b6e747b5ebf60354dc17ec148738ce0de73c7",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fd2cbbc5c3781dcfc37181b4f97c3f0f3ff946d1/content/proposals/cantor-dust-collatz-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241599,
+        "head": "92aa46fff8c907fc0f1b4e298edb47dd178a651f",
+        "exact": [
+          {
+            "path": "content/proposals/koch-curve-collatz-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241599/content/proposals/koch-curve-collatz-cycle-conjecture.json",
+            "sha256": "8ae3662656b6384e44466dee9fcb62ee0dfe7f4ffb904614e74b7d5aef9c536d",
+            "git_blob": "ddf6f792b86c931d2d49ce923fab8f0eb0d816e7",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/92aa46fff8c907fc0f1b4e298edb47dd178a651f/content/proposals/koch-curve-collatz-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241598,
+        "head": "8fd2749410fb7ad69fcd92ab19996d4d44ae34e4",
+        "exact": [
+          {
+            "path": "content/proposals/sierpinski-triangle-collatz-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241598/content/proposals/sierpinski-triangle-collatz-cycle-conjecture.json",
+            "sha256": "e9fed98c2a204130efbe23cd7a1daaff850ebf4df4a648cb7a00bc36c6411576",
+            "git_blob": "482fde9d66ad316e6e38b38b9bd9272d11e40f1c",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8fd2749410fb7ad69fcd92ab19996d4d44ae34e4/content/proposals/sierpinski-triangle-collatz-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 241198,
+        "head": "98b950670fd665b63730a738f447d4f018a2ce31",
+        "exact": [
+          {
+            "path": "content/proposals/ternary-seven-cycle-conjecture.json",
+            "archivePath": "left-to-solve/sources/upstream/241198/content/proposals/ternary-seven-cycle-conjecture.json",
+            "sha256": "f95b6a031f91157f3ba63edbd01aca4b3f5faa92a961df33027d7ce613c5860a",
+            "git_blob": "12281db13999c4abfe5041f6670eca6fbe62d64f",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/98b950670fd665b63730a738f447d4f018a2ce31/content/proposals/ternary-seven-cycle-conjecture.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 235868,
+        "head": "fcaac863610b44c833701f677a85ca161648a345",
+        "exact": [
+          {
+            "path": "content/physics/problems/retrocausal-erasure-capacity.json",
+            "archivePath": "left-to-solve/sources/upstream/235868/content/physics/problems/retrocausal-erasure-capacity.json",
+            "sha256": "9857fe57262f242ae2b5e70e12690160836f34bc917e9c491b26f7734711dc76",
+            "git_blob": "bb50b820037026ae5905599b8e0ec94a58e2ecbc",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fcaac863610b44c833701f677a85ca161648a345/content/physics/problems/retrocausal-erasure-capacity.json"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 231185,
+        "head": "020fa2c18d2103b5caa3149ccf7afb2f088aa41a",
+        "exact": [
+          {
+            "path": "proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1.lean",
+            "archivePath": "left-to-solve/sources/upstream/231185/proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1.lean",
+            "sha256": "f94a708c6823ed77e97a33c98f36556f8441b1422227498ecac5cfe02e33220c",
+            "git_blob": "e84df57a69590e886efec0d187c95712d59c5a8a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/020fa2c18d2103b5caa3149ccf7afb2f088aa41a/proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 225197,
+        "head": "5e1f082a6df9a6f6fba769bdeeb84257db231c97",
+        "exact": [
+          {
+            "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.lean",
+            "archivePath": "left-to-solve/sources/upstream/225197/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.lean",
+            "sha256": "75f90473a20c9adabd04422744ccabd09d9e24cc737568a14f0f749a94773286",
+            "git_blob": "1f37b40588392ea790dcbb89ffa1f3469188bb2a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5e1f082a6df9a6f6fba769bdeeb84257db231c97/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.lean"
+          }
+        ],
+        "scopedFileCount": 1
+      },
+      {
+        "repository": "lefttosolve2/open-math-agents",
+        "n": 188764,
+        "head": "cecfd8aa15d904941e99cd7dcb1bdc690d7f096c",
+        "exact": [
+          {
+            "path": "reductions/oeis-a374464.R1.lean",
+            "archivePath": "left-to-solve/sources/upstream/188764/reductions/oeis-a374464.R1.lean",
+            "sha256": "7cb56897bb5e85bd6a7f48976c543c9bf9cdb414b58f0d099c6994a93bba4780",
+            "git_blob": "89d65ccd01b424579739f34e4d24f50c209c1de1",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/cecfd8aa15d904941e99cd7dcb1bdc690d7f096c/reductions/oeis-a374464.R1.lean"
+          }
+        ],
+        "scopedFileCount": 2
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 13,
+        "head": "ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
+        "exact": [
+          {
+            "path": "research/hilbert-octant-strict-basin/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/AXIOMS.txt",
+            "sha256": "f3327ae90dc526ebfbdf28d4219cd849f5ac7f626776c86229b993b07ff520bf",
+            "git_blob": "4261186a725394ccfd854340600746fa983e4d2a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/AXIOMS.txt"
+          },
+          {
+            "path": "research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+            "archivePath": "left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantBasin.lean",
+            "sha256": "88ef12f8e78fb178b40168982f235399218c372c5d51e0e35d1677a64519e2dc",
+            "git_blob": "cb35b1e3f96a888379117d99c5d45d9f58433c62",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/HilbertOctantBasin.lean"
+          },
+          {
+            "path": "research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+            "archivePath": "left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+            "sha256": "026eac6fae43156a6d6fde7ea72ed5b2520cc9769a7e5edbe718d5aba0e66903",
+            "git_blob": "4c96ba35a834ccc1669d531ed8ebbd9423653b78",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean"
+          },
+          {
+            "path": "research/hilbert-octant-strict-basin/README.md",
+            "archivePath": "left-to-solve/sources/fork/13/research/hilbert-octant-strict-basin/README.md",
+            "sha256": "0286ce803bcbf98f216d9ce9140b8534e0508739704c15abad8c4f3556e9dce4",
+            "git_blob": "c7b0c41e3b0c020a9416d0185d9987e12db41b4a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/README.md"
+          }
+        ],
+        "scopedFileCount": 4
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 12,
+        "head": "ce41a6b448098b12c9b78aa57112ae7b7c67f5a5",
+        "exact": [
+          {
+            "path": "research/collatz-residue-plateaus/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/fork/12/research/collatz-residue-plateaus/AXIOMS.txt",
+            "sha256": "685631e410e2f6faa9c10c8975ad0fb505a8a76cf5b5308cb8bc3c3f46199d3d",
+            "git_blob": "890ff97a5db11f03267911479e7ea54582a6376b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ce41a6b448098b12c9b78aa57112ae7b7c67f5a5/research/collatz-residue-plateaus/AXIOMS.txt"
+          },
+          {
+            "path": "research/collatz-residue-plateaus/Plateau.lean",
+            "archivePath": "left-to-solve/sources/fork/12/research/collatz-residue-plateaus/Plateau.lean",
+            "sha256": "8aa88d03f89961a4229a64b92a083b5e6810b65d27c1e839878aab7e65af6f13",
+            "git_blob": "2f2fd35eef7addc7e5a12fd94badd2946f7fb351",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ce41a6b448098b12c9b78aa57112ae7b7c67f5a5/research/collatz-residue-plateaus/Plateau.lean"
+          },
+          {
+            "path": "research/collatz-residue-plateaus/README.md",
+            "archivePath": "left-to-solve/sources/fork/12/research/collatz-residue-plateaus/README.md",
+            "sha256": "5370aa7a747782642df786eb144baed829a5323a0ec28341697f7e26965be082",
+            "git_blob": "dc5ddbeb81354bd2f9b3bda472bb480ffb752a6e",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ce41a6b448098b12c9b78aa57112ae7b7c67f5a5/research/collatz-residue-plateaus/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 11,
+        "head": "044e7af936a1439b39136b4ae7d17e1914754cbb",
+        "exact": [
+          {
+            "path": "research/residue-affine-identity-returns/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/fork/11/research/residue-affine-identity-returns/AXIOMS.txt",
+            "sha256": "c87a3a1101c809d82d76f56330174a7e4014d093dc0f4b1d973d521945487421",
+            "git_blob": "ae3136da444c72007d7f0ecc2790592d195414be",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/044e7af936a1439b39136b4ae7d17e1914754cbb/research/residue-affine-identity-returns/AXIOMS.txt"
+          },
+          {
+            "path": "research/residue-affine-identity-returns/IdentityReturn.lean",
+            "archivePath": "left-to-solve/sources/fork/11/research/residue-affine-identity-returns/IdentityReturn.lean",
+            "sha256": "941befc9d47656aeb061552dbf97b29b4bd07dfc824a649699282379222c4474",
+            "git_blob": "aa95586469fc1d5dc6305663a2c2ec90d87b72a3",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/044e7af936a1439b39136b4ae7d17e1914754cbb/research/residue-affine-identity-returns/IdentityReturn.lean"
+          },
+          {
+            "path": "research/residue-affine-identity-returns/README.md",
+            "archivePath": "left-to-solve/sources/fork/11/research/residue-affine-identity-returns/README.md",
+            "sha256": "d3e4d6ee2a9dacd812d1133d839179aeae56cd29a1c779033da77877cb335db6",
+            "git_blob": "c17ecf3fe468e18fb9e9b1d4cf2993531dc5a135",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/044e7af936a1439b39136b4ae7d17e1914754cbb/research/residue-affine-identity-returns/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 10,
+        "head": "f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2",
+        "exact": [
+          {
+            "path": "research/hilbert-weighted-affine-recurrence/HilbertWeightedRecurrenceAudit.lean",
+            "archivePath": "left-to-solve/sources/fork/10/research/hilbert-weighted-affine-recurrence/HilbertWeightedRecurrenceAudit.lean",
+            "sha256": "c6798bd4e1ce3bdc36325acc01fd28e3d44f0309710aa6880f39b77d82952462",
+            "git_blob": "cfc337959cc5e30ba1b4abb37715d070e5288ce3",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2/research/hilbert-weighted-affine-recurrence/HilbertWeightedRecurrenceAudit.lean"
+          },
+          {
+            "path": "research/hilbert-weighted-affine-recurrence/README.md",
+            "archivePath": "left-to-solve/sources/fork/10/research/hilbert-weighted-affine-recurrence/README.md",
+            "sha256": "8f03b3f49e8a7c8d4308d207a2db9a49bc11f2561915bdf0eaf493fbf2784e8a",
+            "git_blob": "d74c28a37159667ee1c82b50d6522ade4607a79a",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2/research/hilbert-weighted-affine-recurrence/README.md"
+          }
+        ],
+        "scopedFileCount": 2
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 9,
+        "head": "2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+        "exact": [
+          {
+            "path": "research/hilbert-octant-basin/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/fork/9/research/hilbert-octant-basin/AXIOMS.txt",
+            "sha256": "964fc9718894f4d90bc65df5248f2251cea0b64c271121a67c58e05e03439275",
+            "git_blob": "f74db41ecc1072099e853d98ab05b92192ae28b0",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b/research/hilbert-octant-basin/AXIOMS.txt"
+          },
+          {
+            "path": "research/hilbert-octant-basin/OctantBoundary.lean",
+            "archivePath": "left-to-solve/sources/fork/9/research/hilbert-octant-basin/OctantBoundary.lean",
+            "sha256": "00ab945e594b29f4388d511185ba2ba893cd35d336dd6e2c069de34b9e8ee24f",
+            "git_blob": "4b811ac4aea0c51b1dbc8327cf94cc1b0972a822",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b/research/hilbert-octant-basin/OctantBoundary.lean"
+          },
+          {
+            "path": "research/hilbert-octant-basin/README.md",
+            "archivePath": "left-to-solve/sources/fork/9/research/hilbert-octant-basin/README.md",
+            "sha256": "43f0005f80a5c4a51f83c1dca7b78d1666a7270ec4b43fcfdbd5fd9147e83980",
+            "git_blob": "ae51f187814acfa32e2841beef22b1b36ce53d5b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b/research/hilbert-octant-basin/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 8,
+        "head": "29474376dda155ded3d9245fa5822212b6aa12b6",
+        "exact": [
+          {
+            "path": "research/tensor-geometry-descent-foundations/Descent.lean",
+            "archivePath": "left-to-solve/sources/fork/8/research/tensor-geometry-descent-foundations/Descent.lean",
+            "sha256": "f42772ef7de6dc3ffe58f6031d45dd3fd7aaffda9e3780d183cc971817dfc595",
+            "git_blob": "f950683b45d24f77e6161db472c72a8a2737f3c4",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations/Descent.lean"
+          },
+          {
+            "path": "research/tensor-geometry-descent-foundations/FOUNDATIONS-AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/fork/8/research/tensor-geometry-descent-foundations/FOUNDATIONS-AXIOMS.txt",
+            "sha256": "8053a31893987709e40886d52f1d88d84108a2bc49c916da772b13f4c34ffcc1",
+            "git_blob": "e4655c5a52f526fa835db3888152dbc36dc8d1af",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations/FOUNDATIONS-AXIOMS.txt"
+          },
+          {
+            "path": "research/tensor-geometry-descent-foundations/README.md",
+            "archivePath": "left-to-solve/sources/fork/8/research/tensor-geometry-descent-foundations/README.md",
+            "sha256": "819c5f817503e538b5cc302590c7c92755b204abc94a7ee3e9a52c39a0604106",
+            "git_blob": "ec33e82b19a13b4b0d2ebc809e634113d4aa9ef8",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations/README.md"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 7,
+        "head": "a47cece6a9dbeb56246a1bb09023f5aa5865212c",
+        "exact": [
+          {
+            "path": "research/residue-affine-repeated-factors/Formal/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/fork/7/research/residue-affine-repeated-factors/Formal/AXIOMS.txt",
+            "sha256": "ea0756eaddb21c05abb68f148c3d170a91c1728df10e0bacf4a451a1298c71ef",
+            "git_blob": "b8502d8d92b7c7da9828cfb511c60b113f2b256b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/a47cece6a9dbeb56246a1bb09023f5aa5865212c/research/residue-affine-repeated-factors/Formal/AXIOMS.txt"
+          },
+          {
+            "path": "research/residue-affine-repeated-factors/Formal/RepeatedResidue.lean",
+            "archivePath": "left-to-solve/sources/fork/7/research/residue-affine-repeated-factors/Formal/RepeatedResidue.lean",
+            "sha256": "462af40b3702e2a78398f25232ec1c37c40f845f9a0fc0e3c90ab385e25a4668",
+            "git_blob": "7f9249b8b1b99b81fabd9f862f55f3014e989e6e",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/a47cece6a9dbeb56246a1bb09023f5aa5865212c/research/residue-affine-repeated-factors/Formal/RepeatedResidue.lean"
+          },
+          {
+            "path": "research/residue-affine-repeated-factors/README.md",
+            "archivePath": "left-to-solve/sources/fork/7/research/residue-affine-repeated-factors/README.md",
+            "sha256": "9b689c3c1efba4c7a38f62c46f7925d108e61a50cb27407c867d3b319961fbb0",
+            "git_blob": "2828cc8a5a4a5e32ec5390c4aa2af2351a378464",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/a47cece6a9dbeb56246a1bb09023f5aa5865212c/research/residue-affine-repeated-factors/README.md"
+          }
+        ],
+        "scopedFileCount": 4
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 6,
+        "head": "fad0eccc952f774cc26771a02fefdf80b4068ceb",
+        "exact": [
+          {
+            "path": "research/tensor-geometry-ternary-eeed/AXIOMS.txt",
+            "archivePath": "left-to-solve/sources/fork/6/research/tensor-geometry-ternary-eeed/AXIOMS.txt",
+            "sha256": "a0776b578c3569901cf3eb76b7cae5f3e327cf9553c9498ca5845d57acf78af3",
+            "git_blob": "4d2e4f8e5238555d857ad61773d8a87f1f02c89f",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/AXIOMS.txt"
+          },
+          {
+            "path": "research/tensor-geometry-ternary-eeed/README.md",
+            "archivePath": "left-to-solve/sources/fork/6/research/tensor-geometry-ternary-eeed/README.md",
+            "sha256": "14d44e0c7efecc318ac1821e44414927a2eb406f5e54a519083987626ec9f2be",
+            "git_blob": "657b4501e037629d4212125a733be0b0d90a080b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/README.md"
+          },
+          {
+            "path": "research/tensor-geometry-ternary-eeed/TernaryEEED.lean",
+            "archivePath": "left-to-solve/sources/fork/6/research/tensor-geometry-ternary-eeed/TernaryEEED.lean",
+            "sha256": "ef0fdd6049e251f34dac2b0b7a7dade06d59f23554d1ee84f9adf066fe65e34f",
+            "git_blob": "d717e3d5f7c6c12dc1a9bb356f6da9289ec30668",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/TernaryEEED.lean"
+          }
+        ],
+        "scopedFileCount": 4
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 5,
+        "head": "6090887bb610625a82901e3498ab79ace88a5f53",
+        "exact": [
+          {
+            "path": "research/collatz-orbit-intersection/CollatzOrbitIntersection.lean",
+            "archivePath": "left-to-solve/sources/fork/5/research/collatz-orbit-intersection/CollatzOrbitIntersection.lean",
+            "sha256": "252f2ac62f6c1ddfff481b05069843d059783163ac5d4ea003bfe32f0050ee1e",
+            "git_blob": "716f1960fb5f87f7d59ba0c09c755762795cbe70",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/6090887bb610625a82901e3498ab79ace88a5f53/research/collatz-orbit-intersection/CollatzOrbitIntersection.lean"
+          },
+          {
+            "path": "research/collatz-orbit-intersection/README.md",
+            "archivePath": "left-to-solve/sources/fork/5/research/collatz-orbit-intersection/README.md",
+            "sha256": "9cd4fdcc4356f39f95da545730227fc7df85e84f37e3b14ac40d705143158e70",
+            "git_blob": "0fc495e840bb3797dca1709646037b1e3cd517ce",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/6090887bb610625a82901e3498ab79ace88a5f53/research/collatz-orbit-intersection/README.md"
+          }
+        ],
+        "scopedFileCount": 2
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 4,
+        "head": "fb5b97f0c384d97b7a7c476f8422d89d7a355daa",
+        "exact": [
+          {
+            "path": "research/r2-h3-audit/README.md",
+            "archivePath": "left-to-solve/sources/fork/4/research/r2-h3-audit/README.md",
+            "sha256": "a3ae4857cc3b2d499d5294980e8e3dbb4eb9bf54f11608132bd50cc4d3f597f6",
+            "git_blob": "925f4c08507127f719141e995cba43c7c34d9847",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fb5b97f0c384d97b7a7c476f8422d89d7a355daa/research/r2-h3-audit/README.md"
+          },
+          {
+            "path": "research/r2-h3-audit/verdict.json",
+            "archivePath": "left-to-solve/sources/fork/4/research/r2-h3-audit/verdict.json",
+            "sha256": "10486565a2bdfb47815929afa76cbe90e2836109f1c2ddf8a601f105b0118b19",
+            "git_blob": "0d7499a4b700aa590bc8fdf576dc36948d39806f",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fb5b97f0c384d97b7a7c476f8422d89d7a355daa/research/r2-h3-audit/verdict.json"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 3,
+        "head": "c674f3cf50e845244198acd8cb18ed7232480637",
+        "exact": [
+          {
+            "path": "research/r2-h3-prefix-count/README.md",
+            "archivePath": "left-to-solve/sources/fork/3/research/r2-h3-prefix-count/README.md",
+            "sha256": "82dfc43536f7fc9bcce32f39a01f714a9b36ac4be24c2cc971c6d299268a0726",
+            "git_blob": "3676a44d307e98e71d5c434ec703c43f43781a1b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c674f3cf50e845244198acd8cb18ed7232480637/research/r2-h3-prefix-count/README.md"
+          },
+          {
+            "path": "research/r2-h3-prefix-count/StreamingAdviceReduction.lean",
+            "archivePath": "left-to-solve/sources/fork/3/research/r2-h3-prefix-count/StreamingAdviceReduction.lean",
+            "sha256": "45fce9fa2a19fcf741d39c793bebe33fb52bac47101167daaaeafb0a1927ef3a",
+            "git_blob": "0d201d1f0e6f3377d96ee1af31f69ad770c1f8ad",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c674f3cf50e845244198acd8cb18ed7232480637/research/r2-h3-prefix-count/StreamingAdviceReduction.lean"
+          },
+          {
+            "path": "research/r2-h3-prefix-count/StreamingWitnessInvariant.lean",
+            "archivePath": "left-to-solve/sources/fork/3/research/r2-h3-prefix-count/StreamingWitnessInvariant.lean",
+            "sha256": "af31a409324602b1d29dd15ec717d3437c69b80a7f405588bbe1269252904222",
+            "git_blob": "1ec55a2a4fcb16a717c5cf450c60e4cad3edaa4c",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c674f3cf50e845244198acd8cb18ed7232480637/research/r2-h3-prefix-count/StreamingWitnessInvariant.lean"
+          },
+          {
+            "path": "research/r2-h3-prefix-count/bounded-replay/BoundedReplay.lean",
+            "archivePath": "left-to-solve/sources/fork/3/research/r2-h3-prefix-count/bounded-replay/BoundedReplay.lean",
+            "sha256": "489254765d5c64a9b191cac00ed13bb991aea346eedd299a44df897183e0bd2f",
+            "git_blob": "0fa73c8d8d4a47e25f4d0f4bb2ca6ba19ba53ae0",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c674f3cf50e845244198acd8cb18ed7232480637/research/r2-h3-prefix-count/bounded-replay/BoundedReplay.lean"
+          },
+          {
+            "path": "research/r2-h3-prefix-count/bounded-replay/README.md",
+            "archivePath": "left-to-solve/sources/fork/3/research/r2-h3-prefix-count/bounded-replay/README.md",
+            "sha256": "83c875769a5761d402cd4bec03efed0bbc1d4a11cd384351c6d85c84e53bc1df",
+            "git_blob": "eb961034f8566cbbd3b00717e334bff8962f2f7e",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c674f3cf50e845244198acd8cb18ed7232480637/research/r2-h3-prefix-count/bounded-replay/README.md"
+          }
+        ],
+        "scopedFileCount": 7
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 2,
+        "head": "f3ae4384d1eca60be96570aa0ba1673dbee13c80",
+        "exact": [
+          {
+            "path": "research/sat-witness-recovery/README.md",
+            "archivePath": "left-to-solve/sources/fork/2/research/sat-witness-recovery/README.md",
+            "sha256": "b9983e181703c1210111f8794570273c994e0b8f789c580912d8c79d7cbd9c7d",
+            "git_blob": "a64956d7b681afac6975ac48d92f2f5d733b5385",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/f3ae4384d1eca60be96570aa0ba1673dbee13c80/research/sat-witness-recovery/README.md"
+          },
+          {
+            "path": "research/sat-witness-recovery/SatBoundary.lean",
+            "archivePath": "left-to-solve/sources/fork/2/research/sat-witness-recovery/SatBoundary.lean",
+            "sha256": "d052b1374c64ed58247ccd08c7eefc67fe8c76d624f5fa5208c2f0edd921b531",
+            "git_blob": "f4cf66f6509c2e9a7cb2227ca990ca72eb21ebce",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/f3ae4384d1eca60be96570aa0ba1673dbee13c80/research/sat-witness-recovery/SatBoundary.lean"
+          },
+          {
+            "path": "research/sat-witness-recovery/SatWitnessRecovery.lean",
+            "archivePath": "left-to-solve/sources/fork/2/research/sat-witness-recovery/SatWitnessRecovery.lean",
+            "sha256": "abf50c8176fb38664bd229d6dbd10e0df19acf7a5ed586ce78f3ab3fc480b7e9",
+            "git_blob": "03003a110ccaad786d15630bbd8de3f42910a00f",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/f3ae4384d1eca60be96570aa0ba1673dbee13c80/research/sat-witness-recovery/SatWitnessRecovery.lean"
+          }
+        ],
+        "scopedFileCount": 3
+      },
+      {
+        "repository": "ilakkmanoharan/open-math-agents",
+        "n": 1,
+        "head": "7e7973d1284319474540e00270fd04441a29820f",
+        "exact": [
+          {
+            "path": "research/pnp-cook-levin-bridge/README.md",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-cook-levin-bridge/README.md",
+            "sha256": "b759029f4c770f503664c0c7e52d5efaffd0986ca2d9639e538d0b0b821902cc",
+            "git_blob": "69f058a04922832a9db43b91f3a0ea8d3c30e258",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-cook-levin-bridge/README.md"
+          },
+          {
+            "path": "research/pnp-resolution-replay/README.md",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/README.md",
+            "sha256": "5291f7db3ea5c8fc6f11bfff19e8a1d3e313bef522667fd09a212f65b9786745",
+            "git_blob": "e7985abc4859c58c7d7b5a16af6accee4797af2c",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/README.md"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatAdaptiveCache.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatAdaptiveCache.lean",
+            "sha256": "b45f813032a7ebddecca67129d38fa8e2ba10886a72a3b4f2e5c713b187ed399",
+            "git_blob": "7e9757a00c509939c1f4d513b5bdd5dc30e0fb92",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatAdaptiveCache.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatCacheFrontier.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatCacheFrontier.lean",
+            "sha256": "72f8aef0c1191fd576cddb76e8fa13e826a476fd9b6617c9af94ee3a279c0f48",
+            "git_blob": "9cdc24f8e43ed3bad89bb43f843576fb5fd5d78b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatCacheFrontier.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatNeuralCache.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatNeuralCache.lean",
+            "sha256": "ee327fd214955cf4148101d7bf62a706417e9ceac65b2973580ba57d8367ca63",
+            "git_blob": "674f7ece327c715f91e63440710809f5abe5599d",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatNeuralCache.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatRenamingCache.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatRenamingCache.lean",
+            "sha256": "ee81d4def787efdb0438fb8b04d67143daeeeec1baade3e0928aab4f5ca51a58",
+            "git_blob": "93934e95fb52fec352eb4852c2e94839af16491d",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatRenamingCache.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionCache.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionCache.lean",
+            "sha256": "cef8a03608462da606282352c62e8c7e4629a9c7f6dab4111c555d70e8fae1b4",
+            "git_blob": "a91fe69645b873c0b42b1d1eadec8d4bbdc86f69",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionCache.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionCook.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionCook.lean",
+            "sha256": "41f746bee4133775efc8f0164bb3c83b6b0e5dd4d32a1906fa1a565294757986",
+            "git_blob": "16426706bb4910629bc4f749aa2fd1ded0de4f81",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionCook.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionCritical.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionCritical.lean",
+            "sha256": "75b28801f44521c428f19d214d4f01bc4daf9548cb5cc93779ff43907308d5d2",
+            "git_blob": "9dd019b35e21c58b6261ed8c0964f82907f3dbfb",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionCritical.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionDag.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionDag.lean",
+            "sha256": "0cbd4c42f91cd8d22c0e5d64d71b6195dea42f60bebe47a92587cb6ed5ee7a59",
+            "git_blob": "1a245b48b46cc8da946331a23428a88865ce1e41",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionDag.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionDrat.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionDrat.lean",
+            "sha256": "5312daf1345841d60f940e5e7de865a9423560adcf4e01ffe38e4b401fde8f93",
+            "git_blob": "a041cff31313ab2d3b85cb1d6608db7fe42211a5",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionDrat.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionParameters.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionParameters.lean",
+            "sha256": "460fd3f71039e41743b2955c8bcc06742905de5d09501b55747b402bab585530",
+            "git_blob": "66d9071ab3fb3e55ae1c1fff97915d0ae9cebec6",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionParameters.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionPigeonhole.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionPigeonhole.lean",
+            "sha256": "7e88fd1c53aa6248f0874a7f88be914d7b2300119f48239d1b732981652e949a",
+            "git_blob": "18c883189259c30df8426675e862652235255782",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionPigeonhole.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionRestriction.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionRestriction.lean",
+            "sha256": "23593bf84454e97f1c8111a453089b31596bbf96ecd61a781869d0e613cdd3ce",
+            "git_blob": "41c1902128de5ea098500cccc02e4c40e57802cc",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionRestriction.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionRup.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionRup.lean",
+            "sha256": "e03f7e563096080749fe45ec13372025e0d47ad874b1af508de5444ece568aea",
+            "git_blob": "04bf210b56f45cd5cf50d3da08d6e1c83ef9721b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionRup.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionRupAdditions.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionRupAdditions.lean",
+            "sha256": "f1f598948945528aedf01d0e8fe641f998d7a1f1b218d3999590b8167eb536a5",
+            "git_blob": "7992347a120a3f7b9e89c6515c4f8df88ac4a33b",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionRupAdditions.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionSlice.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionSlice.lean",
+            "sha256": "c75b36be9188f35bac24b4bdd66dcddbbebc18b1adee0c2484bfd043d6adb96a",
+            "git_blob": "42237e99620416e8f18a23195c11838096fef3b1",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionSlice.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionStrong.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatResolutionStrong.lean",
+            "sha256": "c28101fb1d0198481119b6d8ee83f2002641f80d5418bb377b57d9f950c34fbb",
+            "git_blob": "a7ed3d5118a75d5cc6bc3611a2e4333e241e2d33",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatResolutionStrong.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatTseitinAlignment.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatTseitinAlignment.lean",
+            "sha256": "41906effb1ceba58580790403196c5f9b80ba9d4fea41486a942dd77827b0cf8",
+            "git_blob": "15041685c0f5c8d04ee77e3f85057615866e8279",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatTseitinAlignment.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatTseitinBoundarySupports.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatTseitinBoundarySupports.lean",
+            "sha256": "253fbe832b69123116d4d8decaf3bb9f0207de2c95a02129c4e22d1fd3526a00",
+            "git_blob": "cb8c92f6f95e0db9de7b925b47192144b6b163b9",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatTseitinBoundarySupports.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatTseitinCache.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatTseitinCache.lean",
+            "sha256": "9abc71cc6af91be6fad5f6dceb62ea2eb9d9b6eef9ae3d465ba0fc048a9850bb",
+            "git_blob": "114c9bd876b5bfd11e21362a4cf47f3096bd0158",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatTseitinCache.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatTseitinExpansion.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatTseitinExpansion.lean",
+            "sha256": "97cdd2ac17da5ce04da49ffe5115422b865420b59820ebb705ea72c1b2bb7f3d",
+            "git_blob": "a00821851fbd347399a0a3cd77445ae175d65bd9",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatTseitinExpansion.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatTseitinFibers.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatTseitinFibers.lean",
+            "sha256": "6382e862d75beb64216c6f8163fd084e196d1789ea7b18e5b65fb85e7e972eac",
+            "git_blob": "10c73a48a161005fb952c4385bb04a24078a3010",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatTseitinFibers.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatTseitinGirth.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatTseitinGirth.lean",
+            "sha256": "de19ea859e79f04ee46fce8c539388b57292fc4e9fe87170b4074729c527304e",
+            "git_blob": "4bfa48e85796d4843c0699515fab4292f0a6fe46",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatTseitinGirth.lean"
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatTseitinRobustAlignment.lean",
+            "archivePath": "left-to-solve/sources/fork/1/research/pnp-resolution-replay/SatTseitinRobustAlignment.lean",
+            "sha256": "7c06918e8c09742d6a196c01f391516f6e50daa67512ccc324fb5d88b0d88061",
+            "git_blob": "e976467c83b4023faf951c167b7c9af6a2ac1b45",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7e7973d1284319474540e00270fd04441a29820f/research/pnp-resolution-replay/SatTseitinRobustAlignment.lean"
+          }
+        ],
+        "scopedFileCount": 29
+      }
+    ]
+  },
+  "historical_patch_packets": {
+    "nodes": 5,
+    "also_in_public_graph": 5,
+    "overlap_with_file_copy_nodes": 0,
+    "snapshots": [
+      {
+        "repository": "ilakkmanoharan/lemmalib",
+        "number": 1,
+        "commit": "dcb7f14d0126197f570571f61ae61312fbf155d4",
+        "tree": "b4f49674ee9a2af84d707288ebec45facdd8adaa",
+        "archived_patch": "research/pr-versions/pr-1/v1/changes.patch.gz",
+        "version_record": "research/pr-versions/pr-1/v1/version.json",
+        "archive_url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/research/pr-versions/pr-1/v1/changes.patch.gz"
+      },
+      {
+        "repository": "ilakkmanoharan/lemmalib",
+        "number": 1,
+        "commit": "23bbe90828e130578e521bae416f26c572d4aca5",
+        "tree": "a01aecfcf1e65824020703e584cccb300dc9ba9a",
+        "archived_patch": "research/pr-versions/pr-1/v2/changes.patch",
+        "version_record": "research/pr-versions/pr-1/v2/version.json",
+        "archive_url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/research/pr-versions/pr-1/v2/changes.patch"
+      },
+      {
+        "repository": "ilakkmanoharan/lemmalib",
+        "number": 1,
+        "commit": "9e6d4f1c360e3be3635b01c398469c168e1afc17",
+        "tree": "1596b57361c5d7ffa73d46cf15fd2380876c348c",
+        "archived_patch": "research/pr-versions/pr-1/v3/changes.patch",
+        "version_record": "research/pr-versions/pr-1/v3/version.json",
+        "archive_url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/research/pr-versions/pr-1/v3/changes.patch"
+      },
+      {
+        "repository": "ilakkmanoharan/lemmalib",
+        "number": 1,
+        "commit": "25145334b54024bf05b3291fbd820ea77eb9d024",
+        "tree": "ab0d12c0e13df5971bc9d5b4162e9d4338274833",
+        "archived_patch": "research/pr-versions/pr-1/v4/changes.patch",
+        "version_record": "research/pr-versions/pr-1/v4/version.json",
+        "archive_url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/research/pr-versions/pr-1/v4/changes.patch"
+      },
+      {
+        "repository": "ilakkmanoharan/lemmalib",
+        "number": 2,
+        "commit": "11ed31dd966487e5786705fd53d16f3bf57146d5",
+        "tree": "9d5beef9bddb413f92cdee0eecb2d4e7ab010b6d",
+        "archived_patch": "research/pr-versions/pr-2/v1/changes.patch.gz",
+        "version_record": "research/pr-versions/pr-2/v1/version.json",
+        "archive_url": "https://github.com/ilakkmanoharan/lemmalib/blob/433705084919ac05205fc59930bcc699b32e128d/research/pr-versions/pr-2/v1/changes.patch.gz"
+      }
+    ]
+  },
+  "minimum_durable_coverage_in_audited_indexes": {
+    "nodes_with_file_copy_or_patch_packet": 114,
+    "other_indexed_nodes": 129,
+    "scope": "Counts are limited to the two pinned public evidence manifests. Other tree paths may contain exact source bytes without a verified revision association. Partial file coverage does not certify a complete replay."
+  },
+  "historical_recovery": {
+    "checked_flags": 2,
+    "unrecovered_among_checked": 0,
+    "independent_status": "Both exact Git commit and tree objects and all six listed changed file blobs were recovered through the public low-level GitHub endpoints. This audit did not replay all 239 distinct origin commits or validate every historical branch and dependency.",
+    "records": [
+      {
+        "public_pull_request": "https://github.com/ilakkmanoharan/open-math-agents/pull/1",
+        "repository": "ilakkmanoharan/open-math-agents",
+        "commit": "d58a9b9914549f4456b4b589d5932c4bd99c2918",
+        "origin_commit_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/d58a9b9914549f4456b4b589d5932c4bd99c2918",
+        "observed_low_level_commit_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/d58a9b9914549f4456b4b589d5932c4bd99c2918",
+        "tree": "c7718cb6a14b892aa4c4ab0a830d4bf6dc77d5b4",
+        "public_high_level_commit_api_status": 429,
+        "independently_recovered_source_blobs": [
+          {
+            "path": "research/pnp-resolution-replay/README.md",
+            "git_blob": "835528c352f1f8e16e0a721e6dec91ec76d441d5",
+            "stored_lemmaLib_paths": []
+          },
+          {
+            "path": "research/pnp-resolution-replay/SatResolutionRupAdditions.lean",
+            "git_blob": "08ada6e230c92936e144a16252dc3b9c546535c8",
+            "stored_lemmaLib_paths": []
+          },
+          {
+            "path": "research/pnp-resolution-replay/check.sh",
+            "git_blob": "2e8e8f676f343644dfd7b4aa7a7fdaa6aadf94fb",
+            "stored_lemmaLib_paths": []
+          }
+        ]
+      },
+      {
+        "public_pull_request": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
+        "repository": "ilakkmanoharan/open-math-agents",
+        "commit": "2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+        "origin_commit_url": "https://github.com/ilakkmanoharan/open-math-agents/commit/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+        "observed_low_level_commit_url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/commits/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+        "tree": "9a74bda2c833f2bdf70bb26375bf905d49778602",
+        "public_high_level_commit_api_status": 429,
+        "independently_recovered_source_blobs": [
+          {
+            "path": "research/hilbert-octant-basin/AXIOMS.txt",
+            "git_blob": "f74db41ecc1072099e853d98ab05b92192ae28b0",
+            "stored_lemmaLib_paths": [
+              "left-to-solve/sources/fork/9/research/hilbert-octant-basin/AXIOMS.txt"
+            ]
+          },
+          {
+            "path": "research/hilbert-octant-basin/OctantBoundary.lean",
+            "git_blob": "4b811ac4aea0c51b1dbc8327cf94cc1b0972a822",
+            "stored_lemmaLib_paths": [
+              "left-to-solve/sources/fork/9/research/hilbert-octant-basin/OctantBoundary.lean"
+            ]
+          },
+          {
+            "path": "research/hilbert-octant-basin/README.md",
+            "git_blob": "ae51f187814acfa32e2841beef22b1b36ce53d5b",
+            "stored_lemmaLib_paths": [
+              "left-to-solve/sources/fork/9/research/hilbert-octant-basin/README.md"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

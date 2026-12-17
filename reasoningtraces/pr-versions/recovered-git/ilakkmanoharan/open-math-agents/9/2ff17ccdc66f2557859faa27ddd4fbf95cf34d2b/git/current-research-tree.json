@@ -1,0 +1,14 @@
+{
+  "sha": "fdebbfc3ce963006544f2856cbf695b71e673492",
+  "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/fdebbfc3ce963006544f2856cbf695b71e673492",
+  "tree": [
+    {
+      "path": "hilbert-octant-basin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f01730d82458230d8ddf72e56d3d8e6aefa7ec37",
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/f01730d82458230d8ddf72e56d3d8e6aefa7ec37"
+    }
+  ],
+  "truncated": false
+}

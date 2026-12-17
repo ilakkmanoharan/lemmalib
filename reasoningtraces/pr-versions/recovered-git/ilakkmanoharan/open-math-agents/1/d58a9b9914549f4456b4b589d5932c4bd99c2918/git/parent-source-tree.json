@@ -1,0 +1,95 @@
+{
+  "sha": "7585388945f4de9956676ea3b74a882e7a3a2d75",
+  "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/trees/7585388945f4de9956676ea3b74a882e7a3a2d75",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90714cf9e6bef1e9e1e35e0b98e413474ab01191",
+      "size": 5031,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/90714cf9e6bef1e9e1e35e0b98e413474ab01191"
+    },
+    {
+      "path": "SatResolutionCache.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a91fe69645b873c0b42b1d1eadec8d4bbdc86f69",
+      "size": 8760,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/a91fe69645b873c0b42b1d1eadec8d4bbdc86f69"
+    },
+    {
+      "path": "SatResolutionCritical.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dd019b35e21c58b6261ed8c0964f82907f3dbfb",
+      "size": 27720,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/9dd019b35e21c58b6261ed8c0964f82907f3dbfb"
+    },
+    {
+      "path": "SatResolutionDag.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a245b48b46cc8da946331a23428a88865ce1e41",
+      "size": 19577,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/1a245b48b46cc8da946331a23428a88865ce1e41"
+    },
+    {
+      "path": "SatResolutionParameters.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66d9071ab3fb3e55ae1c1fff97915d0ae9cebec6",
+      "size": 14945,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/66d9071ab3fb3e55ae1c1fff97915d0ae9cebec6"
+    },
+    {
+      "path": "SatResolutionPigeonhole.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a60adeb83df9e66b1f83daae67c0a58fda04e08",
+      "size": 9188,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/7a60adeb83df9e66b1f83daae67c0a58fda04e08"
+    },
+    {
+      "path": "SatResolutionRestriction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41c1902128de5ea098500cccc02e4c40e57802cc",
+      "size": 47782,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/41c1902128de5ea098500cccc02e4c40e57802cc"
+    },
+    {
+      "path": "SatResolutionRup.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2224971a52a0d673e9ef85c8a0ecab7e0077620a",
+      "size": 12837,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/2224971a52a0d673e9ef85c8a0ecab7e0077620a"
+    },
+    {
+      "path": "SatResolutionSlice.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42237e99620416e8f18a23195c11838096fef3b1",
+      "size": 18451,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/42237e99620416e8f18a23195c11838096fef3b1"
+    },
+    {
+      "path": "SatResolutionStrong.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7ed3d5118a75d5cc6bc3611a2e4333e241e2d33",
+      "size": 11086,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/a7ed3d5118a75d5cc6bc3611a2e4333e241e2d33"
+    },
+    {
+      "path": "check.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f92cc3880b13377cd0a57c2152c217d00eb2878",
+      "size": 477,
+      "url": "https://api.github.com/repos/ilakkmanoharan/open-math-agents/git/blobs/7f92cc3880b13377cd0a57c2152c217d00eb2878"
+    }
+  ],
+  "truncated": false
+}
