@@ -2,7 +2,7 @@
 
 Ilakkuvaselvi Manoharan, Independent Researcher, Naperville, Illinois, USA. [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416).
 
-The December 16, 2026 graph records 184 public PRs and 283 exact commit versions. It preserves earlier numbering and links each version to the original GitHub commit, its observed parent relationships, and available review and verification evidence. [Machine-readable graph](version-graph.json) · [Public LemmaPilot version graph](https://ilakk-manoharan.vercel.app/projects/lemmapilot/research-versions).
+The December 17, 2026 graph records 184 public PRs and 283 exact commit versions. It preserves earlier numbering and links each version to the original GitHub commit, its observed parent relationships, and available review and verification evidence. [Machine-readable graph](version-graph.json) · [Public LemmaPilot version graph](https://ilakk-manoharan.vercel.app/projects/lemmapilot/research-versions).
 
 - [Fork research source snapshots](fork-research-sources/manifest.json) preserve changed files and pinned tools for the fourteen added PR records, including the recovered Hilbert octant PR.
 - [CSLib Frontier evidence](cslib-frontier/README.md) preserves both public proof lineages, including the registry correction and the landed anchored-residual commit.
