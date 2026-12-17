@@ -21,7 +21,7 @@ The December 16 research backlog contains 112 candidates. Each record gives the 
 | [UAC-009 · Finite deterministic recurrence and eventual periodicity](UAC-009.md) | Proof | Candidate awaiting Lean verification |
 | [UAC-010 · Finite quotient with exact reachability certificate](UAC-010.md) | Reduction | Candidate awaiting Lean verification |
 | [UAC-011 · Finite probability vector and row-stochastic transition kernel](UAC-011.md) | Definition | Lean checked supporting definitions |
-| [UAC-012 · Stochastic evolution preserves normalization and positivity](UAC-012.md) | Proof | Lean checked in source |
+| [UAC-012 · Stochastic evolution preserves normalization and positivity](UAC-012.md) | Proof | Lean verified |
 | [UAC-013 · Pushforward distribution along a finite coarse map](UAC-013.md) | Proof | Partial Lean evidence |
 | [UAC-014 · Projected microscopic transition rows and lumpability predicate](UAC-014.md) | Definition | Lean checked supporting definition |
 | [UAC-015 · Representative-independent macro kernel](UAC-015.md) | Reduction | Lean verified |

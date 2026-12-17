@@ -1,0 +1,16 @@
+GitHub Codespaces kernel verification, December 16, 2026 (America/Chicago)
+Lean command exit status: 0
+LemmaLib checkout: 11ed31dd966487e5786705fd53d16f3bf57146d5
+Mathlib revision: 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+Supplemental declarations for UAC-012
+
+'UniverseAsComputation.ApproximateClosure.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.ApproximateClosure.step_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256 of pinned ApproximateClosure.lean
+240948bb938cb8d8e9dd7ce960d53c33eed9f54bbf6e1b96f88931ba32d73dda
+
+SHA-256 of the complete raw Lean output
+1e71ae5e6b6ac8de037b9131c4f9bac220bbbd72b5b1e975736dd1ea5dc01b1c
