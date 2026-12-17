@@ -776,6 +776,94 @@
             "lakefile.toml"
           ],
           "unavailable_optional_paths": []
+        },
+        {
+          "version": "v4",
+          "commit": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "parents": [
+            "76c75dd345ac83e2664d264dbfa3a75f1c86dbed"
+          ],
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/commit/57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "files": [
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+              "git_blob": "cd8285b03589b59741b2b2ec93992fbfe6b367b0",
+              "sha256": "907c39f6375262fe92607aacb7ecca25e1598ef574710e86fe84dcb8e5b620c4",
+              "bytes": 1184,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+              "archive_path": "blobs/90/907c39f6375262fe92607aacb7ecca25e1598ef574710e86fe84dcb8e5b620c4",
+              "encoding": "raw"
+            },
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "git_blob": "87fa542d066ad2f4ed404e11aaf9706d4f0bfacb",
+              "sha256": "212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "bytes": 4034,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "archive_path": "blobs/21/212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "encoding": "raw"
+            },
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.md",
+              "git_blob": "5efccde44f6c6b4105d17aae030477567729fa7f",
+              "sha256": "c6720d8fe639cabba0f12c0e52de3927f6ad330495078358f8690c25ed6b2ddb",
+              "bytes": 3580,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.md",
+              "archive_path": "blobs/c6/c6720d8fe639cabba0f12c0e52de3927f6ad330495078358f8690c25ed6b2ddb",
+              "encoding": "raw"
+            }
+          ],
+          "absent_optional_paths": [
+            "lean-toolchain",
+            "lake-manifest.json",
+            "lakefile.lean",
+            "lakefile.toml"
+          ],
+          "unavailable_optional_paths": []
+        },
+        {
+          "version": "v5",
+          "commit": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "parents": [
+            "57e385fa1c40d386ebab2377a0b25e619da40a15"
+          ],
+          "source": "https://github.com/ilakkmanoharan/open-math-agents/commit/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "files": [
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+              "git_blob": "cd8285b03589b59741b2b2ec93992fbfe6b367b0",
+              "sha256": "907c39f6375262fe92607aacb7ecca25e1598ef574710e86fe84dcb8e5b620c4",
+              "bytes": 1184,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+              "archive_path": "blobs/90/907c39f6375262fe92607aacb7ecca25e1598ef574710e86fe84dcb8e5b620c4",
+              "encoding": "raw"
+            },
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "git_blob": "87fa542d066ad2f4ed404e11aaf9706d4f0bfacb",
+              "sha256": "212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "bytes": 4034,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.lean",
+              "archive_path": "blobs/21/212d04afd593ee63e07ebd0dcbd70bfa82e5cdd7921835d13761f2085bedc939",
+              "encoding": "raw"
+            },
+            {
+              "path": "research/uac-symbolic-collatz/SymbolicCollatz.md",
+              "git_blob": "d8d870eea6cf7ebee61da1cc0f14dde24cf63837",
+              "sha256": "92d520fcfb84ff7e8302376b115a2b5185b0ab6a8c6bcefa890b3fa9db22a9de",
+              "bytes": 4102,
+              "public_source": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.md",
+              "archive_path": "blobs/92/92d520fcfb84ff7e8302376b115a2b5185b0ab6a8c6bcefa890b3fa9db22a9de",
+              "encoding": "raw"
+            }
+          ],
+          "absent_optional_paths": [
+            "lean-toolchain",
+            "lake-manifest.json",
+            "lakefile.lean",
+            "lakefile.toml"
+          ],
+          "unavailable_optional_paths": []
         }
       ]
     },
