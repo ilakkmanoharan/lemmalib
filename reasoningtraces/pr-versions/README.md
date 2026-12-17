@@ -11,7 +11,6 @@ The December 16, 2026 graph records 182 public PRs and 281 exact commit versions
 - [Independent approval evidence](proposal-approvals-2026-12-16/README.md) records the thirty exact Left to Solve reviews, their finite checks, and the remaining universal conjectures.
 - [Symbolic Collatz CI retry evidence](ci-retries/symbolic-collatz-303804.md) records revisions v4 and v5 and the linked Actions observations.
 - [Left to Solve fork checker refresh](ci-retries/uac-fork-checker-refresh.md) records five proof-identical revisions and their Actions runs.
-- [Left to Solve fork checker refresh](ci-retries/uac-fork-checker-refresh.md) records five proof-identical revisions and their Actions runs.
 - [Left to Solve fork GNU awk refresh](ci-retries/uac-fork-gawk-refresh.md) records five proof-identical revisions and their Actions runs.
 
 Source files retain their original license notices. The records distinguish hosted checks, kernel verdicts, repository review, and catalogue acceptance.
