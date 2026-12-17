@@ -31,8 +31,8 @@ The December 16 research backlog contains 112 candidates. Each record gives the 
 | [UAC-019 · Strong lumpability iff exact predictive closure](UAC-019.md) | Proof | Lean verified |
 | [UAC-020 · Path probability and the macro Markov property](UAC-020.md) | Proof | Candidate awaiting Lean verification |
 | [UAC-021 · Composition of stochastic kernels and matrix powers](UAC-021.md) | Proof | Partial Lean evidence |
-| [UAC-022 · Composition of strongly lumpable scales](UAC-022.md) | Proof | Candidate awaiting Lean verification |
-| [UAC-023 · Stationary distribution projection](UAC-023.md) | Proof | Candidate awaiting Lean verification |
+| [UAC-022 · Composition of strongly lumpable scales](UAC-022.md) | Proof | Lean verified |
+| [UAC-023 · Stationary distribution projection](UAC-023.md) | Proof | Lean verified |
 | [UAC-024 · Partition refinement algorithm for coarsest compatible refinement](UAC-024.md) | Reduction | Candidate awaiting Lean verification |
 | [UAC-025 · Executable rational lumpability checker and failure witness](UAC-025.md) | Verification | Candidate awaiting Lean verification |
 | [UAC-026 · Total variation distance for finite distributions](UAC-026.md) | Definition | Lean checked supporting definition |

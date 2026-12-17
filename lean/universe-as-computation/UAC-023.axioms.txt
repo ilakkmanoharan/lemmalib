@@ -1,0 +1,13 @@
+GitHub Codespaces kernel verification, December 16, 2026
+
+LemmaLib checkout 11ed31dd966487e5786705fd53d16f3bf57146d5
+Lean 4.33.1 · Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Reproduce in lean/universe-as-computation after lake build.
+lake env lean -j 2 -DElab.async=false -DwarningAsError=true UAC023.lean
+
+Source SHA-256 9834056d2472a0a98609338af9aa8ae148663b0d7ab773fc532b73ca8378dfac
+Lean output SHA-256 c3b0faef64399f3d1f063ada5284d7d06ed398b9a15e454e7033085d7437d0ab
+
+'UniverseAsComputation.stationaryPMFProjects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.periodicPMFProjects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniverseAsComputation.stationaryMacroHasNonstationaryLift' depends on axioms: [propext, Classical.choice, Quot.sound]
