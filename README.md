@@ -2,6 +2,8 @@
 
 [Browse the research PR version graph](research/pr-versions/README.md).
 
+[Browse the 112 Universe as Computation research records](reasoningtraces/universe-as-computation/).
+
 **Ilakkuvaselvi Manoharan** · Independent Researcher, Naperville, Illinois, USA · [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416)
 
 A catalogue and Lean library for mathematical contributions by Ilakkuvaselvi Manoharan. Each reduction, explicit hypothesis, and proof has its own scope and evidence. Multiple appearances of the same mathematics in a paper, repository, or registry are linked as provenance.

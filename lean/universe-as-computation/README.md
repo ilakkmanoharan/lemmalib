@@ -4,6 +4,8 @@ Ilakkuvaselvi Manoharan · Independent Researcher, Naperville, Illinois, USA · 
 
 This package collects five formal developments from *The Universe as Computation*. Each has a separate public research PR and a declaration-level axiom report. The imported `ParityWord` source has the exact companion pin used in the original replay of symbolic Collatz. [Pinned file provenance](source-provenance.json)
 
+[Browse the individual candidate records](../../reasoningtraces/universe-as-computation/).
+
 | Module | Checked contribution | Research PRs |
 | --- | --- | --- |
 | `ApproximateClosure` | Finite total-variation error bounds under an explicit projected-row defect, with a separate bound under contraction | [Left to Solve research-fork #16](https://github.com/ilakkmanoharan/open-math-agents/pull/16), [LemmaPilot #39, restricted access](https://github.com/ilakkmanoharan/LemmaPilot/pull/39) |

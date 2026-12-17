@@ -8,6 +8,7 @@ These research notes map targets, reductions, explicit hypotheses, and evidence.
 - [Beal conjecture](beal/)
 - [Tensor geometry and residue-affine dynamics](tensor-geometry/)
 - [SAT and complexity](sat-and-complexity/)
+- [The Universe as Computation research records](universe-as-computation/)
 - [Every indexed PR by concept](pull-requests/)
 - [Milestone coverage and conjecture status](progress.md)
 - [Paper catalogue](../papers/)
