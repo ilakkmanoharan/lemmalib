@@ -1,0 +1,40 @@
+GitHub Codespaces kernel audit, December 16, 2026 (America/Chicago)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Left to Solve linter and merged prerequisites 2284bb8dec40de4bd9dbedced6f1f3ae121463a3
+
+Lean passed with autoImplicit=false, relaxedAutoImplicit=false, and warningAsError=true.
+The focused replay retained the exact merged definitions and merged proof helpers
+for the two targets alongside the pinned ordinary Collatz definition.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2.join_mod32_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2.join_mod64_24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2.join_mod64_47' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2.no_mismatch_at_joined_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Pinned Left to Solve linter
+{"ok":true,"file":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.lean","target":"OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1.H2","prerequisite":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.lean","errors":[]}
+{"ok":true,"file":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.lean","target":"OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2.H2","prerequisite":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.lean","errors":[]}
+
+Exact source hashes (SHA-256)
+bb2895f236636fea05cb5e007032a85b665b1e95788a1c09e0526badfdf18b56  parity/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.lean
+26c3ab621cb3dc1ee36baa175d7da6a787655c9d1900dc9251520994e813a8d3  mixed/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.lean
+
+Git blobs of the checked prerequisites
+R3 c8ca13ffbd682cc5608480a1c494fc9128f39c5a
+R3.H1.R1.H2.R1 77c2f110073efde73dd0403efed05547e718a1c6
+R3.H1.R3.H2.R2 8d0990c1d46f1aaea29bd42f4c939739dbe9b780
