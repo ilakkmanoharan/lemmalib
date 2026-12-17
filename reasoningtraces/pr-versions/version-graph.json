@@ -2,12 +2,943 @@
   "schemaVersion": 1,
   "asOf": "2026-12-16",
   "summary": {
-    "pullRequests": 179,
-    "revisions": 273,
+    "pullRequests": 182,
+    "revisions": 276,
     "withEarlierHistory": 37,
     "unavailableSources": 0
   },
   "pullRequests": [
+    {
+      "id": "google-deepmind/formal-papers-2026#60",
+      "repository": "google-deepmind/formal-papers-2026",
+      "number": 60,
+      "venue": "google-deepmind/formal-papers-2026",
+      "title": "Formalize synchronized Collatz seeds and exact first hitting times",
+      "url": "https://github.com/google-deepmind/formal-papers-2026/pull/60",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T05:30:22Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "e97ca36844b16b850e380454767b19c927f46ee9",
+          "number": 1,
+          "sha": "e97ca36844b16b850e380454767b19c927f46ee9",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:30:16Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/formal-papers-2026/commit/e97ca36844b16b850e380454767b19c927f46ee9",
+          "parents": [
+            {
+              "sha": "704d409a167f1834d9c4b31e8c03bba27373ed83",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/formal-papers-2026/blob/e97ca36844b16b850e380454767b19c927f46ee9/other/manoharan-collatz-synchronized-seed-quotas/formalization.yaml",
+            "toolchain": "Lean 4.36.0"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Source paper",
+              "url": "https://sci-layer.vercel.app/articles/collatz-synchronized-seed-quotas"
+            },
+            {
+              "label": "Upstream checks",
+              "url": "https://github.com/google-deepmind/formal-papers-2026/pull/60/checks"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "google-deepmind/formal-papers-2026#59",
+      "repository": "google-deepmind/formal-papers-2026",
+      "number": 59,
+      "venue": "google-deepmind/formal-papers-2026",
+      "title": "Formalize finite parity precision and a fixed-residue Collatz obstruction",
+      "url": "https://github.com/google-deepmind/formal-papers-2026/pull/59",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T05:25:21Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "941465745b96691aa576d980ee95f8dacad50f88",
+          "number": 1,
+          "sha": "941465745b96691aa576d980ee95f8dacad50f88",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:25:15Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/formal-papers-2026/commit/941465745b96691aa576d980ee95f8dacad50f88",
+          "parents": [
+            {
+              "sha": "704d409a167f1834d9c4b31e8c03bba27373ed83",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/formal-papers-2026/blob/941465745b96691aa576d980ee95f8dacad50f88/other/manoharan-collatz-finite-parity-precision-quotient-obstruction/formalization.yaml",
+            "toolchain": "Lean 4.36.0"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Source paper",
+              "url": "https://sci-layer.vercel.app/articles/collatz-finite-parity-precision-quotient-obstruction"
+            },
+            {
+              "label": "Upstream checks",
+              "url": "https://github.com/google-deepmind/formal-papers-2026/pull/59/checks"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "google-deepmind/formal-papers-2026#58",
+      "repository": "google-deepmind/formal-papers-2026",
+      "number": 58,
+      "venue": "google-deepmind/formal-papers-2026",
+      "title": "Formalize A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+      "url": "https://github.com/google-deepmind/formal-papers-2026/pull/58",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T05:24:28Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "8e5eca4c615e5d400a1230e622739c5a73bd5f8d",
+          "number": 1,
+          "sha": "8e5eca4c615e5d400a1230e622739c5a73bd5f8d",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:24:26Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/formal-papers-2026/commit/8e5eca4c615e5d400a1230e622739c5a73bd5f8d",
+          "parents": [
+            {
+              "sha": "704d409a167f1834d9c4b31e8c03bba27373ed83",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/formal-papers-2026/blob/8e5eca4c615e5d400a1230e622739c5a73bd5f8d/other/manoharan-ternary-seven-cycle-least-period/formalization.yaml",
+            "toolchain": "Lean 4.36.0"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Source paper",
+              "url": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+            },
+            {
+              "label": "Upstream checks",
+              "url": "https://github.com/google-deepmind/formal-papers-2026/pull/58/checks"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/open-math-agents#19",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "number": 19,
+      "venue": "Left to Solve companion fork",
+      "title": "UAC-079 research evidence: certify the 80-site diffusion-decay toy model",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/19",
+      "topic": "Mathematical physics",
+      "state": "open",
+      "observedAt": "2026-12-17T05:06:14Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
+          "number": 1,
+          "sha": "958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
+          "disposition": "original",
+          "observedAt": "2026-12-16T21:11:05+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
+          "parents": [
+            {
+              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "caa62613a66872cf0ebf85c77b0e8d2795ba0296",
+          "number": 2,
+          "sha": "caa62613a66872cf0ebf85c77b0e8d2795ba0296",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T21:11:09+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/caa62613a66872cf0ebf85c77b0e8d2795ba0296",
+          "parents": [
+            {
+              "sha": "958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
+              "nodeId": "958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Previous hosted check",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49906023385/job/153805914555"
+            }
+          ]
+        },
+        {
+          "id": "f1d47c45595ea7fd5cff2c3034e750546f521bae",
+          "number": 3,
+          "sha": "f1d47c45595ea7fd5cff2c3034e750546f521bae",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:06:14Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/f1d47c45595ea7fd5cff2c3034e750546f521bae",
+          "parents": [
+            {
+              "sha": "caa62613a66872cf0ebf85c77b0e8d2795ba0296",
+              "nodeId": "caa62613a66872cf0ebf85c77b0e8d2795ba0296",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned axiom report from the unchanged research package",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/f1d47c45595ea7fd5cff2c3034e750546f521bae/research/uac-toy-diffusion/ToyDiffusion.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions run",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49980921507"
+            },
+            {
+              "label": "Reviewed fork fixture backport",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/open-math-agents#18",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "number": 18,
+      "venue": "Left to Solve companion fork",
+      "title": "UAC-065–067 research evidence: spherical gravity and Earth–Mars ratios",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/18",
+      "topic": "Mathematical physics",
+      "state": "open",
+      "observedAt": "2026-12-17T05:05:09Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "116f457caac45184f3c765c6a5e148adf7fcc8fa",
+          "number": 1,
+          "sha": "116f457caac45184f3c765c6a5e148adf7fcc8fa",
+          "disposition": "original",
+          "observedAt": "2026-12-16T21:11:33+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/116f457caac45184f3c765c6a5e148adf7fcc8fa",
+          "parents": [
+            {
+              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "b63697b7b2e2332c2951e182c44680382a52bc62",
+          "number": 2,
+          "sha": "b63697b7b2e2332c2951e182c44680382a52bc62",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T21:11:41+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/b63697b7b2e2332c2951e182c44680382a52bc62",
+          "parents": [
+            {
+              "sha": "116f457caac45184f3c765c6a5e148adf7fcc8fa",
+              "nodeId": "116f457caac45184f3c765c6a5e148adf7fcc8fa",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Previous hosted check",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49906754333/job/153808538021"
+            }
+          ]
+        },
+        {
+          "id": "76c738490b444f2e80dc953351f9d574e4403480",
+          "number": 3,
+          "sha": "76c738490b444f2e80dc953351f9d574e4403480",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:05:09Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/76c738490b444f2e80dc953351f9d574e4403480",
+          "parents": [
+            {
+              "sha": "b63697b7b2e2332c2951e182c44680382a52bc62",
+              "nodeId": "b63697b7b2e2332c2951e182c44680382a52bc62",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned axiom report from the unchanged research package",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c738490b444f2e80dc953351f9d574e4403480/research/uac-spherical-gravity/SphericalGravity.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions run",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49981732839"
+            },
+            {
+              "label": "Reviewed fork fixture backport",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/open-math-agents#17",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "number": 17,
+      "venue": "Left to Solve companion fork",
+      "title": "UAC-019 research evidence: exact predictive closure and strong lumpability",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/17",
+      "topic": "Finite probability",
+      "state": "open",
+      "observedAt": "2026-12-17T05:05:01Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "1a85abba051843638ab5a4324281a6138c6fdcee",
+          "number": 1,
+          "sha": "1a85abba051843638ab5a4324281a6138c6fdcee",
+          "disposition": "original",
+          "observedAt": "2026-12-16T20:45:24+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/1a85abba051843638ab5a4324281a6138c6fdcee",
+          "parents": [
+            {
+              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "5c4703f5346da770a70256fe703088d2e2264a9c",
+          "number": 2,
+          "sha": "5c4703f5346da770a70256fe703088d2e2264a9c",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T20:45:37+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/5c4703f5346da770a70256fe703088d2e2264a9c",
+          "parents": [
+            {
+              "sha": "1a85abba051843638ab5a4324281a6138c6fdcee",
+              "nodeId": "1a85abba051843638ab5a4324281a6138c6fdcee",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Previous hosted check",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49900952505/job/153860217600"
+            }
+          ]
+        },
+        {
+          "id": "9099df9c8b14dd56ec465b3221a17583ed01131f",
+          "number": 3,
+          "sha": "9099df9c8b14dd56ec465b3221a17583ed01131f",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:05:01Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/9099df9c8b14dd56ec465b3221a17583ed01131f",
+          "parents": [
+            {
+              "sha": "5c4703f5346da770a70256fe703088d2e2264a9c",
+              "nodeId": "5c4703f5346da770a70256fe703088d2e2264a9c",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned axiom report from the unchanged research package",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/9099df9c8b14dd56ec465b3221a17583ed01131f/research/uac-exact-closure/ExactClosure.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions run",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49980749086"
+            },
+            {
+              "label": "Reviewed fork fixture backport",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/open-math-agents#16",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "number": 16,
+      "venue": "Left to Solve companion fork",
+      "title": "UAC-034–035 research evidence: finite total-variation error bounds",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/16",
+      "topic": "Finite probability",
+      "state": "open",
+      "observedAt": "2026-12-17T05:04:52Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
+          "number": 1,
+          "sha": "c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
+          "disposition": "original",
+          "observedAt": "2026-12-16T20:39:14+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
+          "parents": [
+            {
+              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "1571621753c2ce597d88c33ceb16ad60d0b69835",
+          "number": 2,
+          "sha": "1571621753c2ce597d88c33ceb16ad60d0b69835",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T20:43:28+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/1571621753c2ce597d88c33ceb16ad60d0b69835",
+          "parents": [
+            {
+              "sha": "c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
+              "nodeId": "c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Previous hosted check",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49900414714/job/153785511460"
+            }
+          ]
+        },
+        {
+          "id": "74e7b2f3b42e5fd248a30d4bbbcc4ebfe2fccc7a",
+          "number": 3,
+          "sha": "74e7b2f3b42e5fd248a30d4bbbcc4ebfe2fccc7a",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:04:52Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/74e7b2f3b42e5fd248a30d4bbbcc4ebfe2fccc7a",
+          "parents": [
+            {
+              "sha": "1571621753c2ce597d88c33ceb16ad60d0b69835",
+              "nodeId": "1571621753c2ce597d88c33ceb16ad60d0b69835",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned axiom report from the unchanged research package",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/74e7b2f3b42e5fd248a30d4bbbcc4ebfe2fccc7a/research/uac-approximate-closure/ApproximateClosure.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions run",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49980731194"
+            },
+            {
+              "label": "Reviewed fork fixture backport",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/open-math-agents#15",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "number": 15,
+      "venue": "Left to Solve companion fork",
+      "title": "Formalize finite Collatz parity words and exact survival thresholds",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/15",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T05:04:13Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "2fe4a90855e8cc1564063cd1638a77f70adcaa50",
+          "number": 1,
+          "sha": "2fe4a90855e8cc1564063cd1638a77f70adcaa50",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T02:55:13+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/2fe4a90855e8cc1564063cd1638a77f70adcaa50",
+          "parents": [
+            {
+              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Previous hosted check",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49706022566/job/153114746363"
+            }
+          ]
+        },
+        {
+          "id": "1bbf5d4d47eb2760f3972d25ffdae938af952410",
+          "number": 2,
+          "sha": "1bbf5d4d47eb2760f3972d25ffdae938af952410",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:04:13Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/1bbf5d4d47eb2760f3972d25ffdae938af952410",
+          "parents": [
+            {
+              "sha": "2fe4a90855e8cc1564063cd1638a77f70adcaa50",
+              "nodeId": "2fe4a90855e8cc1564063cd1638a77f70adcaa50",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned axiom report from the unchanged research package",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1bbf5d4d47eb2760f3972d25ffdae938af952410/research/tensor-geometry-finite-parity-words/AXIOMS.txt"
+            },
+            {
+              "label": "Hosted Actions run",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49980863284"
+            },
+            {
+              "label": "Reviewed fork fixture backport",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "lefttosolve2/open-math-agents#303804",
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 303804,
+      "venue": "Left to Solve",
+      "title": "Collatz research: finite parity precision and the fixed-residue quotient obstruction",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/303804",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T01:42:11Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "71035eb73076234c1b13757ceae3a93a1aeef317",
+          "number": 1,
+          "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
+          "disposition": "original",
+          "observedAt": "2026-12-16T20:45:12+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/commit/71035eb73076234c1b13757ceae3a93a1aeef317",
+          "parents": [
+            {
+              "sha": "3b52fc35726500aa963fd78171c17ca402b8dc47",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+          "number": 2,
+          "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T20:45:18+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/commit/9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+          "parents": [
+            {
+              "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
+              "nodeId": "71035eb73076234c1b13757ceae3a93a1aeef317",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+          "number": 3,
+          "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T20:45:41+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/commit/76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+          "parents": [
+            {
+              "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+              "nodeId": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted Actions job on this revision",
+              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49901167400/job/153788268175"
+            }
+          ]
+        },
+        {
+          "id": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "number": 4,
+          "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "disposition": "revision",
+          "observedAt": "2026-12-17T01:40:23Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "parents": [
+            {
+              "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+              "nodeId": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned kernel report",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            },
+            {
+              "label": "Companion fork Actions run",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49952852543"
+            }
+          ]
+        },
+        {
+          "id": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "number": 5,
+          "sha": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "disposition": "current",
+          "observedAt": "2026-12-17T01:42:11Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "parents": [
+            {
+              "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+              "nodeId": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned kernel report",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions run",
+              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49952948387"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "ilakkmanoharan/open-math-agents#21",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "number": 21,
+      "venue": "ilakkmanoharan/open-math-agents",
+      "title": "Review the UAC-086–088 symbolic Collatz evidence in the fork",
+      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/21",
+      "topic": "",
+      "state": "open",
+      "observedAt": "2026-12-17T01:42:11Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "71035eb73076234c1b13757ceae3a93a1aeef317",
+          "number": 1,
+          "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
+          "disposition": "original",
+          "observedAt": "2026-12-16T20:45:12+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/71035eb73076234c1b13757ceae3a93a1aeef317",
+          "parents": [
+            {
+              "sha": "3b52fc35726500aa963fd78171c17ca402b8dc47",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+          "number": 2,
+          "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T20:45:18+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+          "parents": [
+            {
+              "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
+              "nodeId": "71035eb73076234c1b13757ceae3a93a1aeef317",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+          "number": 3,
+          "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+          "disposition": "revision",
+          "observedAt": "2026-12-16T20:45:41+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+          "parents": [
+            {
+              "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+              "nodeId": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions job on this revision",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49940730790/job/153927777966"
+            }
+          ]
+        },
+        {
+          "id": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "number": 4,
+          "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "disposition": "revision",
+          "observedAt": "2026-12-17T01:40:23Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "parents": [
+            {
+              "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+              "nodeId": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned kernel report",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions run",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49952852543"
+            }
+          ]
+        },
+        {
+          "id": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "number": 5,
+          "sha": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "disposition": "current",
+          "observedAt": "2026-12-17T01:42:11Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "parents": [
+            {
+              "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+              "nodeId": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned kernel report",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
     {
       "id": "ilakkmanoharan/mathlib4#10",
       "repository": "ilakkmanoharan/mathlib4",
@@ -309,156 +1240,6 @@
             {
               "label": "Public verification",
               "url": "https://github.com/leanprover-community/mathlib4/actions/runs/49446249380"
-            }
-          ]
-        }
-      ],
-      "unassociatedReviews": [],
-      "merge": null
-    },
-    {
-      "id": "ilakkmanoharan/open-math-agents#21",
-      "repository": "ilakkmanoharan/open-math-agents",
-      "number": 21,
-      "venue": "ilakkmanoharan/open-math-agents",
-      "title": "Review the UAC-086–088 symbolic Collatz evidence in the fork",
-      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/21",
-      "topic": "",
-      "state": "open",
-      "observedAt": "2026-12-17T01:42:11Z",
-      "history": "commit-history",
-      "versions": [
-        {
-          "id": "71035eb73076234c1b13757ceae3a93a1aeef317",
-          "number": 1,
-          "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
-          "disposition": "original",
-          "observedAt": "2026-12-16T20:45:12+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/71035eb73076234c1b13757ceae3a93a1aeef317",
-          "parents": [
-            {
-              "sha": "3b52fc35726500aa963fd78171c17ca402b8dc47",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": []
-        },
-        {
-          "id": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-          "number": 2,
-          "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-          "disposition": "revision",
-          "observedAt": "2026-12-16T20:45:18+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-          "parents": [
-            {
-              "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
-              "nodeId": "71035eb73076234c1b13757ceae3a93a1aeef317",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": []
-        },
-        {
-          "id": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-          "number": 3,
-          "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-          "disposition": "revision",
-          "observedAt": "2026-12-16T20:45:41+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-          "parents": [
-            {
-              "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-              "nodeId": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "verified",
-            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
-            "toolchain": "Lean 4.33.1"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Public verification",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
-            },
-            {
-              "label": "Hosted Actions job on this revision",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49940730790/job/153927777966"
-            }
-          ]
-        },
-        {
-          "id": "57e385fa1c40d386ebab2377a0b25e619da40a15",
-          "number": 4,
-          "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
-          "disposition": "revision",
-          "observedAt": "2026-12-17T01:40:23Z",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/57e385fa1c40d386ebab2377a0b25e619da40a15",
-          "parents": [
-            {
-              "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-              "nodeId": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "verified",
-            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
-            "toolchain": "Lean 4.33.1"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Pinned kernel report",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
-            },
-            {
-              "label": "Hosted Actions run",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49952852543"
-            }
-          ]
-        },
-        {
-          "id": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
-          "number": 5,
-          "sha": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
-          "disposition": "current",
-          "observedAt": "2026-12-17T01:42:11Z",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
-          "parents": [
-            {
-              "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
-              "nodeId": "57e385fa1c40d386ebab2377a0b25e619da40a15",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "verified",
-            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
-            "toolchain": "Lean 4.33.1"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Pinned kernel report",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
             }
           ]
         }
@@ -3172,210 +3953,6 @@
       "merge": null
     },
     {
-      "id": "ilakkmanoharan/open-math-agents#19",
-      "repository": "ilakkmanoharan/open-math-agents",
-      "number": 19,
-      "venue": "Left to Solve companion fork",
-      "title": "UAC-079 research evidence: certify the 80-site diffusion-decay toy model",
-      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/19",
-      "topic": "Mathematical physics",
-      "state": "open",
-      "observedAt": "2026-12-17T05:06:14Z",
-      "history": "commit-history",
-      "versions": [
-        {
-          "id": "958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
-          "number": 1,
-          "sha": "958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
-          "disposition": "original",
-          "observedAt": "2026-12-16T21:11:05+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
-          "parents": [
-            {
-              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": []
-        },
-        {
-          "id": "caa62613a66872cf0ebf85c77b0e8d2795ba0296",
-          "number": 2,
-          "sha": "caa62613a66872cf0ebf85c77b0e8d2795ba0296",
-          "disposition": "revision",
-          "observedAt": "2026-12-16T21:11:09+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/caa62613a66872cf0ebf85c77b0e8d2795ba0296",
-          "parents": [
-            {
-              "sha": "958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
-              "nodeId": "958f7d8ed4554d150f0036ebf1f4c307bead9ed0",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Previous hosted check",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49906023385/job/153805914555"
-            }
-          ]
-        },
-        {
-          "id": "f1d47c45595ea7fd5cff2c3034e750546f521bae",
-          "number": 3,
-          "sha": "f1d47c45595ea7fd5cff2c3034e750546f521bae",
-          "disposition": "current",
-          "observedAt": "2026-12-17T05:06:14Z",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/f1d47c45595ea7fd5cff2c3034e750546f521bae",
-          "parents": [
-            {
-              "sha": "caa62613a66872cf0ebf85c77b0e8d2795ba0296",
-              "nodeId": "caa62613a66872cf0ebf85c77b0e8d2795ba0296",
-              "relation": "git-parent"
-            },
-            {
-              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Pinned axiom report from the unchanged research package",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/f1d47c45595ea7fd5cff2c3034e750546f521bae/research/uac-toy-diffusion/ToyDiffusion.axioms.txt"
-            },
-            {
-              "label": "Hosted Actions run",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49980921507"
-            },
-            {
-              "label": "Reviewed fork fixture backport",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
-            }
-          ]
-        }
-      ],
-      "unassociatedReviews": [],
-      "merge": null
-    },
-    {
-      "id": "ilakkmanoharan/open-math-agents#18",
-      "repository": "ilakkmanoharan/open-math-agents",
-      "number": 18,
-      "venue": "Left to Solve companion fork",
-      "title": "UAC-065–067 research evidence: spherical gravity and Earth–Mars ratios",
-      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/18",
-      "topic": "Mathematical physics",
-      "state": "open",
-      "observedAt": "2026-12-17T05:05:09Z",
-      "history": "commit-history",
-      "versions": [
-        {
-          "id": "116f457caac45184f3c765c6a5e148adf7fcc8fa",
-          "number": 1,
-          "sha": "116f457caac45184f3c765c6a5e148adf7fcc8fa",
-          "disposition": "original",
-          "observedAt": "2026-12-16T21:11:33+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/116f457caac45184f3c765c6a5e148adf7fcc8fa",
-          "parents": [
-            {
-              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": []
-        },
-        {
-          "id": "b63697b7b2e2332c2951e182c44680382a52bc62",
-          "number": 2,
-          "sha": "b63697b7b2e2332c2951e182c44680382a52bc62",
-          "disposition": "revision",
-          "observedAt": "2026-12-16T21:11:41+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/b63697b7b2e2332c2951e182c44680382a52bc62",
-          "parents": [
-            {
-              "sha": "116f457caac45184f3c765c6a5e148adf7fcc8fa",
-              "nodeId": "116f457caac45184f3c765c6a5e148adf7fcc8fa",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Previous hosted check",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49906754333/job/153808538021"
-            }
-          ]
-        },
-        {
-          "id": "76c738490b444f2e80dc953351f9d574e4403480",
-          "number": 3,
-          "sha": "76c738490b444f2e80dc953351f9d574e4403480",
-          "disposition": "current",
-          "observedAt": "2026-12-17T05:05:09Z",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/76c738490b444f2e80dc953351f9d574e4403480",
-          "parents": [
-            {
-              "sha": "b63697b7b2e2332c2951e182c44680382a52bc62",
-              "nodeId": "b63697b7b2e2332c2951e182c44680382a52bc62",
-              "relation": "git-parent"
-            },
-            {
-              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Pinned axiom report from the unchanged research package",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c738490b444f2e80dc953351f9d574e4403480/research/uac-spherical-gravity/SphericalGravity.axioms.txt"
-            },
-            {
-              "label": "Hosted Actions run",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49981732839"
-            },
-            {
-              "label": "Reviewed fork fixture backport",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
-            }
-          ]
-        }
-      ],
-      "unassociatedReviews": [],
-      "merge": null
-    },
-    {
       "id": "ilakkmanoharan/lemmalib#1",
       "repository": "ilakkmanoharan/lemmalib",
       "number": 1,
@@ -3505,210 +4082,6 @@
             {
               "url": "https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-1/v4/review.md",
               "label": "Review note"
-            }
-          ]
-        }
-      ],
-      "unassociatedReviews": [],
-      "merge": null
-    },
-    {
-      "id": "ilakkmanoharan/open-math-agents#17",
-      "repository": "ilakkmanoharan/open-math-agents",
-      "number": 17,
-      "venue": "Left to Solve companion fork",
-      "title": "UAC-019 research evidence: exact predictive closure and strong lumpability",
-      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/17",
-      "topic": "Finite probability",
-      "state": "open",
-      "observedAt": "2026-12-17T05:05:01Z",
-      "history": "commit-history",
-      "versions": [
-        {
-          "id": "1a85abba051843638ab5a4324281a6138c6fdcee",
-          "number": 1,
-          "sha": "1a85abba051843638ab5a4324281a6138c6fdcee",
-          "disposition": "original",
-          "observedAt": "2026-12-16T20:45:24+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/1a85abba051843638ab5a4324281a6138c6fdcee",
-          "parents": [
-            {
-              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": []
-        },
-        {
-          "id": "5c4703f5346da770a70256fe703088d2e2264a9c",
-          "number": 2,
-          "sha": "5c4703f5346da770a70256fe703088d2e2264a9c",
-          "disposition": "revision",
-          "observedAt": "2026-12-16T20:45:37+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/5c4703f5346da770a70256fe703088d2e2264a9c",
-          "parents": [
-            {
-              "sha": "1a85abba051843638ab5a4324281a6138c6fdcee",
-              "nodeId": "1a85abba051843638ab5a4324281a6138c6fdcee",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Previous hosted check",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49900952505/job/153860217600"
-            }
-          ]
-        },
-        {
-          "id": "9099df9c8b14dd56ec465b3221a17583ed01131f",
-          "number": 3,
-          "sha": "9099df9c8b14dd56ec465b3221a17583ed01131f",
-          "disposition": "current",
-          "observedAt": "2026-12-17T05:05:01Z",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/9099df9c8b14dd56ec465b3221a17583ed01131f",
-          "parents": [
-            {
-              "sha": "5c4703f5346da770a70256fe703088d2e2264a9c",
-              "nodeId": "5c4703f5346da770a70256fe703088d2e2264a9c",
-              "relation": "git-parent"
-            },
-            {
-              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Pinned axiom report from the unchanged research package",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/9099df9c8b14dd56ec465b3221a17583ed01131f/research/uac-exact-closure/ExactClosure.axioms.txt"
-            },
-            {
-              "label": "Hosted Actions run",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49980749086"
-            },
-            {
-              "label": "Reviewed fork fixture backport",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
-            }
-          ]
-        }
-      ],
-      "unassociatedReviews": [],
-      "merge": null
-    },
-    {
-      "id": "ilakkmanoharan/open-math-agents#16",
-      "repository": "ilakkmanoharan/open-math-agents",
-      "number": 16,
-      "venue": "Left to Solve companion fork",
-      "title": "UAC-034–035 research evidence: finite total-variation error bounds",
-      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/16",
-      "topic": "Finite probability",
-      "state": "open",
-      "observedAt": "2026-12-17T05:04:52Z",
-      "history": "commit-history",
-      "versions": [
-        {
-          "id": "c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
-          "number": 1,
-          "sha": "c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
-          "disposition": "original",
-          "observedAt": "2026-12-16T20:39:14+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
-          "parents": [
-            {
-              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": []
-        },
-        {
-          "id": "1571621753c2ce597d88c33ceb16ad60d0b69835",
-          "number": 2,
-          "sha": "1571621753c2ce597d88c33ceb16ad60d0b69835",
-          "disposition": "revision",
-          "observedAt": "2026-12-16T20:43:28+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/1571621753c2ce597d88c33ceb16ad60d0b69835",
-          "parents": [
-            {
-              "sha": "c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
-              "nodeId": "c7a2b80eca3b7f490d8a9716ab2d5dd500a109cb",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Previous hosted check",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49900414714/job/153785511460"
-            }
-          ]
-        },
-        {
-          "id": "74e7b2f3b42e5fd248a30d4bbbcc4ebfe2fccc7a",
-          "number": 3,
-          "sha": "74e7b2f3b42e5fd248a30d4bbbcc4ebfe2fccc7a",
-          "disposition": "current",
-          "observedAt": "2026-12-17T05:04:52Z",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/74e7b2f3b42e5fd248a30d4bbbcc4ebfe2fccc7a",
-          "parents": [
-            {
-              "sha": "1571621753c2ce597d88c33ceb16ad60d0b69835",
-              "nodeId": "1571621753c2ce597d88c33ceb16ad60d0b69835",
-              "relation": "git-parent"
-            },
-            {
-              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Pinned axiom report from the unchanged research package",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/74e7b2f3b42e5fd248a30d4bbbcc4ebfe2fccc7a/research/uac-approximate-closure/ApproximateClosure.axioms.txt"
-            },
-            {
-              "label": "Hosted Actions run",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49980731194"
-            },
-            {
-              "label": "Reviewed fork fixture backport",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
             }
           ]
         }
@@ -4610,154 +4983,6 @@
       "merge": null
     },
     {
-      "id": "lefttosolve2/open-math-agents#303804",
-      "repository": "lefttosolve2/open-math-agents",
-      "number": 303804,
-      "venue": "Left to Solve",
-      "title": "Collatz research: finite parity precision and the fixed-residue quotient obstruction",
-      "url": "https://github.com/lefttosolve2/open-math-agents/pull/303804",
-      "topic": "Collatz",
-      "state": "open",
-      "observedAt": "2026-12-17T01:42:11Z",
-      "history": "commit-history",
-      "versions": [
-        {
-          "id": "71035eb73076234c1b13757ceae3a93a1aeef317",
-          "number": 1,
-          "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
-          "disposition": "original",
-          "observedAt": "2026-12-16T20:45:12+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/commit/71035eb73076234c1b13757ceae3a93a1aeef317",
-          "parents": [
-            {
-              "sha": "3b52fc35726500aa963fd78171c17ca402b8dc47",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": []
-        },
-        {
-          "id": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-          "number": 2,
-          "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-          "disposition": "revision",
-          "observedAt": "2026-12-16T20:45:18+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/commit/9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-          "parents": [
-            {
-              "sha": "71035eb73076234c1b13757ceae3a93a1aeef317",
-              "nodeId": "71035eb73076234c1b13757ceae3a93a1aeef317",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": []
-        },
-        {
-          "id": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-          "number": 3,
-          "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-          "disposition": "revision",
-          "observedAt": "2026-12-16T20:45:41+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/commit/76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-          "parents": [
-            {
-              "sha": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-              "nodeId": "9ae4ba45b6186716be9a9efc4bc8a19144afa8ea",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Hosted Actions job on this revision",
-              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49901167400/job/153788268175"
-            }
-          ]
-        },
-        {
-          "id": "57e385fa1c40d386ebab2377a0b25e619da40a15",
-          "number": 4,
-          "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
-          "disposition": "revision",
-          "observedAt": "2026-12-17T01:40:23Z",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/57e385fa1c40d386ebab2377a0b25e619da40a15",
-          "parents": [
-            {
-              "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-              "nodeId": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "verified",
-            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
-            "toolchain": "Lean 4.33.1"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Pinned kernel report",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
-            },
-            {
-              "label": "Companion fork Actions run",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49952852543"
-            }
-          ]
-        },
-        {
-          "id": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
-          "number": 5,
-          "sha": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
-          "disposition": "current",
-          "observedAt": "2026-12-17T01:42:11Z",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
-          "parents": [
-            {
-              "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
-              "nodeId": "57e385fa1c40d386ebab2377a0b25e619da40a15",
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "verified",
-            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
-            "toolchain": "Lean 4.33.1"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Pinned kernel report",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
-            },
-            {
-              "label": "Hosted Actions run",
-              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49952948387"
-            }
-          ]
-        }
-      ],
-      "unassociatedReviews": [],
-      "merge": null
-    },
-    {
       "id": "taucetiproject/taucetiroadmap#6534",
       "repository": "TauCetiProject/TauCetiRoadmap",
       "number": 6534,
@@ -4826,87 +5051,6 @@
           },
           "reviews": [],
           "links": []
-        }
-      ],
-      "unassociatedReviews": [],
-      "merge": null
-    },
-    {
-      "id": "ilakkmanoharan/open-math-agents#15",
-      "repository": "ilakkmanoharan/open-math-agents",
-      "number": 15,
-      "venue": "Left to Solve companion fork",
-      "title": "Formalize finite Collatz parity words and exact survival thresholds",
-      "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/15",
-      "topic": "Collatz",
-      "state": "open",
-      "observedAt": "2026-12-17T05:04:13Z",
-      "history": "commit-history",
-      "versions": [
-        {
-          "id": "2fe4a90855e8cc1564063cd1638a77f70adcaa50",
-          "number": 1,
-          "sha": "2fe4a90855e8cc1564063cd1638a77f70adcaa50",
-          "disposition": "revision",
-          "observedAt": "2026-12-16T02:55:13+00:00",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/2fe4a90855e8cc1564063cd1638a77f70adcaa50",
-          "parents": [
-            {
-              "sha": "f26af433410f9a9e205ad136da6df1c4bac1ce53",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Previous hosted check",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49706022566/job/153114746363"
-            }
-          ]
-        },
-        {
-          "id": "1bbf5d4d47eb2760f3972d25ffdae938af952410",
-          "number": 2,
-          "sha": "1bbf5d4d47eb2760f3972d25ffdae938af952410",
-          "disposition": "current",
-          "observedAt": "2026-12-17T05:04:13Z",
-          "sourceState": "public-source",
-          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/1bbf5d4d47eb2760f3972d25ffdae938af952410",
-          "parents": [
-            {
-              "sha": "2fe4a90855e8cc1564063cd1638a77f70adcaa50",
-              "nodeId": "2fe4a90855e8cc1564063cd1638a77f70adcaa50",
-              "relation": "git-parent"
-            },
-            {
-              "sha": "316b0385945d98cf5ca097733617143f1c1b1efe",
-              "nodeId": null,
-              "relation": "git-parent"
-            }
-          ],
-          "verification": {
-            "status": "unrecorded"
-          },
-          "reviews": [],
-          "links": [
-            {
-              "label": "Pinned axiom report from the unchanged research package",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1bbf5d4d47eb2760f3972d25ffdae938af952410/research/tensor-geometry-finite-parity-words/AXIOMS.txt"
-            },
-            {
-              "label": "Hosted Actions run",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49980863284"
-            },
-            {
-              "label": "Reviewed fork fixture backport",
-              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22"
-            }
-          ]
         }
       ],
       "unassociatedReviews": [],

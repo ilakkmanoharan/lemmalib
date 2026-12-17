@@ -13,3 +13,5 @@ The December 16, 2026 graph records 179 public PRs and 273 exact commit versions
 - [Left to Solve fork checker refresh](ci-retries/uac-fork-checker-refresh.md) records five proof-identical revisions and their Actions runs.
 
 Source files retain their original license notices. The records distinguish hosted checks, kernel verdicts, repository review, and catalogue acceptance.
+
+[Google DeepMind Formal Papers opening revisions](deepmind-2026/README.md).
