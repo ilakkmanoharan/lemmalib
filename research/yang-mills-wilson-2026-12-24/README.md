@@ -119,3 +119,11 @@ The SU(2) calculation yields upper bounds on the normalized nonvacuum ratio of a
 - Thermal trace: traced periodic transfer differs from selected ground state; bound depends on trace-class norms and actual renormalized insertions.
 - Ordered limits and excitation: fixed n only, n=0 essential, open-vs-closed support handled using compactified measure. Identified selected phase not obtained from the unselected mixture.
 - This is an author-side analytical self-audit, not independent referee review. The prior checker logs provide evidence only for the staged scalar proofs. No new Lean kernel certification was obtained during this research packet.
+
+## Connected and localized prior extensions
+
+The source research PR #73 contains [LocalizedTransfer.md](LocalizedTransfer.md), [ConnectedWilson.md](ConnectedWilson.md), exact finite-group calibration sources and the [six previously checked scalar declarations](LocalizedScalarCertificates.lean). 24 rational regression tests and 18 checked connected finite cases were previously verified on Lean 4.33.1 CI in the private source repository; access to private audit links is restricted. This is not a continuum validation or new official H2 proof. The public draft intentionally omits private staged exact H2 sources and checker artifacts.
+
+## 10. Physical-scale tiling, separator histories and recursive correlation (Dec 24)
+
+[PhysicalScaleBlocks.md](PhysicalScaleBlocks.md) establishes a fixed 27-color tiling of physical-scale blocks; an exact free-end temporal-gauge conditional-path decomposition; an arbitrary-tilt cross-ratio estimate with conditioned tile endpoint norm at most tanh(beta M)^b; a history-screening/relative rare-history bridge; and a depth-five recursive centered-correlation criterion. Seven new exact-arithmetic regression tests (including 48 Z2 Wilson strips) passed locally; [test source](test_physical_scale.py), [validation](validation-physical-scale.txt). [PhysicalScaleScalar.lean](PhysicalScaleScalar.lean) contains two scalar candidates, pending exact pinned Lean replay. This is new analytical progress, not a uniform interacting physical-scale bound. YM-52B.3c uniform projection angles, YM-53B.3c physical slab contraction and history-screening constants, and YM-54/55 remain OPEN. No new eligible official H2 target or upstream merge.
