@@ -28,3 +28,13 @@ All three upload forms displayed successful upload and reviewer access. The subm
 - [Spatial geometry](https://sci-layer.vercel.app/submissions?submitted=spatial-geometry-causal-accessibility-and-observational-degeneracy-my2e8p0y)
 - [Recursive metrics](https://sci-layer.vercel.app/submissions?submitted=recursive-metric-limits-curvature-blow-up-and-dimension-stability-my2e9fhf)
 - [Spectral dimension](https://sci-layer.vercel.app/submissions?submitted=finite-scale-spectral-dimension-in-compactified-lattices-and-recursive-gasket-graphs-my2ea099)
+
+## Zenodo publication records (24 December 2026)
+
+All three manuscripts are publicly deposited as version 1 preprints, with CC BY 4.0 licensing under Ilakkuvaselvi Manoharan (ORCID 0009-0008-8073-5416).
+
+- Spatial geometry, causal accessibility, and observational degeneracy: https://doi.org/10.5281/zenodo.25619443
+- Recursive metric limits, curvature blow-up and dimension stability: https://doi.org/10.5281/zenodo.25619461
+- Finite-scale spectral dimension in compactified lattices and recursive gasket graphs: https://doi.org/10.5281/zenodo.25619486
+
+These deposits are not peer-review acceptance or verification of the continuous physical claims.
