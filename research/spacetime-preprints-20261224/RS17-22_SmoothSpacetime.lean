@@ -1,0 +1,765 @@
+import Mathlib
+
+/-!
+# Pointwise limits of uniformly comparable metric kernels
+
+RS-02, Recursive Spacetime Curvature and Spectral Dimension.
+Research certificate candidate for Manoharan, *Recursive metric limits,
+curvature blow-up and dimension stability* (2026),
+https://doi.org/10.5281/zenodo.25619461.
+
+The first results assume pointwise convergence. The extension derives
+convergence from a vanishing relative tail bound and uniform comparison.
+This does not establish that a particular geometric construction satisfies
+the hypotheses, a Lorentzian metric, curvature convergence, or any physical statement. AI-assisted; independent review and Lean CI required.
+-/
+
+open Filter Topology
+
+namespace SpacetimeResearch
+
+/-- Unbundled axioms of a real-valued distance, on a fixed underlying set. -/
+structure MetricKernel {X : Type*} (d : X → X → ℝ) : Prop where
+  nonneg : ∀ x y, 0 ≤ d x y
+  diag : ∀ x, d x x = 0
+  symmetric : ∀ x y, d x y = d y x
+  triangle : ∀ x y z, d x z ≤ d x y + d y z
+  separated : ∀ x y, x ≠ y → 0 < d x y
+
+/-- Two-sided control survives pointwise limits. -/
+theorem limit_comparison {X : Type*}
+    (d : ℕ → X → X → ℝ) (dlim dref : X → X → ℝ) (c C : ℝ)
+    (hlim : ∀ x y, Tendsto (fun n => d n x y) atTop (𝓝 (dlim x y)))
+    (hlower : ∀ n x y, c * dref x y ≤ d n x y)
+    (hupper : ∀ n x y, d n x y ≤ C * dref x y) :
+    ∀ x y, c * dref x y ≤ dlim x y ∧ dlim x y ≤ C * dref x y := by
+  intro x y
+  exact ⟨ge_of_tendsto' (hlim x y) (fun n => hlower n x y),
+    le_of_tendsto' (hlim x y) (fun n => hupper n x y)⟩
+
+/-- If pointwise convergence and a positive lower comparison are known,
+the limit is nondegenerate and has the metric axioms.
+The uniform positive comparison is essential: metrics can otherwise collapse. -/
+theorem metricKernel_limit {X : Type*}
+    (d : ℕ → X → X → ℝ) (dlim dref : X → X → ℝ) (c C : ℝ)
+    (hd : ∀ n, MetricKernel (d n))
+    (href : MetricKernel dref) (hc : 0 < c)
+    (hlim : ∀ x y, Tendsto (fun n => d n x y) atTop (𝓝 (dlim x y)))
+    (hlower : ∀ n x y, c * dref x y ≤ d n x y)
+    (hupper : ∀ n x y, d n x y ≤ C * dref x y) :
+    MetricKernel dlim ∧
+      (∀ x y, c * dref x y ≤ dlim x y ∧ dlim x y ≤ C * dref x y) := by
+  have hb := limit_comparison d dlim dref c C hlim hlower hupper
+  refine ⟨⟨?_, ?_, ?_, ?_, ?_⟩, hb⟩
+  · intro x y
+    exact ge_of_tendsto' (hlim x y) (fun n => (hd n).nonneg x y)
+  · intro x
+    apply le_antisymm
+    · exact le_of_tendsto' (hlim x x) (fun n => le_of_eq ((hd n).diag x))
+    · exact ge_of_tendsto' (hlim x x) (fun n => le_of_eq ((hd n).diag x).symm)
+  · intro x y
+    apply le_antisymm
+    · exact le_of_tendsto_of_tendsto' (hlim x y) (hlim y x)
+        (fun n => le_of_eq ((hd n).symmetric x y))
+    · exact le_of_tendsto_of_tendsto' (hlim y x) (hlim x y)
+        (fun n => le_of_eq ((hd n).symmetric y x))
+  · intro x y z
+    exact le_of_tendsto_of_tendsto' (hlim x z) ((hlim x y).add (hlim y z))
+      (fun n => (hd n).triangle x y z)
+  · intro x y hxy
+    exact lt_of_lt_of_le (mul_pos hc (href.separated x y hxy)) (hb x y).1
+
+/-- The collapse threshold: the comparison factor must remain positive;
+positive factors bounded below preserve separation. -/
+theorem limit_separation {X : Type*}
+    (dlim dref : X → X → ℝ) (c : ℝ) (hc : 0 < c)
+    (href : MetricKernel dref)
+    (h : ∀ x y, c * dref x y ≤ dlim x y)
+    {x y : X} (hxy : x ≠ y) : 0 < dlim x y :=
+  lt_of_lt_of_le (mul_pos hc (href.separated x y hxy)) (h x y)
+
+#print axioms limit_comparison
+#print axioms metricKernel_limit
+#print axioms limit_separation
+
+/-- Uniform relative tail errors tending to zero force convergence of each
+pairwise distance on the fixed underlying set. -/
+theorem exists_metricKernel_of_relative_tail {X : Type*}
+    (d : ℕ → X → X → ℝ) (dref : X → X → ℝ) (c C : ℝ)
+    (b : ℕ → ℝ)
+    (hd : ∀ n, MetricKernel (d n))
+    (href : MetricKernel dref) (hc : 0 < c)
+    (hb : Tendsto b atTop (𝓝 0))
+    (hlower : ∀ n x y, c * dref x y ≤ d n x y)
+    (hupper : ∀ n x y, d n x y ≤ C * dref x y)
+    (htail : ∀ n m x y, n ≤ m →
+      dist (d n x y) (d m x y) ≤ b n * dref x y) :
+    ∃ dlim : X → X → ℝ, MetricKernel dlim ∧
+      (∀ x y, Tendsto (fun n => d n x y) atTop (𝓝 (dlim x y))) ∧
+      (∀ x y, c * dref x y ≤ dlim x y ∧ dlim x y ≤ C * dref x y) ∧
+      (∀ n x y, dist (d n x y) (dlim x y) ≤ b n * dref x y) := by
+  classical
+  have heach : ∀ x y, ∃ l : ℝ, Tendsto (fun n => d n x y) atTop (𝓝 l) := by
+    intro x y
+    apply cauchySeq_tendsto_of_complete
+    apply cauchySeq_of_le_tendsto_0' (fun n => b n * dref x y)
+    · intro n m hnm
+      exact htail n m x y hnm
+    · simpa only [zero_mul] using hb.mul_const (dref x y)
+  choose dlim hlim using heach
+  obtain ⟨hm, hcomp⟩ :=
+    metricKernel_limit d dlim dref c C hd href hc hlim hlower hupper
+  refine ⟨dlim, hm, hlim, hcomp, ?_⟩
+  intro n x y
+  have ht : Tendsto (fun m => dist (d n x y) (d m x y)) atTop
+      (𝓝 (dist (d n x y) (dlim x y))) :=
+    tendsto_const_nhds.dist (hlim x y)
+  apply le_of_tendsto ht
+  filter_upwards [eventually_ge_atTop n] with m hm'
+  exact htail n m x y hm'
+
+/-- Convert a symmetric multiplicative tail comparison into an additive
+relative bound. This separates the analytic distortion budget from the
+metric-limit theorem. -/
+theorem relative_tail_of_ratio {X : Type*}
+    (d : ℕ → X → X → ℝ) (dref : X → X → ℝ) (C : ℝ)
+    (b : ℕ → ℝ) (hb : ∀ n, 0 ≤ b n)
+    (hupper : ∀ n x y, d n x y ≤ C * dref x y)
+    (hratio : ∀ n m x y, n ≤ m →
+      d n x y ≤ (1 + b n) * d m x y ∧
+      d m x y ≤ (1 + b n) * d n x y) :
+    ∀ n m x y, n ≤ m →
+      dist (d n x y) (d m x y) ≤ (b n * C) * dref x y := by
+  intro n m x y hnm
+  obtain ⟨h₁, h₂⟩ := hratio n m x y hnm
+  have hu₁ := mul_le_mul_of_nonneg_left (hupper n x y) (hb n)
+  have hu₂ := mul_le_mul_of_nonneg_left (hupper m x y) (hb n)
+  rw [Real.dist_eq, abs_le]
+  constructor <;> nlinarith
+
+#print axioms exists_metricKernel_of_relative_tail
+#print axioms relative_tail_of_ratio
+
+end SpacetimeResearch
+
+
+namespace SpacetimeResearch
+
+open MeasureTheory
+open scoped NNReal
+
+/-- Pointwise quadratic-form comparison implies comparison of speeds. -/
+theorem speed_of_quadratic_bound {q q' k : ℝ} (hk : 0 ≤ k)
+    (h : q' ≤ k^2 * q) : Real.sqrt q' ≤ k * Real.sqrt q := by
+  calc
+    Real.sqrt q' ≤ Real.sqrt (k^2 * q) := Real.sqrt_le_sqrt h
+    _ = k * Real.sqrt q := by rw [Real.sqrt_mul (sq_nonneg k), Real.sqrt_sq hk]
+
+/-- Integrating speeds along a fixed admissible curve preserves the bound. -/
+theorem curve_length_bound {α : Type*} [MeasurableSpace α] (μ : Measure α)
+    (s s' : α → ℝ) (k : ℝ) (hs : Integrable s μ) (hs' : Integrable s' μ)
+    (h : ∀ x, s' x ≤ k * s x) :
+    (∫ x, s' x ∂μ) ≤ k * (∫ x, s x ∂μ) := by
+  rw [← integral_const_mul]
+  exact integral_mono hs' (hs.const_mul k) h
+
+/-- Taking the infimum over a common nonempty family of nonnegative curve
+lengths gives the corresponding distance comparison. -/
+theorem path_infimum_bound {ι : Type*} [Nonempty ι] (L L' : ι → ℝ)
+    (k : ℝ) (hk : 0 < k) (hn : ∀ p, 0 ≤ L' p)
+    (h : ∀ p, L' p ≤ k * L p) :
+    (⨅ p, L' p) ≤ k * (⨅ p, L p) := by
+  have hb : BddBelow (Set.range L') := ⟨0, by rintro _ ⟨p, rfl⟩; exact hn p⟩
+  have hd : (⨅ p, L' p) / k ≤ ⨅ p, L p := by
+    apply le_ciInf
+    intro p
+    apply (div_le_iff₀ hk).mpr
+    rw [mul_comm]
+    exact (ciInf_le hb p).trans (h p)
+  simpa only [mul_comm] using (div_le_iff₀ hk).mp hd
+
+/-- Telescoping the logarithmic distortion budgets, without assuming a
+pointwise distance-tail bound. -/
+theorem cumulative_ratio (a A : ℕ → ℝ)
+    (hstep : ∀ k, a k ≤ Real.exp (A (k+1)-A k)*a (k+1) ∧
+      a (k+1) ≤ Real.exp (A (k+1)-A k)*a k)
+    {n m : ℕ} (hnm : n ≤ m) :
+    a n ≤ Real.exp (A m-A n)*a m ∧ a m ≤ Real.exp (A m-A n)*a n := by
+  induction m, hnm using Nat.le_induction with
+  | base => simp
+  | succ m hnm ih =>
+    obtain ⟨h₁, h₂⟩ := hstep m
+    constructor
+    · calc
+        a n ≤ Real.exp (A m-A n)*a m := ih.1
+        _ ≤ Real.exp (A m-A n)*(Real.exp (A (m+1)-A m)*a (m+1)) :=
+          mul_le_mul_of_nonneg_left h₁ (Real.exp_pos _).le
+        _ = Real.exp (A (m+1)-A n)*a (m+1) := by
+          rw [← mul_assoc, ← Real.exp_add]
+          congr 2; ring
+    · calc
+        a (m+1) ≤ Real.exp (A (m+1)-A m)*a m := h₂
+        _ ≤ Real.exp (A (m+1)-A m)*(Real.exp (A m-A n)*a n) :=
+          mul_le_mul_of_nonneg_left ih.2 (Real.exp_pos _).le
+        _ = Real.exp (A (m+1)-A n)*a n := by
+          rw [← mul_assoc, ← Real.exp_add]
+          congr 2; ring
+
+/-- Summable logarithmic budgets imply a vanishing relative distortion and a
+nondegenerate limit. A is the cumulative perturbation budget, T its limit.
+The per-step distance comparison follows from the preceding three lemmas. -/
+theorem recursive_metric_limit {X : Type*} (d : ℕ → X → X → ℝ)
+    (A : ℕ → ℝ) (T : ℝ) (hA0 : A 0 = 0) (hmono : Monotone A)
+    (hA : Tendsto A atTop (𝓝 T)) (hd : ∀ n, MetricKernel (d n))
+    (hstep : ∀ k x y,
+      d k x y ≤ Real.exp (A (k+1)-A k)*d (k+1) x y ∧
+      d (k+1) x y ≤ Real.exp (A (k+1)-A k)*d k x y) :
+    ∃ dlim : X → X → ℝ, MetricKernel dlim ∧
+      (∀ x y, Tendsto (fun n => d n x y) atTop (𝓝 (dlim x y))) ∧
+      (∀ x y, Real.exp (-T)*d 0 x y ≤ dlim x y ∧
+         dlim x y ≤ Real.exp T*d 0 x y) ∧
+      (∀ n x y, dist (d n x y) (dlim x y) ≤
+        ((Real.exp (T-A n)-1)*Real.exp T)*d 0 x y) := by
+  have hAT : ∀ n, A n ≤ T := by
+    intro n
+    apply ge_of_tendsto hA
+    filter_upwards [eventually_ge_atTop n] with m hm
+    exact hmono hm
+  have hupper : ∀ n x y, d n x y ≤ Real.exp T*d 0 x y := by
+    intro n x y
+    have h := (cumulative_ratio (fun k => d k x y) A (fun k => hstep k x y)
+      (Nat.zero_le n)).2
+    rw [hA0, sub_zero] at h
+    exact h.trans (mul_le_mul_of_nonneg_right (Real.exp_le_exp.mpr (hAT n)) ((hd 0).nonneg x y))
+  have hlower : ∀ n x y, Real.exp (-T)*d 0 x y ≤ d n x y := by
+    intro n x y
+    have h := (cumulative_ratio (fun k => d k x y) A (fun k => hstep k x y)
+      (Nat.zero_le n)).1
+    rw [hA0, sub_zero] at h
+    have h' := h.trans (mul_le_mul_of_nonneg_right (Real.exp_le_exp.mpr (hAT n)) ((hd n).nonneg x y))
+    calc
+      Real.exp (-T)*d 0 x y ≤ Real.exp (-T)*(Real.exp T*d n x y) :=
+        mul_le_mul_of_nonneg_left h' (Real.exp_pos _).le
+      _ = d n x y := by rw [← mul_assoc, ← Real.exp_add, neg_add_cancel, Real.exp_zero, one_mul]
+  let b : ℕ → ℝ := fun n => Real.exp (T-A n)-1
+  have hb : ∀ n, 0 ≤ b n := by
+    intro n
+    dsimp [b]
+    -- Explicit comparison with exp 0.
+    have h' : Real.exp 0 ≤ Real.exp (T-A n) := Real.exp_le_exp.mpr (sub_nonneg.mpr (hAT n))
+    rw [Real.exp_zero] at h'
+    linarith
+  have bzero : Tendsto b atTop (𝓝 0) := by
+    have ht : Tendsto (fun n => T-A n) atTop (𝓝 0) := by
+      simpa only [sub_self] using (tendsto_const_nhds : Tendsto (fun _ : ℕ => T) atTop (𝓝 T)).sub hA
+    simpa [b] using ht.rexp.sub ((tendsto_const_nhds : Tendsto (fun _ : ℕ => (1 : ℝ)) atTop (𝓝 1)))
+  have hratio : ∀ n m x y, n ≤ m →
+      d n x y ≤ (1+b n)*d m x y ∧ d m x y ≤ (1+b n)*d n x y := by
+    intro n m x y hnm
+    have h := cumulative_ratio (fun k => d k x y) A (fun k => hstep k x y) hnm
+    have he : Real.exp (A m-A n) ≤ 1+b n := by
+      dsimp [b]
+      have h' := Real.exp_le_exp.mpr (sub_le_sub_right (hAT m) (A n))
+      linarith
+    exact ⟨h.1.trans (mul_le_mul_of_nonneg_right he ((hd m).nonneg x y)),
+      h.2.trans (mul_le_mul_of_nonneg_right he ((hd n).nonneg x y))⟩
+  have hz : Tendsto (fun n => b n * Real.exp T) atTop (𝓝 0) := by
+    simpa only [zero_mul] using bzero.mul_const (Real.exp T)
+  exact exists_metricKernel_of_relative_tail d (d 0) (Real.exp (-T)) (Real.exp T)
+    (fun n => b n * Real.exp T) hd (hd 0) (Real.exp_pos _) hz hlower hupper
+    (relative_tail_of_ratio d (d 0) (Real.exp T) b hb hupper hratio)
+
+/-- A vanishing relative bound implies uniform convergence on every family
+of pairs with a common reference-distance bound (hence bounded sets). -/
+theorem uniform_on_bounded_pairs {X : Type*} (d : ℕ → X → X → ℝ)
+    (dlim dref : X → X → ℝ) (b : ℕ → ℝ)
+    (hb : ∀ n, 0 ≤ b n) (hz : Tendsto b atTop (𝓝 0))
+    (h : ∀ n x y, dist (d n x y) (dlim x y) ≤ b n*dref x y)
+    (R ε : ℝ) (hε : 0 < ε) :
+    ∃ N : ℕ, ∀ n ≥ N, ∀ x y, dref x y ≤ R →
+      dist (d n x y) (dlim x y) < ε := by
+  have ht : Tendsto (fun n => b n*R) atTop (𝓝 0) := by
+    simpa only [zero_mul] using hz.mul_const R
+  have he : ∀ᶠ n in atTop, b n*R < ε := ht.eventually (gt_mem_nhds hε)
+  obtain ⟨N, hN⟩ := eventually_atTop.1 he
+  exact ⟨N, fun n hn x y hxy =>
+    lt_of_le_of_lt ((h n x y).trans (mul_le_mul_of_nonneg_left hxy (hb n))) (hN n hn)⟩
+
+/-- Uniform bi-Lipschitz equivalence preserves Hausdorff dimension of
+every subset, not just the ambient space. -/
+theorem hausdorff_stability {X Y : Type*} [MetricSpace X] [MetricSpace Y]
+    (f : X → Y) (K L : ℝ≥0) (hf : LipschitzWith K f)
+    (ha : AntilipschitzWith L f) (s : Set X) :
+    dimH (f '' s) = dimH s :=
+  le_antisymm (hf.dimH_image_le s) (ha.le_dimH_image s)
+
+/-- Exact model of singular collapse: a positive weight retains separation,
+zero identifies precisely the fibers of the first projection. -/
+theorem weighted_fiber_zero {X Y : Type*} [MetricSpace X] [MetricSpace Y]
+    (w : ℝ) (hw : 0 < w) (p q : X × Y) :
+    dist p.1 q.1 + w*dist p.2 q.2 = 0 ↔ p = q := by
+  constructor
+  · intro h
+    have hx : dist p.1 q.1 = 0 := by
+      have := mul_nonneg hw.le (dist_nonneg (x := p.2) (y := q.2))
+      have := dist_nonneg (x := p.1) (y := q.1)
+      linarith
+    have hy : dist p.2 q.2 = 0 := by
+      have hm : w*dist p.2 q.2 = 0 := by linarith
+      exact (mul_eq_zero.mp hm).resolve_left (ne_of_gt hw)
+    exact Prod.ext (dist_eq_zero.mp hx) (dist_eq_zero.mp hy)
+  · rintro rfl
+    simp
+
+theorem weighted_fiber_limit {X Y : Type*} [MetricSpace X] [MetricSpace Y]
+    (w : ℕ → ℝ) (hw : Tendsto w atTop (𝓝 0)) (p q : X × Y) :
+    Tendsto (fun n => dist p.1 q.1 + w n*dist p.2 q.2) atTop
+      (𝓝 (dist p.1 q.1)) := by
+  simpa only [zero_mul, add_zero] using tendsto_const_nhds.add (hw.mul_const (dist p.2 q.2))
+
+theorem collapsed_fiber_iff {X Y : Type*} [MetricSpace X] [MetricSpace Y]
+    (p q : X × Y) :
+    dist p.1 q.1 = 0 ↔ p.1 = q.1 := dist_eq_zero
+
+/-- Strict Hausdorff dimension drop between a Euclidean product and its
+one-dimensional quotient. The weighted metric at any positive weight
+is isometric to the original after rescaling the second coordinate
+when using the Euclidean norm (and bi-Lipschitz for the sum norm). -/
+theorem plane_line_dimension_drop :
+    dimH (Set.univ : Set (ℝ × ℝ)) = 2 ∧ dimH (Set.univ : Set ℝ) = 1 := by
+  constructor
+  · rw [Real.dimH_univ_eq_finrank]
+    norm_num [Module.finrank_prod, Module.finrank_self]
+  · exact Real.dimH_univ
+
+/-- A two-mode heat trace: eigenvalues 0 and 1. Its logarithmic slope
+-2t P'(t)/P(t) is the following spectral dimension. -/
+noncomputable def twoModeDimension (t : ℝ) : ℝ :=
+  2 * (t * Real.exp (-t)) / (1 + Real.exp (-t))
+
+theorem two_mode_positive (t : ℝ) (ht : 0 < t) :
+    0 < twoModeDimension t := by
+  unfold twoModeDimension
+  positivity
+
+theorem two_mode_zero_scale : Tendsto twoModeDimension (𝓝 0) (𝓝 0) := by
+  have h : Continuous twoModeDimension := by
+    unfold twoModeDimension
+    exact (continuous_const.mul (continuous_id.mul (Real.continuous_exp.comp continuous_neg))).div
+      (continuous_const.add (Real.continuous_exp.comp continuous_neg)) (fun t => by positivity)
+  have ht : Tendsto twoModeDimension (𝓝 0) (𝓝 (twoModeDimension 0)) := h.continuousAt
+  have h0 : twoModeDimension 0 = 0 := by simp [twoModeDimension]
+  rw [h0] at ht
+  exact ht
+
+theorem two_mode_long_scale : Tendsto twoModeDimension atTop (𝓝 0) := by
+  have hn : Tendsto (fun t : ℝ => t * Real.exp (-t)) atTop (𝓝 0) := by
+    simpa only [pow_one] using Real.tendsto_pow_mul_exp_neg_atTop_nhds_zero 1
+  have hd : Tendsto (fun t : ℝ => 1 + Real.exp (-t)) atTop (𝓝 1) := by
+    simpa only [add_zero] using tendsto_const_nhds.add Real.tendsto_exp_neg_atTop_nhds_zero
+  have ht : Tendsto (fun t : ℝ => 2 * (t * Real.exp (-t))) atTop (𝓝 0) := by
+    simpa only [mul_zero] using hn.const_mul (2 : ℝ)
+  have hh : Tendsto (fun t : ℝ => 2 * (t * Real.exp (-t)) / (1 + Real.exp (-t)))
+      atTop (𝓝 ((0 : ℝ) / 1)) := ht.div hd (one_ne_zero : (1 : ℝ) ≠ 0)
+  rw [zero_div] at hh
+  exact hh
+
+theorem two_mode_log_slope (t : ℝ) :
+    -2*t * deriv (fun s : ℝ => 1 + Real.exp (-s)) t /
+      (1 + Real.exp (-t)) = twoModeDimension t := by
+  have h : HasDerivAt (fun s : ℝ => 1 + Real.exp (-s)) (-Real.exp (-t)) t := by
+    simpa using ((hasDerivAt_id t).neg.exp).const_add 1
+  rw [h.deriv]
+  unfold twoModeDimension
+  congr 1
+  ring
+
+#print axioms speed_of_quadratic_bound
+#print axioms curve_length_bound
+#print axioms path_infimum_bound
+#print axioms cumulative_ratio
+#print axioms recursive_metric_limit
+#print axioms uniform_on_bounded_pairs
+#print axioms hausdorff_stability
+#print axioms weighted_fiber_zero
+#print axioms weighted_fiber_limit
+#print axioms collapsed_fiber_iff
+#print axioms plane_line_dimension_drop
+#print axioms two_mode_positive
+#print axioms two_mode_zero_scale
+#print axioms two_mode_long_scale
+#print axioms two_mode_log_slope
+
+end SpacetimeResearch
+
+
+namespace SpacetimeResearch
+
+open Bundle Manifold MeasureTheory Set Filter Topology
+open scoped Manifold ENNReal ContDiff Topology Bundle
+
+/- RS-17: Native smooth-manifold Riemannian comparison. The weighted
+functional uses the same C^1 paths as Mathlib's Riemannian distance.
+Instantiation as a rescaled smooth bundle is a separate obligation. -/
+section SmoothManifold
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {H : Type*} [TopologicalSpace H] (I : ModelWithCorners ℝ E H)
+  {M : Type*} [PseudoEMetricSpace M] [ChartedSpace H M] [IsManifold I ∞ M]
+  [RiemannianBundle (fun x : M => TangentSpace I x)]
+  [IsContMDiffRiemannianBundle I ∞ E (fun x : M => TangentSpace I x)]
+  [IsRiemannianManifold I M]
+
+noncomputable def smoothWeightedEDist (w : M → ℝ≥0∞) (x y : M) : ℝ≥0∞ :=
+  ⨅ (γ : Path x y) (_ : CMDiff 1 γ), ∫⁻ t, w (γ t) * ‖mfderiv% γ t 1‖ₑ
+
+theorem smooth_weighted_edist_comparison (w : M → ℝ≥0∞) (x y : M)
+    (c C : ℝ≥0∞) (hc : c ≠ 0) (hct : c ≠ ⊤) (hC : C ≠ 0) (hCt : C ≠ ⊤)
+    (hl : ∀ x, c ≤ w x) (hu : ∀ x, w x ≤ C) :
+    c * edist x y ≤ smoothWeightedEDist I w x y ∧
+      smoothWeightedEDist I w x y ≤ C * edist x y := by
+  rw [IsRiemannianManifold.out (I := I)]
+  unfold smoothWeightedEDist
+  rw [Manifold.riemannianEDist_def]
+  constructor
+  · simp_rw [ENNReal.mul_iInf_of_ne hc hct]
+    apply iInf_mono
+    intro γ
+    apply iInf_mono
+    intro hγ
+    rw [← lintegral_const_mul' c _ hct]
+    apply lintegral_mono
+    intro t
+    gcongr <;> exact hl (γ t)
+  · simp_rw [ENNReal.mul_iInf_of_ne hC hCt]
+    apply iInf_mono
+    intro γ
+    apply iInf_mono
+    intro hγ
+    rw [← lintegral_const_mul' C _ hCt]
+    apply lintegral_mono
+    intro t
+    gcongr <;> exact hu (γ t)
+
+theorem smooth_weighted_edist_one (x y : M) :
+    smoothWeightedEDist I (fun _ : M => 1) x y = edist x y := by
+  rw [IsRiemannianManifold.out (I := I), Manifold.riemannianEDist_def]
+  simp only [smoothWeightedEDist, one_mul]
+end SmoothManifold
+
+/- RS-18: GH bounds on actual compact metric spaces, with projection
+distortion and a quotient equivalence, rather than a finite proxy. -/
+theorem gh_surjective_distortion {X Y : Type*}
+    [MetricSpace X] [CompactSpace X] [Nonempty X]
+    [MetricSpace Y] [CompactSpace Y] [Nonempty Y]
+    (f : X → Y) (hf : Function.Surjective f) (ε : ℝ)
+    (h : ∀ x y, |dist x y - dist (f x) (f y)| ≤ ε) :
+    GromovHausdorff.ghDist X Y ≤ ε / 2 := by
+  have h' := GromovHausdorff.ghDist_le_of_approx_subsets (s := (Set.univ : Set X))
+    (fun x => f x) (ε₁ := 0) (ε₂ := ε) (ε₃ := 0)
+    (fun x => ⟨x, Set.mem_univ _, by simp⟩)
+    (fun y => by
+      obtain ⟨x, hx⟩ := hf y
+      exact ⟨⟨x, Set.mem_univ _⟩, by simp [hx]⟩)
+    (fun x y => h x y)
+  simpa only [zero_add, add_zero] using h'
+
+def fiberSetoid (X Y : Type*) : Setoid (X × Y) where
+  r p q := p.1 = q.1
+  iseqv := ⟨fun _ => rfl, fun h => h.symm, fun h k => h.trans k⟩
+
+def fiberQuotientEquiv {X Y : Type*} (y₀ : Y) : Quotient (fiberSetoid X Y) ≃ X where
+  toFun := Quotient.lift Prod.fst (fun _ _ h => h)
+  invFun x := Quotient.mk _ (x, y₀)
+  left_inv := by
+    intro q
+    induction q using Quotient.inductionOn with
+    | _ p => exact Quotient.sound rfl
+  right_inv _ := rfl
+
+theorem fiber_quotient_exact {X Y : Type*} [MetricSpace X] (p q : X × Y) :
+    (Quotient.mk (fiberSetoid X Y) p = Quotient.mk (fiberSetoid X Y) q) ↔
+      dist p.1 q.1 = 0 := by
+  constructor
+  · intro h
+    exact dist_eq_zero.mpr (Quotient.exact h)
+  · intro h
+    exact Quotient.sound (dist_eq_zero.mp h)
+
+theorem weighted_projection_distortion {X Y : Type*} [MetricSpace X] [MetricSpace Y]
+    (w D : ℝ) (hw : 0 ≤ w) (hD : ∀ y z : Y, dist y z ≤ D)
+    (p q : X × Y) :
+    |(dist p.1 q.1 + w * dist p.2 q.2) - dist p.1 q.1| ≤ w * D := by
+  rw [add_sub_cancel_left, abs_of_nonneg (mul_nonneg hw dist_nonneg)]
+  exact mul_le_mul_of_nonneg_left (hD _ _) hw
+
+theorem gh_weighted_projection {P X Y : Type*}
+    [MetricSpace P] [CompactSpace P] [Nonempty P]
+    [MetricSpace X] [CompactSpace X] [Nonempty X] [MetricSpace Y]
+    (f : P → X × Y) (hf : Function.Surjective (fun p => (f p).1))
+    (w D : ℝ) (hw : 0 ≤ w) (hD : ∀ y z : Y, dist y z ≤ D)
+    (hmetric : ∀ p q, dist p q = dist (f p).1 (f q).1 + w * dist (f p).2 (f q).2) :
+    GromovHausdorff.ghDist P X ≤ w * D / 2 := by
+  apply gh_surjective_distortion (fun p => (f p).1) hf
+  intro p q
+  rw [hmetric]
+  exact weighted_projection_distortion w D hw hD (f p) (f q)
+
+/- RS-19: Real Gaussian integral at heat-kernel scale, exact planar
+diagonal logarithmic slope, general product trace and conditional
+continuum crossover. The circle spectral series itself is not assumed
+to have been differentiated or identified with a geometric Laplacian. -/
+theorem gaussian_heat_integral (t : ℝ) (ht : 0 < t) :
+    (∫ x : ℝ, Real.exp (-(1/(4*t)) * x^2)) = Real.sqrt (4*Real.pi*t) := by
+  rw [integral_gaussian]
+  congr 1
+  field_simp
+  <;> ring
+
+theorem plane_heat_dimension (C t : ℝ) (hC : 0 < C) (ht : 0 < t) :
+    -2*t * deriv (fun s : ℝ => C/s) t / (C/t) = 2 := by
+  have h : HasDerivAt (fun s : ℝ => C/s) (-C/t^2) t := by
+    convert (hasDerivAt_const t C).div (hasDerivAt_id t) (ne_of_gt ht) using 1 <;>
+      first | rfl | (simp [id_eq] <;> ring)
+  rw [h.deriv]
+  field_simp
+  <;> ring
+
+theorem spectral_product_rule (P Q : ℝ → ℝ) (t p q : ℝ)
+    (hp : HasDerivAt P p t) (hq : HasDerivAt Q q t)
+    (hP : 0 < P t) (hQ : 0 < Q t) :
+    -2*t * deriv (fun s => P s * Q s) t / (P t * Q t) =
+      -2*t*p/P t + -2*t*q/Q t := by
+  have h : HasDerivAt (fun s => P s * Q s) (p*Q t + P t*q) t := hp.mul hq
+  rw [h.deriv]
+  field_simp
+  <;> ring
+
+theorem spectral_ratio_limit {ι : Type*} {l : Filter ι}
+    (N P : ι → ℝ) (n p : ℝ) (hN : Tendsto N l (𝓝 n))
+    (hP : Tendsto P l (𝓝 p)) (hp : p ≠ 0) :
+    Tendsto (fun i => 2 * N i / P i) l (𝓝 (2*n/p)) := by
+  exact (hN.const_mul (2 : ℝ)).div hP hp
+
+theorem spectral_crossover_limit {ι : Type*} {l : Filter ι}
+    (N₁ P₁ N₂ P₂ : ι → ℝ)
+    (hN₁ : Tendsto N₁ l (𝓝 (1/2 : ℝ))) (hP₁ : Tendsto P₁ l (𝓝 1))
+    (hN₂ : Tendsto N₂ l (𝓝 0)) (hP₂ : Tendsto P₂ l (𝓝 1)) :
+    Tendsto (fun i => 2*N₁ i/P₁ i + 2*N₂ i/P₂ i) l (𝓝 1) := by
+  have h₁ := spectral_ratio_limit N₁ P₁ (1/2) 1 hN₁ hP₁ (by norm_num)
+  have h₂ := spectral_ratio_limit N₂ P₂ 0 1 hN₂ hP₂ (by norm_num)
+  have h := h₁.add h₂
+  norm_num at h
+  exact h
+
+/- RS-20: Causal sign invariance for Lorentzian quadratic forms under
+positive conformal scaling. Future orientation is a separate predicate;
+the same time orientation must be retained. -/
+theorem conformal_causal_signs (q Ω : ℝ) (hΩ : 0 < Ω) :
+    (Ω^2*q ≤ 0 ↔ q ≤ 0) ∧
+    (Ω^2*q < 0 ↔ q < 0) ∧
+    (Ω^2*q = 0 ↔ q = 0) := by
+  have h : 0 < Ω^2 := by positivity
+  constructor
+  · constructor
+    · intro he
+      by_contra! hn
+      exact (not_lt_of_ge he) (mul_pos h hn)
+    · intro hq
+      exact mul_nonpos_of_nonneg_of_nonpos h.le hq
+  constructor
+  · constructor
+    · intro he
+      by_contra! hn
+      exact (not_lt_of_ge (mul_nonneg h.le hn)) he
+    · intro hq
+      exact mul_neg_of_pos_of_neg h hq
+  · exact ⟨fun he => (mul_eq_zero.mp he).resolve_left (ne_of_gt h),
+        fun he => by rw [he, mul_zero]⟩
+
+theorem conformal_causal_relation {X : Type*} (q : X → X → ℝ)
+    (Ω : X → ℝ) (hΩ : ∀ x, 0 < Ω x) (future : X → X → Prop) :
+    (fun x y => future x y ∧ Ω x ^ 2 * q x y ≤ 0) =
+      (fun x y => future x y ∧ q x y ≤ 0) := by
+  funext x y
+  rw [(conformal_causal_signs (q x y) (Ω x) (hΩ x)).1]
+
+theorem conformal_reachability {X : Type*} (q : X → X → ℝ)
+    (Ω : X → ℝ) (hΩ : ∀ x, 0 < Ω x) (future : X → X → Prop) (x y : X) :
+    Relation.ReflTransGen (fun x y => future x y ∧ Ω x ^ 2 * q x y ≤ 0) x y ↔
+      Relation.ReflTransGen (fun x y => future x y ∧ q x y ≤ 0) x y := by
+  rw [conformal_causal_relation q Ω hΩ future]
+
+theorem anisotropic_cone_counterexample :
+    (-(1 : ℝ)^2 + 1^2 = 0) ∧ (-(1 : ℝ)^2 + (2*1)^2 > 0) := by
+  norm_num
+
+/- RS-21: Flat FLRW Einstein-equation component algebra in conformal
+time. The formulas for G_{00}, G_{ii} are supplied by the analytical
+curvature calculation; no tensor-curvature API is asserted here. -/
+noncomputable def flrwDensity (κ a h : ℝ) := 3*h^2/(κ*a^2)
+noncomputable def flrwPressure (κ a h j : ℝ) := -(2*j+h^2)/(κ*a^2)
+
+theorem flrw_component_equations (κ a h j : ℝ) (hκ : 0 < κ) (ha : 0 < a) :
+    κ*a^2*flrwDensity κ a h = 3*h^2 ∧
+      κ*a^2*flrwPressure κ a h j = -(2*j+h^2) := by
+  unfold flrwDensity flrwPressure
+  constructor <;> field_simp <;> ring
+
+theorem flrw_null_energy_iff (κ a h j : ℝ) (hκ : 0 < κ) (ha : 0 < a) :
+    0 ≤ flrwDensity κ a h + flrwPressure κ a h j ↔ j ≤ h^2 := by
+  have hd : 0 < κ*a^2 := by positivity
+  unfold flrwDensity flrwPressure
+  rw [← add_div, le_div_iff₀ hd]
+  constructor <;> intro h' <;> nlinarith
+
+theorem flrw_continuity_residual (κ a h j : ℝ) (hκ : 0 < κ) (ha : 0 < a) :
+    (6*h*j-6*h^3)/(κ*a^2) +
+      3*h*(flrwDensity κ a h + flrwPressure κ a h j) = 0 := by
+  unfold flrwDensity flrwPressure
+  field_simp
+  <;> ring
+
+/- RS-22: Schwarzschild/charged spherical metric algebra, with the
+usual circular-null condition r f'(r)=2 f(r) derived in the note. -/
+noncomputable def schwarzschildLapse (m r : ℝ) := 1-2*m/r
+
+theorem schwarzschild_lapse_deriv (m r : ℝ) (hr : 0 < r) :
+    deriv (schwarzschildLapse m) r = 2*m/r^2 := by
+  have h : HasDerivAt (fun s : ℝ => 1-2*m/s) (2*m/r^2) r := by
+    convert (hasDerivAt_const r (1 : ℝ)).sub
+      ((hasDerivAt_const r (2*m)).div (hasDerivAt_id r) (ne_of_gt hr)) using 1 <;>
+      first | rfl | (simp [id_eq] <;> ring)
+  exact h.deriv
+
+theorem schwarzschild_horizon_root (m r : ℝ) (hr : 0 < r) :
+    schwarzschildLapse m r = 0 ↔ r = 2*m := by
+  unfold schwarzschildLapse
+  constructor
+  · intro h
+    field_simp at h
+    linarith
+  · intro h
+    field_simp
+    linarith
+
+theorem schwarzschild_photon_radius (m r : ℝ) (hr : 0 < r) :
+    r * deriv (schwarzschildLapse m) r = 2*schwarzschildLapse m r ↔ r = 3*m := by
+  rw [schwarzschild_lapse_deriv m r hr]
+  unfold schwarzschildLapse
+  constructor
+  · intro h
+    have he : r * (2*m/r^2) = 2*m/r := by field_simp <;> ring
+    rw [he] at h
+    field_simp at h
+    linarith
+  · intro h
+    field_simp
+    nlinarith [congrArg (fun x : ℝ => r*x) h]
+
+theorem schwarzschild_critical_impact_sq (m : ℝ) (hm : 0 < m) :
+    (3*m)^2/schwarzschildLapse m (3*m) = 27*m^2 := by
+  have h : schwarzschildLapse m (3*m) = 1/3 := by
+    unfold schwarzschildLapse
+    field_simp
+    <;> ring
+  rw [h]
+  ring
+
+theorem charged_photon_condition (m q r : ℝ) (hr : 0 < r) :
+    r * (2*m/r^2 - 2*q/r^3) = 2*(1-2*m/r+q/r^2) ↔
+      r^2-3*m*r+2*q = 0 := by
+  have h1 : r*(2*m/r^2-2*q/r^3) = 2*m/r-2*q/r^2 := by
+    field_simp <;> ring
+  rw [h1]
+  constructor
+  · intro h
+    field_simp at h
+    nlinarith
+  · intro h
+    field_simp
+    nlinarith
+
+theorem weak_lensing_mass_difference (m δ b : ℝ) (hb : 0 < b) :
+    4*(m+δ)/b - 4*m/b = 4*δ/b := by
+  ring
+
+
+/-- The quotient obtains its actual metric by transport along the fiber
+equivalence, and the quotient projection to the base is an isometry. -/
+theorem fiber_quotient_isometry {X Y : Type*} [MetricSpace X] (y₀ : Y) :
+    letI : MetricSpace (Quotient (fiberSetoid X Y)) := (fiberQuotientEquiv y₀).metricSpace
+    Isometry (fiberQuotientEquiv (X := X) y₀) := by
+  letI : MetricSpace (Quotient (fiberSetoid X Y)) := (fiberQuotientEquiv y₀).metricSpace
+  change Isometry (fun q : Quotient (fiberSetoid X Y) => fiberQuotientEquiv y₀ q)
+  apply Isometry.of_dist_eq
+  intro x y
+  rfl
+
+/-- Compact metric spaces with vanishing uniform distortion under
+surjections converge in actual Gromov-Hausdorff distance. -/
+theorem gh_vanishing_distortion {P : ℕ → Type*} {X : Type*}
+    [∀ n, MetricSpace (P n)] [∀ n, CompactSpace (P n)] [∀ n, Nonempty (P n)]
+    [MetricSpace X] [CompactSpace X] [Nonempty X]
+    (f : ∀ n, P n → X) (hf : ∀ n, Function.Surjective (f n))
+    (ε : ℕ → ℝ) (he : Tendsto ε atTop (𝓝 0))
+    (h : ∀ n (p q : P n), |dist p q - dist (f n p) (f n q)| ≤ ε n) :
+    Tendsto (fun n => GromovHausdorff.ghDist (P n) X) atTop (𝓝 0) := by
+  have hz : Tendsto (fun n => ε n / 2) atTop (𝓝 0) := by
+    simpa only [zero_div] using he.div_const (2 : ℝ)
+  apply Metric.tendsto_atTop.2
+  intro δ hδ
+  obtain ⟨N, hN⟩ := eventually_atTop.1 (hz.eventually (gt_mem_nhds hδ))
+  refine ⟨N, fun n hn => ?_⟩
+  have hnon : 0 ≤ GromovHausdorff.ghDist (P n) X := by
+    unfold GromovHausdorff.ghDist
+    exact dist_nonneg
+  rw [Real.dist_eq, sub_zero, abs_of_nonneg hnon]
+  exact lt_of_le_of_lt (gh_surjective_distortion (f n) (hf n) (ε n) (h n)) (hN n hn)
+
+/-- The exact infinite circle-mode heat trace, in the dimensionless
+parameter a = 4πt/L². The Gaussian Poisson formula is an actual Mathlib
+theorem, not an empirical approximation. -/
+noncomputable def thetaHeat (a : ℝ) : ℝ :=
+  ∑' n : ℤ, Real.exp (-Real.pi*a*(n : ℝ)^2)
+
+theorem theta_heat_inversion (a : ℝ) (ha : 0 < a) :
+    thetaHeat a = 1/a^(1/2 : ℝ) * thetaHeat (1/a) := by
+  unfold thetaHeat
+  calc
+    _ = (1 : ℝ)/a^(1/2 : ℝ) * (∑' n : ℤ, Real.exp (-Real.pi/a*(n : ℝ)^2)) :=
+      Real.tsum_exp_neg_mul_int_sq ha
+    _ = _ := by
+      have he : -Real.pi/a = -Real.pi*(1/a) := by simp [div_eq_mul_inv]
+      rw [he]
+
+#print axioms fiber_quotient_isometry
+#print axioms gh_vanishing_distortion
+#print axioms theta_heat_inversion
+
+#print axioms smooth_weighted_edist_comparison
+#print axioms smooth_weighted_edist_one
+#print axioms gh_surjective_distortion
+#print axioms fiber_quotient_exact
+#print axioms fiberQuotientEquiv
+#print axioms weighted_projection_distortion
+#print axioms gh_weighted_projection
+#print axioms gaussian_heat_integral
+#print axioms plane_heat_dimension
+#print axioms spectral_product_rule
+#print axioms spectral_ratio_limit
+#print axioms spectral_crossover_limit
+#print axioms conformal_causal_signs
+#print axioms conformal_causal_relation
+#print axioms conformal_reachability
+#print axioms anisotropic_cone_counterexample
+#print axioms flrw_component_equations
+#print axioms flrw_null_energy_iff
+#print axioms flrw_continuity_residual
+#print axioms schwarzschild_lapse_deriv
+#print axioms schwarzschild_horizon_root
+#print axioms schwarzschild_photon_radius
+#print axioms schwarzschild_critical_impact_sq
+#print axioms charged_photon_condition
+#print axioms weak_lensing_mass_difference
+
+end SpacetimeResearch
