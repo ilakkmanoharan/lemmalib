@@ -1,0 +1,40 @@
+Exact coasting background: all 16 Einstein components, scalar equation and tower continuity identity PASS
+Einstein tensor: Matrix([[3/t**2, 0, 0, 0], [0, -1, 0, 0], [0, 0, -1, 0], [0, 0, 0, -1]])
+relaxation gamma=4, lambda=1: max_error=0.0237125763, theorem_bound=0.0441941738
+relaxation gamma=4, lambda=4: max_error=0.101815315, theorem_bound=0.176776695
+relaxation gamma=4, lambda=16: max_error=0.404424408, theorem_bound=0.707106781
+relaxation gamma=8, lambda=1: max_error=0.00579321995, theorem_bound=0.0110485435
+relaxation gamma=8, lambda=4: max_error=0.0237310768, theorem_bound=0.0441941738
+relaxation gamma=8, lambda=16: max_error=0.101799393, theorem_bound=0.176776695
+relaxation gamma=16, lambda=1: max_error=0.00143983928, theorem_bound=0.00276213586
+relaxation gamma=16, lambda=4: max_error=0.00579340674, theorem_bound=0.0110485435
+relaxation gamma=16, lambda=16: max_error=0.0237310768, theorem_bound=0.0441941738
+relaxation gamma=32, lambda=1: max_error=0.000359432742, theorem_bound=0.000690533966
+relaxation gamma=32, lambda=4: max_error=0.00143983928, theorem_bound=0.00276213586
+relaxation gamma=32, lambda=16: max_error=0.00579321995, theorem_bound=0.0110485435
+nonlinear scalar tower delta=0.02: clock/metric error=0.000234559158, Friedmann residual=2.9e-12, initially absent mode exactly zero
+nonlinear scalar tower delta=0.01: clock/metric error=5.86449471e-05, Friedmann residual=3.58e-12, initially absent mode exactly zero
+nonlinear scalar tower delta=0.005: clock/metric error=1.46615592e-05, Friedmann residual=4.03e-12, initially absent mode exactly zero
+nonlinear scalar tower delta=0.0025: clock/metric error=3.66540995e-06, Friedmann residual=4.14e-12, initially absent mode exactly zero
+frozen-background backreaction gamma=4, tau=0.1: log10(potential/background rho)=-4.52044259
+frozen-background backreaction gamma=8, tau=0.1: log10(potential/background rho)=-2.7815723
+frozen-background backreaction gamma=16, tau=0.1: log10(potential/background rho)=4.86285774
+frozen-background backreaction gamma=32, tau=0.1: log10(potential/background rho)=36.827176
+frozen-background backreaction gamma=64, tau=0.1: log10(potential/background rho)=167.463019
+WARNING: relaxation limit is not uniform in gravitational backreaction at fixed nonzero amplitude.
+H1: MD5 50441a42c13fc1f14e5c4ea5527f1515, 131072 samples, DQ unique=[127], injection masks=[31], 14 off-source 2s segments; CW flag all clear=True
+H1: public measured average ASD, empirical projection SD, nominal injected mode SNR and 5-SD base amplitude floor
+H1,k=0,f=40, ASD=1.726525e-23, offsource_sd=1.808547e-23, nominal_mode_amp=1e-21, nominal_empirical_SNR=55.29301, base_amp_5sd=9.042734e-23, ASD_based_sigma=1.495215e-23, injection_recovery_error=6.085e-30
+H1,k=1,f=80, ASD=1.100114e-23, offsource_sd=1.289269e-23, nominal_mode_amp=6.25e-23, nominal_empirical_SNR=4.847709, base_amp_5sd=1.031415e-21, ASD_based_sigma=9.527268e-24, injection_recovery_error=2.126e-29
+H1,k=2,f=160, ASD=9.403418e-24, offsource_sd=4.959029e-24, nominal_mode_amp=9.765625e-25, nominal_empirical_SNR=0.1969261, base_amp_5sd=2.539023e-20, ASD_based_sigma=8.143599e-24, injection_recovery_error=3.189e-30
+H1,k=3,f=320, ASD=1.734728e-23, offsource_sd=1.210871e-23, nominal_mode_amp=3.814697e-27, nominal_empirical_SNR=0.0003150375, base_amp_5sd=1.587113e-17, ASD_based_sigma=1.502318e-23, injection_recovery_error=6.46e-31
+H1: injected-mode design response agrees with differences; max absolute roundoff=2.45e-36
+L1: MD5 361ae6a040a9fef7897b1e0124d5b0a1, 131072 samples, DQ unique=[127], injection masks=[23], 14 off-source 2s segments; CW flag all clear=False
+L1: public measured average ASD, empirical projection SD, nominal injected mode SNR and 5-SD base amplitude floor
+L1,k=0,f=40, ASD=2.400842e-23, offsource_sd=1.729352e-23, nominal_mode_amp=1e-21, nominal_empirical_SNR=57.82514, base_amp_5sd=8.646759e-23, ASD_based_sigma=2.079191e-23, injection_recovery_error=6.085e-30
+L1,k=1,f=80, ASD=1.119285e-23, offsource_sd=6.061193e-24, nominal_mode_amp=6.25e-23, nominal_empirical_SNR=10.3115, base_amp_5sd=4.848954e-22, ASD_based_sigma=9.693295e-24, injection_recovery_error=2.126e-29
+L1,k=2,f=160, ASD=8.012429e-24, offsource_sd=8.334124e-24, nominal_mode_amp=9.765625e-25, nominal_empirical_SNR=0.1171764, base_amp_5sd=4.267072e-20, ASD_based_sigma=6.938967e-24, injection_recovery_error=3.189e-30
+L1,k=3,f=320, ASD=8.473573e-24, offsource_sd=8.494653e-24, nominal_mode_amp=3.814697e-27, nominal_empirical_SNR=0.0004490704, base_amp_5sd=1.113411e-17, ASD_based_sigma=7.33833e-24, injection_recovery_error=6.46e-31
+L1: injected-mode design response agrees with differences; max absolute roundoff=1.24e-35
+REAL DATA FEASIBILITY ONLY: artificial 40-Hz dyadic template injected into measured off-source strain; not fitted to GW150914 and no detection claim. L1 CW hardware-injection flag is not clear. 14 windows per detector, no calibrated p-value.
+PASS: independent mathematical and numerical audits.
