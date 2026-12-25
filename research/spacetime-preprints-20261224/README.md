@@ -1,0 +1,30 @@
+# SpacetimeGeometryLab research preprint series — version 1
+
+Author: Ilakkuvaselvi Manoharan (ORCID 0009-0008-8073-5416).
+Date: 2026-12-24. License: CC BY 4.0 for manuscript text. Resource type: preprint. AI-assisted, non-peer-reviewed; independent expert review pending. No claim that continuous physical theories are Lean-verified.
+
+## Manuscripts
+- [Spatial geometry, causal accessibility, and observational degeneracy](Spacetime_Geometry_Causal_Connectivity.md): Spacetime_Geometry_Causal_Connectivity.pdf
+- [Recursive metric limits, curvature blow-up and dimension stability](Recursive_Metric_Limits_Curvature_Dimension.md): Recursive_Metric_Limits_Curvature_Dimension.pdf
+- [Finite-scale spectral dimension in compactified lattices and recursive gasket graphs](Fractal_Diffusion_Spectral_Dimension.md): Fractal_Diffusion_Spectral_Dimension.pdf
+
+## Source and task provenance
+
+Pinned public archive commit: e4633c97fc4b21fa8dbced360d0abc274022254c.
+
+- Phase I PRs: SG-01=#7, SG-02=#3, SG-03=#2, SG-04=#4, SG-05=#1, SG-06=#6, SG-07=#5, SG-08=#10, SG-09=#9, SG-10=#8, SG-11=#12, SG-12=#11, SG-13=#13, SG-14=#15, SG-15=#14.
+- Phase II PRs: RS-01=#20, RS-02=#19, RS-03=#25, RS-04=#22, RS-05=#24, RS-06=#17, RS-07=#18, RS-08=#26, RS-09=#21, RS-10=#16, RS-11=#23 (drafts).
+- Original PRs: https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pulls (private; public readers should use the archives in lemmalib).
+- From either archived source directory, run `python -m unittest discover -s experiments -v`. Use the pinned Lean toolchain and the archived `scripts/check-lean.sh` for the restricted certificates. 40 tests rerun successfully; 58 source blobs verified against the public archive manifest. The earlier CI audit reported 26 declarations without sorryAx or custom axioms. Lean was not rerun locally during manuscript preparation.
+
+## Submission scope
+
+Submit manuscripts individually as preprints, not as formally verified continuous-spacetime results. Zenodo is a repository for citable deposits, not peer review. SciLayer and alphaXiv require account access and their current submission workflow. CCChallenge is Collatz-specific; the spacetime manuscripts are not appropriate for that venue. Google DeepMind Formal Conjectures requires suitable genuinely open formal conjectures; Formal Papers requires actual formalization. The present papers do not satisfy these criteria. Do not represent the archive as an accepted external submission.
+
+## SciLayer submission receipts
+
+All three upload forms displayed successful upload and reviewer access. The submission listing still displayed no submissions, so the final indexing/review state has not been independently confirmed.
+
+- [Spatial geometry](https://sci-layer.vercel.app/submissions?submitted=spatial-geometry-causal-accessibility-and-observational-degeneracy-my2e8p0y)
+- [Recursive metrics](https://sci-layer.vercel.app/submissions?submitted=recursive-metric-limits-curvature-blow-up-and-dimension-stability-my2e9fhf)
+- [Spectral dimension](https://sci-layer.vercel.app/submissions?submitted=finite-scale-spectral-dimension-in-compactified-lattices-and-recursive-gasket-graphs-my2ea099)
