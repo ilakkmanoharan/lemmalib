@@ -41,4 +41,7 @@ These deposits are not peer-review acceptance or verification of the continuous 
 
 ## Formalization follow-up
 
-- [RS-02 real metric-limit stability draft](https://github.com/ilakkmanoharan/mathlib4/pull/11): three proposed Lean theorems about pointwise limits, two-sided distance bounds and separation, conditional on convergence and a uniform positive lower bound. Local Lean unavailable; compilation and axiom audit not yet verified. Not submitted to upstream Mathlib or DeepMind.
+- [RS-02 real metric-limit stability draft](https://github.com/ilakkmanoharan/mathlib4/pull/11): five proposed Lean theorems: pointwise limit, two-sided distance bounds, separation, existence under a vanishing relative tail estimate, and ratio-to-tail comparison. Dedicated branch-scoped CI and an axiom audit were added; no run has yet been reported. Local Lean unavailable; compilation and axiom audit not yet verified. Not submitted to upstream Mathlib or DeepMind.
+
+
+AlphaXiv Google sign-in is now successful. The AI Track MCP publishing integration is unavailable here and the account has an existing Collatz draft; no new publication was submitted. SciLayer still displays a successful upload receipt and an empty submissions list. No duplicate uploads were attempted.
