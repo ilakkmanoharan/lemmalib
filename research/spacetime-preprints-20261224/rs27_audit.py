@@ -31,6 +31,18 @@ def symbolic():
     assert pol*q==sp.zeros(3,1)
     assert sp.trace(pol)==0 and sp.trace(pol*pol)==2
     assert sp.simplify(sp.trace(pol*Pi)/2-A*A*k*k/4)==0
+    # cubic interaction-dependent source at q=(2k,k,0).
+    # phi2=-3g t^2 F^2/2 + O(t^4); T_ij^(3)=-6g t^2 F d_i F d_j F.
+    t,g=sp.symbols('t g', real=True)
+    X,Y=sp.symbols('X Y', real=True)
+    F=sp.cos(X)+sp.cos(Y)
+    D=sp.Matrix([-k*sp.sin(X),-k*sp.sin(Y),0])
+    # Fourier cosine coefficient via exact normalized double integration.
+    e2=sp.Matrix([1,-2,0])/sp.sqrt(5)
+    pol2=e2*e2.T-z*z.T
+    mix=sp.expand_trig(-6*g*t*t*F*(D.T*pol2*D)[0]/2)
+    C=sp.integrate(sp.integrate(mix*sp.cos(2*X+Y),(X,0,2*sp.pi)),(Y,0,2*sp.pi))/(2*sp.pi**2)
+    assert sp.simplify(C+9*g*t*t*k*k/20)==0
     # waveform forced by cosine-squared scalar oscillation
     S,t,O,w=sp.symbols('S t O w', real=True,nonzero=True)
     h=S/2*((1-sp.cos(O*t))/O**2+(sp.cos(2*w*t)-sp.cos(O*t))/(O**2-4*w**2))
@@ -43,7 +55,7 @@ def symbolic():
     rs=r+2*M*sp.log(r/(2*M)-1)
     assert sp.simplify(sp.diff(rs,r)-1/f)==0
     assert sp.limit(V,r,2*M,dir='+')==0
-    print("Symbolic: rational force and derivative, remainder, constraint, TT contraction, forced tensor solution, Schwarzschild horizon limit PASS")
+    print("Symbolic: rational force and derivative, remainder, constraint, TT contraction, cubic mixed harmonic, forced tensor solution, Schwarzschild horizon limit PASS")
 
 def simulate(n, seed, grid=2048,T=6.):
     z=np.arange(grid)*2*np.pi/grid
