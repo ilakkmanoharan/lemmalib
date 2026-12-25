@@ -1,0 +1,19 @@
+PP wave: 16 Ricci and 16 Einstein component identities; wave equation, tidal Hessian, R=K=0 passed.
+R_uiuj: Matrix([[-3*c*x + kappa*q**2/2 - b(u), 3*c*y], [3*c*y, 3*c*x + kappa*q**2/2 + b(u)]])
+Vaidya: all 16 Einstein components, scalar and Kretschmann, inverse radial norm passed.
+Jacobi refinement 0: max absolute screen distance error 0.0039457216
+Jacobi refinement 1: max absolute screen distance error 6.0424787e-05
+Jacobi refinement 2: max absolute screen distance error 2.3478157e-07
+Jacobi refinement 3: max absolute screen distance error 2.2896174e-10
+Numerical Jacobi inverse (interior) max |b_reconstructed-b|: 6.7200855e-09
+dyadic   1: coefficient=0.005, expected=0.005
+dyadic   2: coefficient=0.00125, expected=0.00125
+dyadic   4: coefficient=7.8125e-05, expected=7.8125e-05
+dyadic   8: coefficient=1.220703125e-06, expected=1.220703125e-06
+dyadic  16: coefficient=4.76837158121e-09, expected=4.76837158203e-09
+Bandlimited cutoff 2: RMS separation >= 5.52427173e-05; noisy RMS=6.23197632e-05
+Vaidya n=0: horizon-radius error 0.00125235488 <= 0.0025, ray error 0.000157867579
+Vaidya n=1: horizon-radius error 3.90670709e-05 <= 7.8125e-05, ray error 2.4751157e-06
+Vaidya n=2: horizon-radius error 3.05175782e-07 <= 6.10351563e-07, ray error 9.68384395e-09
+Vaidya n=3: horizon-radius error 5.96046767e-10 <= 1.1920929e-09, ray error 9.47064649e-12
+PASS: all exact symbolic and synthetic numerical regression tests.
