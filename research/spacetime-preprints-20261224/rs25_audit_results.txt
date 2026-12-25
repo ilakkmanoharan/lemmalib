@@ -1,0 +1,28 @@
+Symbolic: heat PDE, proximal action minimizer, exact recursion, spectral ratio and Gaussian variance fixed point PASS
+FFT periodic heat evolution versus real-line kernel (central source, negligible image tails): max error 1.11e-16
+scale 0: sampled=1 exact=1
+scale 1: sampled=0.25 exact=0.25
+scale 2: sampled=0.015625 exact=0.015625
+scale 3: sampled=0.000244140625 exact=0.000244140625
+scale 4: sampled=9.53674316386e-07 exact=9.53674316406e-07
+Variational backward-Euler steps 8: L2 error 0.0231776027
+Variational backward-Euler steps 32: L2 error 0.0057750562
+Variational backward-Euler steps 128: L2 error 0.00144229069
+Variational backward-Euler steps 512: L2 error 0.000360475474
+Continuous heat semigroup quadrature PASS
+OU RG s=0.5: mean coupled distance=2.3360825; Gaussian variance=2.0072761
+OU RG s=1: mean coupled distance=1.8193429; Gaussian variance=2.0037874
+OU RG s=2: mean coupled distance=1.1034873; Gaussian variance=1.9989519
+OU RG s=4: mean coupled distance=0.40595028; Gaussian variance=1.9952859
+Input perturbation max envelope error 0.0024898505 <= TV bound 0.023485932
+Synthetic mode, tidal c, signed transfer, nominal SNR, recovered c:
+0,0.005,-1.98455575,4961389.4,0.00500000104446
+1,0.00125,-0.48507125,303169.53,0.00125000222668
+2,7.8125e-05,-0.111803399,4367.3203,7.81435997921e-05
+3,1.220703125e-06,-0.0220970869,13.486992,1.2904402909e-06
+4,4.76837158203e-09,-0.00349385621,0.0083300023,-3.2415110089e-07
+Training k=0,1,2 -> alpha=0.693029833, shift=0.500168191; holdout k=3 predicted=1.221568925e-06, measured=1.290440291e-06
+Geometric-tail prediction from k=0,1 at k=3: 7.812538486e-05
+4000 toy injections: k=3 raw >5-sigma fraction 1.00000, k=4 fraction 0.00000; heldout normalized RMS 1.03240
+Bounded coefficient-noise residual formula PASS
+PASS: all exact and synthetic checks. No real astronomical data analyzed.
