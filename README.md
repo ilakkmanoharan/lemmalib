@@ -29,3 +29,7 @@ Start with [Collatz](reasoningtraces/collatz/), [Beal](reasoningtraces/beal/), [
 Use the [citation metadata](CITATION.cff) for LemmaLib and cite the original record for an individual result. Original work and any applicable coauthor credits or source-specific licenses travel with the material. OpenAI ChatGPT and Codex assisted with parts of the research and formalization. Consult each source for its disclosure.
 
 The dated [Left to Solve](left-to-solve/README.md) and [Mathlib](mathlib/README.md) archives preserve submissions and historical receipts. The [dated archive landing page](archive-readme-2026-12-15.md) and [archive checksums](SHA256SUMS) preserve the December 15 snapshot. LemmaPilot and LemmaPilot-backup are collaborator archives. Their recorded links identify provenance. The layout takes inspiration from [OpenAI’s math repository](https://github.com/openai/math).
+
+### Verified Yang–Mills reduction proofs (2026-12-25)
+
+[Public exact Lean proof source and checker evidence](research/yang-mills-h2-verified-2026-12-25/README.md) — YM-32 and YM-33 (two conditional H2 implications), plus six audited supporting files. Not a claim of Yang–Mills existence or mass gap.
