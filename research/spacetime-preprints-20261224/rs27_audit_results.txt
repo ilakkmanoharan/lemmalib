@@ -1,4 +1,4 @@
-Symbolic: rational force and derivative, remainder, constraint, TT contraction, forced tensor solution, Schwarzschild horizon limit PASS
+Symbolic: rational force and derivative, remainder, constraint, TT contraction, cubic mixed harmonic, forced tensor solution, Schwarzschild horizon limit PASS
 Born cosine mode 2, exact force coefficient=0.4172909051, quadrature=0.4172909051
 Born cosine mode 4, exact force coefficient=-0.08827495715, quadrature=-0.08827495715
 Born cosine mode 6, exact force coefficient=0.01540594353, quadrature=0.01540594353
