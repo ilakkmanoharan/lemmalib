@@ -38,3 +38,7 @@ All three manuscripts are publicly deposited as version 1 preprints, with CC BY 
 - Finite-scale spectral dimension in compactified lattices and recursive gasket graphs: https://doi.org/10.5281/zenodo.25619486
 
 These deposits are not peer-review acceptance or verification of the continuous physical claims.
+
+## Formalization follow-up
+
+- [RS-02 real metric-limit stability draft](https://github.com/ilakkmanoharan/mathlib4/pull/11): three proposed Lean theorems about pointwise limits, two-sided distance bounds and separation, conditional on convergence and a uniform positive lower bound. Local Lean unavailable; compilation and axiom audit not yet verified. Not submitted to upstream Mathlib or DeepMind.
