@@ -1,0 +1,25 @@
+Symbolic: rational force and derivative, remainder, constraint, TT contraction, forced tensor solution, Schwarzschild horizon limit PASS
+Born cosine mode 2, exact force coefficient=0.4172909051, quadrature=0.4172909051
+Born cosine mode 4, exact force coefficient=-0.08827495715, quadrature=-0.08827495715
+Born cosine mode 6, exact force coefficient=0.01540594353, quadrature=0.01540594353
+Born cosine mode 8, exact force coefficient=-0.002454780806, quadrature=-0.002454780806
+Born cosine mode 10, exact force coefficient=0.0003708525436, quadrature=0.0003708525436
+Born cosine mode 16, exact force coefficient=-1.0754216e-06, quadrature=-1.0754216e-06
+All even harmonic coefficient formula checked on six modes, including non-dyadic modes.
+single N=16, E0=0.03125, ET=0.008176013507, constraint=2.12e-12, peak_R=0.125, peak_Kretsch=0.0034557772
+single-mode birth: q2''(0) cosine coefficient=-0.04236470109, leading=-0.046875; peak E2=9.534483959e-05; max cosine amplitudes q2=0.008732112, q4=8.348028e-05, q8=1.10398e-08
+single N=16, E0=0.03125, ET=0.008176013507, constraint=2.12e-12, peak_R=0.125, peak_Kretsch=0.0034557772
+single-mode birth: q2''(0) cosine coefficient=-0.04236470109, leading=-0.046875; peak E2=9.534483959e-05; max cosine amplitudes q2=0.008732112, q4=8.348028e-05, q8=1.10398e-08
+single N=16, E0=0.03125, ET=0.008176013507, constraint=2.12e-12, peak_R=0.125, peak_Kretsch=0.0034557772
+single-mode birth: q2''(0) cosine coefficient=-0.04236470109, leading=-0.046875; peak E2=9.534483959e-05; max cosine amplitudes q2=0.008732112, q4=8.348028e-05, q8=1.10398e-08
+quadrature refinement max component difference=1.07e-14
+tail N=64, E0=0.03244017027, ET=0.008333982757, constraint=4.01e-13, peak_R=0.12976068, peak_Kretsch=0.0034908271
+tail N=4, E0=0.03241303341, ET=0.008330243345, constraint=6.27e-13, peak_R=0.12965213, peak_Kretsch=0.003489283
+N=4 vs reference N=64 sup H1xL2xR² norm=0.00727325571
+tail N=8, E0=0.03243623825, ET=0.008333428384, constraint=2.05e-13, peak_R=0.12974495, peak_Kretsch=0.0034906523
+N=8 vs reference N=64 sup H1xL2xR² norm=0.00279437137
+tail N=16, E0=0.03243964385, ET=0.00833390884, constraint=4.87e-14, peak_R=0.12975858, peak_Kretsch=0.0034907966
+N=16 vs reference N=64 sup H1xL2xR² norm=0.0010252009
+tail N=32, E0=0.03244010927, ET=0.008333974207, constraint=3.94e-14, peak_R=0.12976044, peak_Kretsch=0.0034908233
+N=32 vs reference N=64 sup H1xL2xR² norm=0.000349215983
+PASS: finite numerical validation, not general inhomogeneous Einstein PDE or empirical GW evidence.
