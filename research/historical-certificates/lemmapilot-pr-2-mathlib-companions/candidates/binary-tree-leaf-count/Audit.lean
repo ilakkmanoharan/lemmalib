@@ -1,0 +1,6 @@
+import Candidate
+import FullExpansion
+
+#print axioms BinaryTree.numLeaves_le_two_pow_height
+#print axioms SatCatalogue.BinaryTreeEvidence.fullExpansion_height
+#print axioms SatCatalogue.BinaryTreeEvidence.fullExpansion_numLeaves

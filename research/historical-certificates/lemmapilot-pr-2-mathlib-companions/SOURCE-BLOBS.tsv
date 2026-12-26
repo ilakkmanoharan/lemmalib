@@ -1,0 +1,13 @@
+Git blob	Original private snapshot path
+3792938dcdc7c04efeaf86552dacaab3ef90fdbb	research/pnp-resolution-replay/mathlib-submission/candidates/binary-tree-leaf-count/Audit.lean
+e0e8fb57af4989e9c24a0f9d1913326253e63b5d	research/pnp-resolution-replay/mathlib-submission/candidates/binary-tree-leaf-count/Candidate.lean
+a625f2cb3769570ce0bb3f892f6f9275f9badd18	research/pnp-resolution-replay/mathlib-submission/candidates/binary-tree-leaf-count/FullExpansion.lean
+bf6d2345f2766b15e7c393f7390e05ee2f292aa2	research/pnp-resolution-replay/mathlib-submission/candidates/common-neighbors/CommonNeighborsAudit.lean
+fcabe9b7a8149e8de6e12fd329a4d0f9a1362712	research/pnp-resolution-replay/mathlib-submission/candidates/walk-parity/WalkParityAudit.lean
+c0d0e6f357eb2af63d8397ba10b29dadd131fe65	research/pnp-resolution-replay/mathlib-submission/candidates/binary-tree-leaf-count/AXIOMS.txt
+ba592d28d99c70a499bb0b75431f451ceb25d293	research/pnp-resolution-replay/mathlib-submission/candidates/binary-tree-leaf-count/README.md
+6a00e8c986d148d0f7e10186eaf59aabc1867c57	research/pnp-resolution-replay/mathlib-submission/candidates/common-neighbors/README.md
+5026ee0c7de509523fcb92a2601cd72def216fa9	research/pnp-resolution-replay/mathlib-submission/candidates/walk-parity/README.md
+ccbd1287e7343f6a2e952c19b65a39f4dec4d365	research/pnp-resolution-replay/mathlib-submission/candidates/binary-tree-leaf-count/mathlib.patch
+b2fda43d152f41ec3fa0c6834d65327f218adb87	research/pnp-resolution-replay/mathlib-submission/candidates/common-neighbors/common-neighbors.patch
+725fe639c8af26f85fe4897a254434592d9a3d01	research/pnp-resolution-replay/mathlib-submission/candidates/walk-parity/walk-parity.patch

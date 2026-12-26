@@ -1,0 +1,7 @@
+Mathlib upstream commit: 6111d4cc08ee82f5ff37ea57ea1340cbbdfad446
+Lean (version 4.37.0-rc2, x86_64-unknown-linux-gnu, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)
+Environment: GitHub Codespaces, lean --trust=0
+
+'BinaryTree.numLeaves_le_two_pow_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatCatalogue.BinaryTreeEvidence.fullExpansion_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SatCatalogue.BinaryTreeEvidence.fullExpansion_numLeaves' depends on axioms: [propext]
