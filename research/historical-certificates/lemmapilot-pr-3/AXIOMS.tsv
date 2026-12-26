@@ -1,0 +1,189 @@
+Declaration	Axioms
+SatBoundary.residual_eq_of_agree_on_boundary	propext, Quot.sound
+SatBoundary.SharedVariableExample.matching_pair_merges	(none)
+SatBoundary.SharedVariableExample.mismatching_pair_is_contradictory	propext, Quot.sound
+SatBoundary.SharedVariableFamily.ungate	propext, Classical.choice, Quot.sound
+SatBoundary.SharedVariableFamily.pair_step	propext, Classical.choice, Quot.sound
+SatBoundary.SharedVariableFamily.total_tasks	propext, Quot.sound
+SatBoundary.ResidualSubsumption.entails_of_clause_subsumption	(none)
+SatBoundary.ResidualSubsumption.discard_entailed_branch	(none)
+SatBoundary.ResidualSubsumption.patterns_eq_of_entails	Quot.sound
+SatBoundary.SharedCircuits.factor_shared_guard	(none)
+SatBoundary.SharedCircuits.gated_group_is_true	(none)
+SatBoundary.SharedCircuits.split_bool	(none)
+SatBoundary.HiddenSelectors.eliminate_selectors	propext
+SatBoundary.HiddenSelectors.compilePairs_correct	propext, Quot.sound
+SatBoundary.HiddenSelectors.compilePairs_gates	propext, Quot.sound
+SatBoundary.SharedCircuits.factor_independent_constraint	propext
+SatBoundary.SharedCircuits.shared_choice_is_necessary	(none)
+SatBoundary.SharedCircuits.one_value_for_both_iff	(none)
+SatBoundary.SharedCircuits.input_cannot_share_both_values	(none)
+SatBoundary.InputCache.keys_length	propext
+SatBoundary.InputCache.keys_nodup	propext, Quot.sound
+SatBoundary.ResidualCache.distinct_residual_keys	propext, Quot.sound
+SatBoundary.AdaptiveOrdering.full_expansion_leaves	propext
+SatBoundary.AdaptiveOrdering.split_on_chosen_variable	(none)
+SatBoundary.ConflictCaching.prune_by_learned_clause	propext
+SatBoundary.ConflictCaching.cached_unsat_after_learning	(none)
+SatBoundary.ConflictCaching.satisfies_rename_iff	propext, Quot.sound
+SatBoundary.ConflictCaching.prune_by_renamed_cache	propext, Quot.sound
+SatBoundary.ConflictCaching.mem_mapImages	propext, Classical.choice, Quot.sound
+SatBoundary.ConflictCaching.mapImages_length	propext
+SatBoundary.ConflictCaching.unitCacheHit_iff	propext, Quot.sound
+SatBoundary.ConflictCaching.unitCacheHit_unsat	propext, Quot.sound
+SatBoundary.ConflictCaching.binaryConflict_unsat	propext, Quot.sound
+SatBoundary.ImplicationCache.cycle_unsat	propext
+SatBoundary.ImplicationCache.padded_binary_conflict_unsat	propext, Quot.sound
+SatBoundary.ImplicationCache.learn_common_clause	propext
+SatBoundary.ImplicationCache.learn_resolvent	propext
+SatBoundary.ImplicationCache.normalized_clause_codes	propext
+SatBoundary.ConflictCaching.same_models_after_learning	propext
+SatBoundary.ConflictCaching.sameModels_false_iff_unsat	propext
+SatBoundary.ConflictCaching.mutual_subsumption_sound	propext, Quot.sound
+SatBoundary.ConflictCaching.hiddenUnit_same_models	propext, Quot.sound
+SatBoundary.ConflictCaching.merge_via_learned_subsumption	propext, Quot.sound
+SatBoundary.ConflictCaching.hiddenUnit_merge_after_learning	propext, Quot.sound
+SatBoundary.ConflictCaching.positive_clause_cannot_drop_variable	propext, Classical.choice, Quot.sound
+SatBoundary.ConflictCaching.distinct_progress_budget	(none)
+SatBoundary.InputCache.fixed_key_width_lower_bound	propext, Classical.choice, Quot.sound
+SatBoundary.AdaptiveOrdering.dense_boundary	(none)
+SatBoundary.AdaptiveOrdering.set_pure_literal	propext
+SatBoundary.ImplicationCache.learn_binary_conflict_from_padded	propext, Quot.sound
+SatBoundary.ImplicationCache.hiddenChain_unsat	propext, Quot.sound
+SatBoundary.ImplicationCache.learned_path_conflict	propext, Quot.sound
+SatBoundary.ImplicationCache.matched_feature_scores	(none)
+SatBoundary.TaskBound.fixed_order_task_bound	propext, Classical.choice, Quot.sound
+SatBoundary.SharedVariableExample.delayed_merge	(none)
+SatBoundary.AdaptiveOrdering.equality_block_delays_merge	(none)
+SatBoundary.AdaptiveOrdering.equality_block_merges_at_end	(none)
+SatBoundary.AdaptiveOrdering.xor_one_choice_stalls	(none)
+SatBoundary.AdaptiveOrdering.xor_two_choices_merge	(none)
+SatResolutionCache.transport_refutation	propext, Quot.sound
+SatResolutionCache.liftRefutation	propext, Quot.sound
+SatResolutionCache.splitRefutation	propext, Quot.sound
+SatResolutionCache.learnFromCache	propext, Quot.sound
+SatResolutionCache.expandCache	propext, Quot.sound
+SatResolutionDag.GuardFamily.exponentialGuards	propext, Quot.sound
+SatResolutionDag.compilePlainRefutation	propext, Quot.sound
+SatResolutionDag.Trace.boundBySupport	propext, Classical.choice, Quot.sound
+SatResolutionDag.Trace.removeSubsumedRefutation	propext
+SatResolutionDag.compileRefutation	propext, Quot.sound
+SatResolutionSlice.replaySliced	propext, Quot.sound
+SatResolutionSlice.sliceRefutation	propext, Quot.sound
+SatResolutionSlice.unassignedWitnesses	propext, Classical.choice, Quot.sound
+SatResolutionSlice.boundedReplayPure	propext, Classical.choice, Quot.sound
+SatResolutionSlice.lowerBoundTransfers	propext, Classical.choice, Quot.sound
+SatResolutionSlice.paddedHitsCollapse	propext, Quot.sound
+SatResolutionParameters.replayTradeoff	propext, Classical.choice, Quot.sound
+SatResolutionParameters.excludesFixedBudgets	propext, Classical.choice, Quot.sound
+SatResolutionParameters.allTrueResidual	propext, Classical.choice, Quot.sound
+SatResolutionParameters.fixedHitFootprint	propext, Classical.choice, Quot.sound
+SatResolutionParameters.pureExact	propext, Classical.choice, Quot.sound
+SatResolutionParameters.cacheRefutation	propext, Classical.choice, Quot.sound
+SatResolutionParameters.singleHitRefutation	propext, Classical.choice, Quot.sound
+SatResolutionPigeonhole.inputSize	propext, Quot.sound
+SatResolutionPigeonhole.unsatisfiable	propext, Classical.choice, Quot.sound
+SatResolutionPigeonhole.transfer	propext, Classical.choice, Quot.sound
+SatResolutionPigeonhole.superpolynomialReplay	propext, Classical.choice, Quot.sound
+SatResolutionCritical.widthFromBadRows	propext, Classical.choice, Quot.sound
+SatResolutionCritical.expand_correct	propext, Quot.sound
+SatResolutionCritical.initialBadCount	propext, Classical.choice, Quot.sound
+SatResolutionCritical.pigeonholeWideLine	propext, Classical.choice, Quot.sound
+SatResolutionCritical.greedyEdge	propext, Classical.choice, Quot.sound
+SatResolutionCritical.restrictEdges_correct	propext, Quot.sound
+SatResolutionCritical.greedyRestriction	propext, Classical.choice, Quot.sound
+SatResolutionRestriction.pureRefutationRestricts	propext, Quot.sound
+SatResolutionRestriction.restrictBase	propext, Quot.sound
+SatResolutionRestriction.dagWideLine	propext, Classical.choice, Quot.sound
+SatResolutionRestriction.dagGridWideLine	propext, Classical.choice, Quot.sound
+SatResolutionRestriction.refutationExponentialWith	propext, Classical.choice, Quot.sound
+SatResolutionRestriction.refutationExponential	propext, Classical.choice, Quot.sound
+SatResolutionRestriction.pigeonholeExponentialOfLe	propext, Classical.choice, Quot.sound
+SatResolutionRestriction.pigeonholeReplayExponential	propext, Classical.choice, Quot.sound
+SatResolutionRestriction.pigeonholeSuperpolynomialResolution	propext, Classical.choice, Quot.sound
+SatResolutionRestriction.pigeonholeSuperpolynomialReplay	propext, Classical.choice, Quot.sound
+SatNeuralCache.residual_is_restriction	propext, Quot.sound
+SatNeuralCache.exponentialCacheWork	propext, Classical.choice, Quot.sound
+SatNeuralCache.noPolynomialKeyBound	propext, Classical.choice, Quot.sound
+SatNeuralCache.boundedWidthCacheWork	propext, Classical.choice, Quot.sound
+SatRenamingCache.actualResidual	propext, Quot.sound
+SatRenamingCache.connected	propext, Quot.sound
+SatRenamingCache.componentSatisfiable	propext, Classical.choice, Quot.sound
+SatRenamingCache.formulaRenamingSatisfiable	propext, Classical.choice, Quot.sound
+SatRenamingCache.formulaRenamingPreservesOccurrences	propext
+SatRenamingCache.residualsDistinctUnderRenaming	propext, Classical.choice, Quot.sound
+SatRenamingCache.exponentialRenamedKeys	propext, Classical.choice, Quot.sound
+SatRenamingCache.exponentialRenamedProbes	propext, Classical.choice, Quot.sound
+SatAdaptiveCache.conflictFirstUnits	propext, Quot.sound
+SatAdaptiveCache.restrictAnyHole	propext, Classical.choice, Quot.sound
+SatAdaptiveCache.zeroHoleConflict	propext
+SatAdaptiveCache.mergedRowBranches_exact	propext, Quot.sound
+SatCacheFrontier.frontierCacheLowerBound	propext, Classical.choice, Quot.sound
+SatTseitinCache.restrictParity	propext, Quot.sound
+SatTseitinCache.triangle_cache_collision	propext, Quot.sound
+SatTseitinCache.pivotOrder_injective	propext, Classical.choice, Quot.sound
+SatTseitinCache.labelledCharges_count	propext, Classical.choice, Quot.sound
+SatTseitinCache.fruchtRigid	propext, Quot.sound
+SatTseitinCache.fruchtCNFCollision	(none)
+SatTseitinCache.fruchtRemainingConnected	propext, Quot.sound
+SatTseitinGirth.charge_collision_iff	propext, Classical.choice, Quot.sound
+SatTseitinGirth.below_distance_count	propext, Classical.choice, Quot.sound
+SatTseitinGirth.closed_walk_even	propext
+SatTseitinGirth.fixtureCNFCollision	(none)
+SatTseitinExpansion.giantExists	propext, Quot.sound
+SatTseitinExpansion.keepOddAcrossBridge	propext, Quot.sound
+SatTseitinExpansion.nonbridgeDeletionBudget	propext, Quot.sound
+SatTseitinExpansion.exponentialHistoriesFromPartitions	propext, Quot.sound
+SatTseitinExpansion.exponentAfterMerging	propext, Quot.sound
+SatTseitinFibers.retainedPivots_independent	propext
+SatTseitinFibers.alignedFiberBound	propext, Classical.choice, Quot.sound
+SatTseitinFibers.collapsedCharge	propext
+SatTseitinFibers.keyCountFromAlignedCovers	propext, Quot.sound
+GpuHarness.paddedUnsat	propext, Quot.sound
+GpuHarness.paddedClauseCount	propext, Quot.sound
+GpuHarness.leafCapacity	propext
+GpuHarness.oneRoundRequiresExponentialWorkers	propext
+GpuHarness.suppliedPolicyLeafCount	propext
+GpuHarness.scheduledTotalWork	propext, Classical.choice, Quot.sound
+GpuHarness.quadraticPoolPolynomial	propext, Classical.choice, Quot.sound
+ScanCache.restrictRoot	propext, Quot.sound
+ScanCache.noUnitOrEmpty	propext, Classical.choice, Quot.sound
+ScanCache.reachesAnchor	propext, Quot.sound
+ScanCache.connectedUnsat	propext
+ScanCache.exponentialKeys	propext, Classical.choice, Quot.sound
+ScanCache.noPolynomialKeyBound	propext, Classical.choice, Quot.sound
+ScanRename.allCompleteRename	propext, Quot.sound
+AsymmetricScan.width	propext, Classical.choice, Quot.sound
+AsymmetricScan.leafTouchesGadget	propext, Quot.sound
+AsymmetricScan.tagDegree_injective	propext, Quot.sound
+AsymmetricScan.profilesDetermineState	propext, Quot.sound
+RenamedCache.preservesProfile	propext, Quot.sound
+RenamedCache.alignedStates	propext, Classical.choice, Quot.sound
+RenamedCache.exponentialRenamedKeys	propext, Classical.choice, Quot.sound
+RenamedCache.taggedRootClauseCount	propext, Quot.sound
+CoreReplacement.joinedWidth	propext, Classical.choice, Quot.sound
+CoreReplacement.coreConflict	propext, Classical.choice, Quot.sound
+CoreReplacement.Requests.bound	propext, Classical.choice, Quot.sound
+CoreReplacement.pigeonhole3Width	propext, Quot.sound
+CoreReplacement.pigeonhole3Unsat	propext, Classical.choice, Quot.sound
+OddTseitinCore.oddUnsat	propext, Quot.sound
+OddTseitinCore.fixtureUnsat	propext, Quot.sound
+OddTseitinCore.fixtureWidth	(none)
+OddTseitinCore.fixtureCollision	(none)
+OddTseitinCore.contractedFiberBound	propext, Classical.choice, Quot.sound
+OddTseitinCore.cubicWidth	propext, Quot.sound
+TseitinForest.cutOrderIndependent	propext, Classical.choice, Quot.sound
+TseitinForest.spanningForest	propext, Classical.choice, Quot.sound
+TseitinForest.forestFiberBound	propext, Classical.choice, Quot.sound
+TseitinForest.rigidAlignmentCount	propext, Classical.choice, Quot.sound
+TseitinForest.fixedAlignmentCount	propext, Classical.choice, Quot.sound
+TseitinForest.Forest.components	propext
+TseitinForest.keysFromForestFibers	propext, Quot.sound
+TseitinLoss.projectionComponents	propext, Classical.choice, Quot.sound
+TseitinLoss.nullityBalance	propext, Quot.sound
+TseitinLoss.contractionNullityBound	propext, Classical.choice, Quot.sound
+TseitinLoss.detachedNullityBound	propext, Classical.choice, Quot.sound
+TseitinLoss.keysFromContractionLoss	propext, Quot.sound
+TseitinLoss.nullityViaBucketTrees	propext, Classical.choice, Quot.sound
+TseitinLoss.rankMargin	propext, Quot.sound
+TseitinLoss.keysFromRankMargin	propext, Quot.sound
