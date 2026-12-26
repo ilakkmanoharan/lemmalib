@@ -1,0 +1,48 @@
+{
+  "scope": "Pinned source text inspection only. No independent kernel run, no definitional equivalence.",
+  "pin": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+  "formal_conjectures_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "matches": [
+    {
+      "line": "def HasMeromorphicContinuation (E : WeierstrassCurve K) (L : ℂ → ℂ) : Prop :=",
+      "in_challenge": true,
+      "in_solution": true,
+      "in_formal_conjectures": true,
+      "formal_conjectures_file": "FormalConjectures/Wikipedia/HasseWeil.lean"
+    },
+    {
+      "line": "Meromorphic L ∧ ∀ s : ℂ, 3 / 2 < s.re → L s = E.LSeries s",
+      "in_challenge": true,
+      "in_solution": true,
+      "in_formal_conjectures": true,
+      "formal_conjectures_file": "FormalConjectures/Wikipedia/HasseWeil.lean"
+    },
+    {
+      "line": "def WeakBSD : Prop :=",
+      "in_challenge": true,
+      "in_solution": true,
+      "in_formal_conjectures": true,
+      "formal_conjectures_file": "FormalConjectures/Millennium/BSD.lean"
+    },
+    {
+      "line": "∃ L : ℂ → ℂ, HasMeromorphicContinuation E L ∧ meromorphicOrderAt L 1 = Module.finrank ℤ E.Point",
+      "in_challenge": true,
+      "in_solution": true,
+      "in_formal_conjectures": true,
+      "formal_conjectures_file": "FormalConjectures/Millennium/BSD.lean"
+    },
+    {
+      "line": "theorem weakBSD : NumberField.WeakBSD E := by",
+      "in_challenge": true,
+      "in_solution": true,
+      "in_formal_conjectures": true,
+      "formal_conjectures_file": "FormalConjectures/Millennium/BSD.lean"
+    }
+  ],
+  "proof_status": "not_run",
+  "duplicate_review": "https://github.com/lefttosolve2/open-math-agents/issues/328516",
+  "formal_conjectures_sources": {
+    "FormalConjectures/Millennium/BSD.lean": "9c1c0a9bf5908906c7c09008c25f79b15e4d378d",
+    "FormalConjectures/Wikipedia/HasseWeil.lean": "4e07a820b05d14cecb935ea7896cfc7417446b25"
+  }
+}
