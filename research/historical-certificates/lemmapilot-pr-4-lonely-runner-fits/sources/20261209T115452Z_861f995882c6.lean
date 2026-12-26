@@ -1,0 +1,466 @@
+import Mathlib.Algebra.Order.Round
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
+import Mathlib.Analysis.Normed.Group.AddCircle
+import Mathlib.Data.Nat.Factorial.Basic
+import Mathlib.Tactic.NormNum
+
+/-!
+At time t, a relative speed w clears radius δ on the unit circle exactly
+when δ ≤ |t*w-z| for every integer z. Rounding one time for a set of
+speeds to the pair-sum grid of an additional speed preserves clearance
+if the loss M/(2q) is covered by the original margin.
+-/
+
+namespace LonelyRunner.GridRounding
+
+/-- For any member s of S, rounding to the grid with denominator V+s
+copies s's clearance to V and costs at most M/(2*(V+s)) on S. -/
+theorem extend_at_pair_sum (S : Set ℝ) (V s M t d δ : ℝ)
+    (hs : s ∈ S) (hq : 0 < V + s) (ht : 0 ≤ t)
+    (hbound : ∀ w ∈ S, |w| ≤ M)
+    (hclear : ∀ w ∈ S, ∀ z : ℤ, d ≤ |t * w - z|)
+    (hmargin : M / (2 * (V + s)) ≤ d - δ) :
+    ∃ a : ℤ, 0 ≤ a ∧
+      ∀ w ∈ insert V S, ∀ z : ℤ, δ ≤ |((a : ℝ) / (V + s)) * w - z| := by
+  let q := V + s
+  let a := round (q * t)
+  have hq' : 0 < q := hq
+  have ha : 0 ≤ a := by
+    dsimp [a]
+    rw [round_eq]
+    exact Int.floor_nonneg.mpr (by positivity)
+  have hstep : |t - (a : ℝ) / q| ≤ (1 / 2) / q := by
+    rw [← mul_div_cancel_right₀ t hq'.ne', ← sub_div, abs_div, abs_of_pos hq']
+    exact div_le_div_of_nonneg_right (by simpa [a, mul_comm] using abs_sub_round (q * t)) hq'.le
+  have hretained (w : ℝ) (hw : w ∈ S) (z : ℤ) :
+      δ ≤ |((a : ℝ) / q) * w - z| := by
+    have hshift := mul_le_mul hstep (hbound w hw) (abs_nonneg w)
+      (show 0 ≤ (1 / 2 : ℝ) / q by positivity)
+    have htriangle : |t * w - z| ≤ |(t - (a : ℝ) / q) * w| +
+        |((a : ℝ) / q) * w - z| := by
+      calc
+        _ = |(t - (a : ℝ) / q) * w + (((a : ℝ) / q) * w - z)| := by
+          congr 1
+          ring
+        _ ≤ _ := abs_add_le _ _
+    rw [abs_mul] at htriangle
+    have hcost : ((1 / 2 : ℝ) / q) * M = M / (2 * (V + s)) := by
+      dsimp [q]
+      field_simp
+    rw [hcost] at hshift
+    linarith [hclear w hw z]
+  refine ⟨a, ha, ?_⟩
+  intro w hw z
+  rcases Set.mem_insert_iff.mp hw with hwV | hw
+  · subst w
+    have hsum : ((a : ℝ) / q) * (V + s) = a := div_mul_cancel₀ _ hq'.ne'
+    have hcopy : ((a : ℝ) / q) * V - z =
+        -(((a : ℝ) / q) * s - ((a - z : ℤ) : ℝ)) := by
+      push_cast
+      linarith [mul_add ((a : ℝ) / q) V s]
+    change δ ≤ |((a : ℝ) / q) * V - z|
+    rw [hcopy, abs_neg]
+    exact hretained s hs (a - z)
+  · exact hretained w hw z
+
+#print axioms extend_at_pair_sum
+
+end LonelyRunner.GridRounding
+
+namespace LonelyRunner.LargeSpeedSlack
+
+private theorem shift_loss (a b v : ℝ) (z : ℤ) (hv : 0 ≤ v) :
+    |a*v-z| ≤ |a-b| * v+ |b*v-z| := by
+  calc
+    _ = |(a-b)*v+(b*v-z)| := by congr 1; ring
+    _ ≤ |(a-b)*v| + |b*v-z| := abs_add_le _ _
+    _ = _ := by rw [abs_mul,abs_of_nonneg hv]
+
+private theorem point_above (n : ℤ) (g : ℝ) (hg : g < 1/2) (z : ℤ) :
+    g ≤ |(n:ℝ)+g-z| := by
+  by_cases h : z ≤ n
+  · have hh : (z:ℝ) ≤ n := by exact_mod_cast h
+    linarith [le_abs_self ((n:ℝ)+g-z)]
+  · have hh : (n:ℝ)+1 ≤ z := by exact_mod_cast (show n+1≤z by omega)
+    linarith [neg_le_abs ((n:ℝ)+g-z)]
+
+/-- Within a phase displacement less than G, an open distance above δ
+is attained if G>δ and δ<1/2. The time shift may go in either direction. -/
+private theorem escape (x δ G : ℝ) (hδ : 0≤δ) (hhalf : δ<1/2) (hG : δ<G) :
+    ∃ y g : ℝ, |y-x|<G ∧ δ<g ∧ ∀ z : ℤ, g≤ |y-z| := by
+  let g := (δ+min G (1/2))/2
+  have hmin : δ<min G (1/2) := lt_min hG hhalf
+  have hlow : δ<g := by dsimp [g]; linarith
+  have htop : g<min G (1/2) := by dsimp [g]; linarith
+  have hgg : g<G := htop.trans_le (min_le_left _ _)
+  have hg2 : g<1/2 := htop.trans_le (min_le_right _ _)
+  by_cases hx : ∀ z : ℤ, g≤ |x-z|
+  · exact ⟨x,g,by simp; linarith,hlow,hx⟩
+  push Not at hx
+  obtain ⟨n,hn⟩ := hx
+  have hh := abs_lt.mp hn
+  by_cases h : (n:ℝ)≤x
+  · refine ⟨n+g,g,abs_lt.mpr ⟨by linarith,by linarith⟩,hlow,point_above n g hg2⟩
+  · refine ⟨n-g,g,abs_lt.mpr ⟨by linarith,by linarith⟩,hlow,?_⟩
+    intro z
+    have hp := point_above (-n) g hg2 (-z)
+    rwa [Int.cast_neg,Int.cast_neg,show -(n:ℝ)+g- -(z:ℝ) = -((n:ℝ)-g-z) by ring,abs_neg] at hp
+
+/-- If a nonempty core bounded by M has clearance c at t₀, an added
+speed V≥M preserves a positive-length interval above δ once
+(c−δ)V>δM and 0≤δ<min(c,1/2). This uses both sides of the core window. -/
+theorem extend {ι : Type*} [Nonempty ι] (v : ι → ℝ) (M V c δ t₀ : ℝ)
+    (hM : 0<M) (hV : M≤V) (hv : ∀ i, 0≤v i ∧ v i≤M)
+    (hδ : 0≤δ) (hhalf : δ<1/2) (hc : δ<c) (ht : 0≤t₀)
+    (hclear : ∀ i (z : ℤ), c≤ |t₀*v i-z|) (hsep : δ*M<(c-δ)*V) :
+    ∃ L R : ℝ, 0≤L ∧ L<R ∧ ∀ t ∈ Set.Icc L R,
+      (∀ i (z : ℤ), δ< |t*v i-z|) ∧ ∀ z : ℤ, δ< |t*V-z| := by
+  let r := (c-δ)/M
+  have hr : 0<r := div_pos (sub_pos.mpr hc) hM
+  have hrM : r*M=c-δ := div_mul_cancel₀ _ hM.ne'
+  have hVpos : 0<V := hM.trans_le hV
+  have hrV : δ<r*V := by
+    apply (lt_of_mul_lt_mul_right (a:=M) ?_ hM.le)
+    calc
+      δ*M < (c-δ)*V := hsep
+      _ = r*V*M := by rw [← hrM]; ring
+  obtain ⟨y,g,hy,hg,hyg⟩ := escape (t₀*V) δ (r*V) hδ hhalf hrV
+  let T := y/V
+  have hTV : T*V = y := div_mul_cancel₀ _ hVpos.ne'
+  have hd : |T-t₀|<r := by
+    apply (lt_of_mul_lt_mul_right (a:=V) ?_ hVpos.le)
+    rw [←abs_of_pos hVpos, ←abs_mul]
+    rw [abs_of_pos hVpos,sub_mul,hTV]
+    exact hy
+  have hT : 0≤T := by
+    obtain ⟨i⟩ := ‹Nonempty ι›
+    have h₀ := hclear i 0
+    rw [Int.cast_zero,sub_zero,abs_of_nonneg (mul_nonneg ht (hv i).1)] at h₀
+    have htr : r ≤ t₀ := by
+      apply le_of_mul_le_mul_right (a:=M) ?_ hM
+      rw [hrM]
+      linarith [mul_le_mul_of_nonneg_left (hv i).2 ht]
+    have := abs_lt.mp hd
+    linarith
+  let c' := c-|T-t₀| * M
+  have hc' : δ<c' := by
+    dsimp [c']
+    have hh := mul_lt_mul_of_pos_right hd hM
+    linarith
+  have hcore (i : ι) (z : ℤ) : c'≤ |T*v i-z| := by
+    have h := shift_loss t₀ T (v i) z (hv i).1
+    rw [abs_sub_comm t₀ T] at h
+    dsimp [c']
+    linarith only [h,hclear i z,mul_le_mul_of_nonneg_left (hv i).2 (abs_nonneg (T-t₀))]
+  let d := min c' g
+  have hd' : δ<d := lt_min hc' hg
+  have hbase (w : ℝ) (hw : (∃ i, w=v i) ∨ w=V) :
+      0≤w ∧ w≤V ∧ ∀ z : ℤ, d≤ |T*w-z| := by
+    rcases hw with ⟨i,rfl⟩ | rfl
+    · exact ⟨(hv i).1,(hv i).2.trans hV,fun z => (min_le_left c' g).trans (hcore i z)⟩
+    · exact ⟨hVpos.le,le_rfl,fun z => (min_le_right c' g).trans (hTV ▸ hyg z)⟩
+  let ε := (d-δ)/(2*V)
+  have hε : 0<ε := div_pos (sub_pos.mpr hd') (by positivity)
+  have hεV : ε*(2*V)=d-δ := div_mul_cancel₀ _ (by positivity)
+  refine ⟨T,T+ε,hT,by linarith,?_⟩
+  intro t hm
+  have hadd (w : ℝ) (hw : (∃ i, w=v i) ∨ w=V) (z : ℤ) : δ< |t*w-z| := by
+    have ⟨hw₀,hwV,hwc⟩ := hbase w hw
+    have hdist : |T-t|≤ε := by rw [abs_of_nonpos (sub_nonpos.mpr hm.1)]; linarith [hm.2]
+    have htri := shift_loss T t w z hw₀
+    have hstep := mul_le_mul hdist hwV hw₀ hε.le
+    nlinarith only [hstep,htri,hwc z,hd',hεV]
+  exact ⟨fun i z => hadd _ (Or.inl ⟨i,rfl⟩) z,fun z => hadd _ (Or.inr rfl) z⟩
+
+/-- At the thresholds 1/15 and 1/17 the speed cutoff is V>15M/2. -/
+theorem fifteen_to_seventeen {ι : Type*} [Nonempty ι] (v : ι → ℝ) (M V t₀ : ℝ)
+    (hM : 0<M) (hv : ∀ i, 0≤v i ∧ v i≤M)
+    (ht : 0≤t₀) (hclear : ∀ i (z : ℤ), 1/15 ≤ |t₀*v i-z|)
+    (hsep : 15*M<2*V) :
+    ∃ L R : ℝ, 0≤L ∧ L<R ∧ ∀ t ∈ Set.Icc L R,
+      (∀ i (z : ℤ), 1/17 < |t*v i-z|) ∧ ∀ z : ℤ, 1/17 < |t*V-z| := by
+  apply extend v M V (1/15) (1/17) t₀ hM (by linarith) hv (by norm_num)
+    (by norm_num) (by norm_num) ht hclear
+  linarith
+
+#print axioms extend
+#print axioms fifteen_to_seventeen
+
+end LonelyRunner.LargeSpeedSlack
+
+namespace LonelyRunner.GridSampling
+
+/-- A closed interval at least one grid step wide contains a grid point.
+The explicit numerator is the ceiling of the scaled left endpoint. -/
+theorem ceil_mem {L R q : ℝ} (hL : 0 ≤ L) (hq : 0 < q)
+    (hwidth : 1 / q ≤ R - L) :
+    ∃ a : ℤ, 0 ≤ a ∧ (a : ℝ) / q ∈ Set.Icc L R := by
+  let a := ⌈q * L⌉
+  have hleft : q * L ≤ (a : ℝ) := Int.le_ceil _
+  have ha : 0 ≤ a := by exact_mod_cast (mul_nonneg hq.le hL).trans hleft
+  have hright : (a : ℝ) < q * L + 1 := Int.ceil_lt_add_one _
+  have hstep : 1 ≤ (R - L) * q := (div_le_iff₀ hq).mp hwidth
+  refine ⟨a, ha, ⟨?_, ?_⟩⟩
+  · exact (le_div_iff₀ hq).2 (by simpa [mul_comm] using hleft)
+  · exact (div_le_iff₀ hq).2 (by linarith [mul_comm q L, mul_comm q R, sub_mul R L q])
+
+end LonelyRunner.GridSampling
+
+namespace LonelyRunner.ConsecutiveGridCertificate
+
+def ResidueCertificate (vs : List ℕ) (a q : ℕ) : Prop :=
+  0 < q ∧ ∀ v ∈ vs, q ≤ 19 * ((a*v) % q) ∧ 19 * ((a*v) % q) ≤ 18*q
+
+def CircleWitness (vs : List ℕ) : Prop :=
+  ∃ t : ℝ, 0 ≤ t ∧ ∀ v ∈ vs, 1 / 19 ≤ dist ((t * (v : ℝ) : ℝ) : UnitAddCircle) 0
+
+theorem phase_dist (a q v : ℕ) :
+    dist ((((a : ℝ) / q) * (v : ℝ) : ℝ) : UnitAddCircle) 0 =
+      (min ((a*v) % q) (q - (a*v) % q) : ℕ) / (q : ℝ) := by
+  rw [dist_zero_right, UnitAddCircle.norm_eq]
+  rw [div_mul_eq_mul_div, ← Nat.cast_mul, abs_sub_round_div_natCast_eq]
+
+theorem sound {vs : List ℕ} {a q : ℕ} (cert : ResidueCertificate vs a q) : CircleWitness vs := by
+  obtain ⟨hq, h⟩ := cert
+  refine ⟨(a : ℝ)/q, by positivity, ?_⟩
+  intro v hv
+  rw [phase_dist]
+  have hqR : (0 : ℝ) < q := by exact_mod_cast hq
+  let r := (a*v)%q
+  obtain ⟨hl, hu⟩ := h v hv
+  have hr : r ≤ q := (Nat.mod_lt _ hq).le
+  have hlR : (q : ℝ) ≤ 19 * (r : ℝ) := by exact_mod_cast hl
+  have huR : 19 * (r : ℝ) ≤ 18 * (q : ℝ) := by exact_mod_cast hu
+  rw [Nat.cast_min, Nat.cast_sub hr, ← min_div_div_right hqR.le, le_min_iff]
+  constructor <;> apply (le_div_iff₀ hqR).2 <;> linarith
+
+theorem witness_of_no_divisors {vs : List ℕ} {q : ℕ} (hq : 0 < q) (hmax : q ≤ 19)
+    (hn : ∀ v ∈ vs, ¬ q ∣ v) : CircleWitness vs := by
+  apply sound (a := 1) (q := q)
+  refine ⟨hq, ?_⟩
+  intro v hv
+  have hpos : 0 < v%q := Nat.pos_of_ne_zero fun he => hn v hv (Nat.dvd_of_mod_eq_zero he)
+  have hlt := Nat.mod_lt v hq
+  simp only [one_mul]
+  omega
+
+def block (m a b c d : ℕ) : List ℕ := List.range' m 14 ++ [a,b,c,d]
+
+/-- A denominator at most 19 works exactly when it divides no listed speed.
+For a block of fourteen consecutive speeds, denominators below 15 always fail. -/
+theorem short_grid_iff (m a b c d : ℕ) :
+    (∃ q n : ℕ, 0 < q ∧ q ≤ 19 ∧ ResidueCertificate (block m a b c d) n q) ↔
+    ∃ q : ℕ, 15 ≤ q ∧ q ≤ 19 ∧ ∀ v ∈ block m a b c d, ¬ q ∣ v := by
+  constructor
+  · rintro ⟨q, n, hq, hmax, _, cert⟩
+    have hd : ∀ v ∈ block m a b c d, ¬ q ∣ v := by
+      intro v hv hd
+      have h := (cert v hv).1
+      rw [Nat.mod_eq_zero_of_dvd (dvd_mul_of_dvd_right hd n), Nat.mul_zero] at h
+      omega
+    refine ⟨q, ?_, hmax, hd⟩
+    by_contra! hlt
+    let s := m + q - 1
+    have hr := Nat.mod_lt s hq
+    exact hd (s - s % q) (List.mem_append_left _ (List.mem_range'_1.mpr
+      ⟨by dsimp [s] at *; omega, by dsimp [s] at *; omega⟩)) (Nat.dvd_sub_mod s)
+  · rintro ⟨q, hq, hmax, hd⟩
+    refine ⟨q, 1, by omega, hmax, by omega, ?_⟩
+    intro v hv
+    have hpos : 0 < v%q := Nat.pos_of_ne_zero fun he => hd v hv (Nat.dvd_of_mod_eq_zero he)
+    have hlt := Nat.mod_lt v (by omega : 0 < q)
+    simp only [one_mul]
+    omega
+
+theorem fourteen_consecutive_of_short_grid (m a b c d : ℕ)
+    (h : ∃ q : ℕ, 15 ≤ q ∧ q ≤ 19 ∧ ∀ v ∈ block m a b c d, ¬ q ∣ v) :
+    CircleWitness (block m a b c d) := by
+  obtain ⟨q, n, _, _, hcert⟩ := (short_grid_iff m a b c d).2 h
+  exact sound hcert
+
+theorem consecutive_1018_residue : ResidueCertificate (block 1018 1 2 3 19) 2 35 := by
+  unfold ResidueCertificate
+  decide
+
+/-- The same rational time works for an infinite residue class of block starts. -/
+theorem consecutive_1018_shift_residue (k : ℕ) :
+    ResidueCertificate (block (1018+35*k) 1 2 3 19) 2 35 := by
+  have base := consecutive_1018_residue.2
+  refine ⟨by decide, ?_⟩
+  intro v hv
+  simp only [block, List.mem_append] at hv
+  rcases hv with hv | hv
+  · obtain ⟨j, hj, rfl⟩ := List.mem_range'.1 hv
+    have hb : 1018 + j ∈ block 1018 1 2 3 19 := by
+      apply List.mem_append_left
+      exact List.mem_range'_1.2 ⟨by omega, by omega⟩
+    have h := base _ hb
+    have hmod : 2 * (1018 + 35*k + 1*j) % 35 = 2 * (1018+j) % 35 := by
+      rw [show 2 * (1018 + 35*k + 1*j) = 2 * (1018+j) + 35 * (2*k) by omega,
+        Nat.add_mul_mod_self_left]
+    rwa [hmod]
+  · exact base v (List.mem_append_right _ hv)
+
+theorem consecutive_1018_clear : CircleWitness (block 1018 1 2 3 19) :=
+  sound consecutive_1018_residue
+
+private def divisorFor (i : Fin 19) : ℕ :=
+  ((1018 + i.val) / (i.val+1)) * (i.val+1)
+
+private theorem divisorFor_mem : ∀ i : Fin 19, divisorFor i ∈ block 1018 1 2 3 19 := by
+  decide
+
+theorem consecutive_1018_no_short_grid (q : ℕ) (hq : 0 < q) (hq' : q ≤ 19) (a : ℕ) :
+    ¬ ∀ v ∈ block 1018 1 2 3 19, 1/19 ≤
+      dist ((((a : ℝ)/q) * (v : ℝ) : ℝ) : UnitAddCircle) 0 := by
+  intro h
+  let i : Fin 19 := ⟨q-1, by omega⟩
+  have hd : q ∣ divisorFor i := by
+    have he : i.val + 1 = q := by dsimp [i]; omega
+    unfold divisorFor
+    rw [he]
+    exact dvd_mul_left _ _
+  have hc := h _ (divisorFor_mem i)
+  rw [phase_dist, Nat.mod_eq_zero_of_dvd (dvd_mul_of_dvd_right hd a)] at hc
+  norm_num at hc
+
+theorem consecutive_1018_reciprocal :
+    2 * (1 * 2 * 3 * 19 : ℕ) ≤ 25 * (2*3*19 + 1*3*19 + 1*2*19 + 1*2*3) := by
+  decide
+
+/-- No uniform finite denominator cutoff can settle the exact large-start leaf. -/
+theorem no_uniform_denominator_bound (B : ℕ) :
+    ∃ m : ℕ, 1018 ≤ m ∧ ∀ q : ℕ, 0 < q → q ≤ B → ∀ a : ℕ,
+      ¬ ∀ v ∈ block m 1 2 3 19, 1/19 ≤
+        dist ((((a : ℝ)/q) * (v : ℝ) : ℝ) : UnitAddCircle) 0 := by
+  let m := 1018 * B.factorial
+  have hB := Nat.factorial_pos B
+  refine ⟨m, by dsimp [m]; omega, ?_⟩
+  intro q hq hBq a h
+  have hm : m ∈ block m 1 2 3 19 :=
+    List.mem_append_left _ (List.mem_range'_1.mpr ⟨le_rfl, by omega⟩)
+  have hd : q ∣ m := dvd_mul_of_dvd_right (Nat.dvd_factorial hq hBq) _
+  have hc := h m hm
+  rw [phase_dist, Nat.mod_eq_zero_of_dvd (dvd_mul_of_dvd_right hd a)] at hc
+  norm_num at hc
+
+end LonelyRunner.ConsecutiveGridCertificate
+namespace LemmaPilotLonelyRunner
+
+def Seed {m : ℕ} (v : Fin (m+1) → ℝ) (c : ℝ) : Prop :=
+  ∃ t : ℝ, 0 ≤ t ∧ ∀ i (z : ℤ), c ≤ |t*v i-z|
+
+def Clears {m : ℕ} (v : Fin (m+1) → ℝ) (V δ t : ℝ) : Prop :=
+  (∀ i (z : ℤ), δ < |t*v i-z|) ∧ ∀ z : ℤ, δ < |t*V-z|
+
+def Window {m : ℕ} (v : Fin (m+1) → ℝ) (V δ : ℝ) : Prop :=
+  ∃ L R : ℝ, 0 ≤ L ∧ L < R ∧ ∀ t ∈ Set.Icc L R, Clears v V δ t
+
+def IntervalTransfer : Prop :=
+  ∀ (m : ℕ) (v : Fin (m+1) → ℝ) (M V c δ : ℝ),
+    0 < M → M ≤ V → (∀ i, 0 ≤ v i ∧ v i ≤ M) → 0 ≤ δ → δ < 1/2 → δ < c →
+    δ*M < (c-δ)*V → Seed v c → Window v V δ
+
+def PointTransfer : Prop :=
+  ∀ (m : ℕ) (v : Fin (m+1) → ℝ) (M V c δ : ℝ),
+    0 < M → M ≤ V → (∀ i, 0 ≤ v i ∧ v i ≤ M) → 0 ≤ δ → δ < 1/2 → δ < c →
+    δ*M < (c-δ)*V → Seed v c → ∃ t, 0 ≤ t ∧ Clears v V δ t
+
+def IntervalSampling : Prop :=
+  ∀ L R q : ℝ, 0 ≤ L → 0 < q → 1/q ≤ R-L →
+    ∃ a : ℤ, 0 ≤ a ∧ (a : ℝ)/q ∈ Set.Icc L R
+
+def FineGridTransfer : Prop :=
+  ∀ (m : ℕ) (v : Fin (m+1) → ℝ) (M V c δ : ℝ),
+    0 < M → M ≤ V → (∀ i, 0 ≤ v i ∧ v i ≤ M) → 0 ≤ δ → δ < 1/2 → δ < c →
+    δ*M < (c-δ)*V → Seed v c →
+    ∃ Q : ℝ, 0 < Q ∧ ∀ q ≥ Q, ∃ a : ℤ, 0 ≤ a ∧ Clears v V δ ((a : ℝ)/q)
+
+def CircleTransfer : Prop :=
+  ∀ (m : ℕ) (v : Fin (m+1) → ℝ) (M V c δ : ℝ),
+    0 < M → M ≤ V → (∀ i, 0 ≤ v i ∧ v i ≤ M) → 0 ≤ δ → δ < 1/2 → δ < c →
+    δ*M < (c-δ)*V → Seed v c →
+    ∃ t : ℝ, 0 ≤ t ∧
+      (∀ i, δ < dist ((t*v i : ℝ) : UnitAddCircle) 0) ∧
+      δ < dist ((t*V : ℝ) : UnitAddCircle) 0
+
+def PairSumTransfer : Prop :=
+  ∀ (S : Set ℝ) (V s M t d δ : ℝ), s ∈ S → 0 < V+s → 0 ≤ t →
+    (∀ w ∈ S, |w| ≤ M) → (∀ w ∈ S, ∀ z : ℤ, d ≤ |t*w-z|) →
+    M/(2*(V+s)) ≤ d-δ →
+    ∃ a : ℤ, 0 ≤ a ∧ ∀ w ∈ insert V S, ∀ z : ℤ, δ ≤ |((a : ℝ)/(V+s))*w-z|
+
+end LemmaPilotLonelyRunner
+
+open LemmaPilotLonelyRunner
+
+namespace LemmaPilotLonelyRunner
+
+open LonelyRunner.ConsecutiveGridCertificate
+
+def ResidueFamily : Prop :=
+  ∀ k : ℕ, ResidueCertificate (block (1018+35*k) 1 2 3 19) 2 35
+
+def WitnessFamily : Prop :=
+  ∀ k : ℕ, CircleWitness (block (1018+35*k) 1 2 3 19)
+
+def NoShortGrid : Prop :=
+  ∀ q : ℕ, 0 < q → q ≤ 19 → ∀ a : ℕ,
+    ¬ ∀ v ∈ block 1018 1 2 3 19, 1/19 ≤
+      dist ((((a : ℝ)/q) * (v : ℝ) : ℝ) : UnitAddCircle) 0
+
+end LemmaPilotLonelyRunner
+
+namespace LemmaPilotLonelyRunner
+
+open LonelyRunner.ConsecutiveGridCertificate
+
+def NoUniformGridBound : Prop :=
+  ∀ B : ℕ, ∃ m : ℕ, 1018 ≤ m ∧ ∀ q : ℕ, 0 < q → q ≤ B → ∀ a : ℕ,
+    ¬ ∀ v ∈ block m 1 2 3 19, 1/19 ≤
+      dist ((((a : ℝ)/q) * (v : ℝ) : ℝ) : UnitAddCircle) 0
+
+def ShortGridCriterion : Prop :=
+  ∀ m a b c d : ℕ,
+    (∃ q n : ℕ, 0 < q ∧ q ≤ 19 ∧ ResidueCertificate (block m a b c d) n q) ↔
+    ∃ q : ℕ, 15 ≤ q ∧ q ≤ 19 ∧ ∀ v ∈ block m a b c d, ¬ q ∣ v
+
+end LemmaPilotLonelyRunner
+
+namespace LemmaPilotFit
+set_option linter.defProp false
+
+def node_0 (input_0 : IntervalSampling) : IntervalTransfer := by
+  exact ((by
+    intro m v M V c δ hM hV hv hδ hhalf hc hsep seed
+    obtain ⟨t, ht, hclear⟩ := seed
+    exact LonelyRunner.LargeSpeedSlack.extend v M V c δ t hM hV hv hδ hhalf hc ht hclear hsep : IntervalTransfer))
+def node_1 (input_0 : IntervalSampling) : IntervalSampling := by
+  exact ((fun L R q => LonelyRunner.GridSampling.ceil_mem : IntervalSampling))
+def node_2 (input_0 : IntervalSampling) : FineGridTransfer := by
+  exact (fun (window : IntervalTransfer) (sample : IntervalSampling) => ((by
+    intro m v M V c δ hM hV hv hδ hhalf hc hsep seed
+    obtain ⟨L, R, hL, hLR, hall⟩ := window m v M V c δ hM hV hv hδ hhalf hc hsep seed
+    have hspan : 0 < R-L := sub_pos.mpr hLR
+    refine ⟨1/(R-L), div_pos one_pos hspan, ?_⟩
+    intro q hq
+    have hqpos : 0 < q := (div_pos one_pos hspan).trans_le hq
+    have hwidth : 1/q ≤ R-L := (div_le_iff₀ hqpos).2 (by
+      have h := (div_le_iff₀ hspan).1 hq
+      simpa [mul_comm] using h)
+    obtain ⟨a, ha, hmem⟩ := sample L R q hL hqpos hwidth
+    exact ⟨a, ha, hall _ hmem⟩ : FineGridTransfer))) (node_0 input_0) (input_0)
+def export_left_window (input_0 : IntervalSampling) : IntervalTransfer := node_0 input_0
+def export_left_sample (input_0 : IntervalSampling) : IntervalSampling := node_1 input_0
+def export_right_grids (input_0 : IntervalSampling) : FineGridTransfer := node_2 input_0
+end LemmaPilotFit
+#print axioms LemmaPilotFit.node_0
+#print axioms LemmaPilotFit.node_1
+#print axioms LemmaPilotFit.node_2
+#print axioms LemmaPilotFit.export_left_window
+#print axioms LemmaPilotFit.export_left_sample
+#print axioms LemmaPilotFit.export_right_grids
