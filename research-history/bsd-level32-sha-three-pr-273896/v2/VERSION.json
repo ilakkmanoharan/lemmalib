@@ -1,0 +1,19 @@
+{
+  "version": "v2",
+  "parents": [
+    "v1"
+  ],
+  "implemented_change": "Recorded the completed local Lean verification of the two existing conditional Sha[3] theorems in AXIOMS.md; Lean source is unchanged.",
+  "pr": "https://github.com/lefttosolve2/open-math-agents/pull/273896",
+  "head": "b8653e96e73251ac7757ceb7793ff5e11e04518d",
+  "snapshot_date": "2026-12-22",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "checker_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Conditional theorems shaThree_of_selmer and shaThree_of_three_not_dvd_card only. H2, Sha[3] and strong BSD remain open.",
+  "review": "No reviewer request caused this version; it records new verification evidence."
+}
