@@ -1,5 +1,7 @@
 # Papers
 
+[Latest verified alphaXiv / Zenodo receipts](../PUBLICATION_RECEIPTS.md) — 27 Dec 2026, including RS-35 and five SAT research records. The counts below describe the earlier catalogue snapshot.
+
 **Ilakkuvaselvi Manoharan** · Independent Researcher, Naperville, Illinois, USA · [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416)
 
 The catalogue contains 91 work records identified in the author profile, research index, and venue records.
