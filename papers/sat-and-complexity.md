@@ -9,7 +9,7 @@
 
 Ilakkuvaselvi Manoharan
 
-[SciLayer article](<https://sci-layer.vercel.app/articles/exact-neural-sat-work-bounds>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236496329>)
+[SciLayer article](<https://sci-layer.vercel.app/articles/exact-neural-sat-work-bounds>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236496329>) · [alphaXiv](https://www.alphaxiv.org/abs/2612.neural-guided-sat-solver-work-bounds) · [Zenodo](https://zenodo.org/records/25700932) · [DOI](https://doi.org/10.5281/zenodo.25700932)
 
 [SatEncodedCost.lean](<https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatEncodedCost.lean>) · [SatNeuralCache.lean](<https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatNeuralCache.lean>) · [Manuscript (Word)](<https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.docx>) · [View versions](<https://sci-layer.vercel.app/articles/exact-neural-sat-work-bounds/versions>)
 
@@ -18,7 +18,7 @@ Ilakkuvaselvi Manoharan
 
 Ilakkuvaselvi Manoharan
 
-[SciLayer article](<https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236484077>)
+[SciLayer article](<https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236484077>) · [alphaXiv](https://www.alphaxiv.org/abs/2612.certified-clause-learning-neural-sat) · [Zenodo](https://zenodo.org/records/25700918) · [DOI](https://doi.org/10.5281/zenodo.25700918)
 
 [ORCID-linked identifier](<https://doi.org/10.20944/preprints202612.0710.v1>) · [Preprints.org](<https://www.preprints.org/manuscript/202612.0710>) · [SatRenamingCache.lean](<https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatRenamingCache.lean>) · [SatResolutionCache.lean](<https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatResolutionCache.lean>) · [Manuscript (Word)](<https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.docx>) · [View versions](<https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat/versions>)
 
@@ -68,7 +68,7 @@ Ilakkuvaselvi Manoharan
 
 Ilakkuvaselvi Manoharan
 
-[SciLayer article](<https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/parallel-sat-search-with-gpu-workers/parallel-sat-search.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236496334>)
+[SciLayer article](<https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/parallel-sat-search-with-gpu-workers/parallel-sat-search.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236496334>) · [alphaXiv](https://www.alphaxiv.org/abs/2612.parallel-sat-gpu-neural-guidance) · [Zenodo](https://zenodo.org/records/25700896) · [DOI](https://doi.org/10.5281/zenodo.25700896)
 
 [GpuHarness.lean](<https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/GpuHarness.lean>) · [View versions](<https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers/versions>)
 
@@ -77,7 +77,7 @@ Ilakkuvaselvi Manoharan
 
 Ilakkuvaselvi Manoharan
 
-[SciLayer article](<https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/recursive-gpu-splitting-3sat.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236496327>)
+[SciLayer article](<https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/recursive-gpu-splitting-3sat.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236496327>) · [alphaXiv](https://www.alphaxiv.org/abs/2612.recursive-gpu-splitting-3sat) · [Zenodo (related expanded edition)](https://zenodo.org/records/25011967) · [DOI](https://doi.org/10.5281/zenodo.25011967)
 
 [CacheWork.lean](<https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/CacheWork.lean>) · [GpuHarness.lean](<https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/GpuHarness.lean>) · [Benchmark data (CSV)](<https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/memoized-results.csv>) · [View versions](<https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat/versions>)
 
@@ -89,7 +89,7 @@ Ilakkuvaselvi Manoharan
 
 Ilakkuvaselvi Manoharan
 
-[SciLayer article](<https://sci-layer.vercel.app/articles/residual-compression-p-versus-np>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/residual-compression-p-versus-np.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236480610>)
+[SciLayer article](<https://sci-layer.vercel.app/articles/residual-compression-p-versus-np>) · [Paper (PDF)](<https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/residual-compression-p-versus-np.pdf>) · [ORCID works record](<https://orcid.org/0009-0008-8073-5416/work/236480610>) · [alphaXiv](https://www.alphaxiv.org/abs/2612.sat-residual-compression-variable-ordering) · [Zenodo](https://zenodo.org/records/25585503) · [DOI](https://doi.org/10.5281/zenodo.25585503)
 
 [ORCID-linked identifier](<https://doi.org/10.20944/preprints202612.0693.v1>) · [Preprints.org](<https://www.preprints.org/manuscript/202612.0693>) · [Companion Lean source](<https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/SatBoundary.lean?v=3aae484>) · [Math Challenge companion note and author ORCID](<https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/math-challenge-research-note.md>) · [View versions](<https://sci-layer.vercel.app/articles/residual-compression-p-versus-np/versions>)
 
