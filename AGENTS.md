@@ -215,3 +215,9 @@ One mathematical lemma
 
 A batch is one submission unit, not one mathematical proof. Every reduction and hypothesis remains separately identifiable and reviewable. The batch is fully verified only when every required proof obligation is discharged; any unresolved obligations must be expressly identified. Independent publications remain separate PRs.
 <!-- ilak-atomic-batch-v3:end -->
+
+
+<!-- lemmapilot-workflow-v1:start -->
+## Unified LemmaPilot research operating workflow v1.0 (owner directive, 2026-12-29)
+Read [research/workflow/AGENTS.md](research/workflow/AGENTS.md), [RULEBOOK.md](research/workflow/RULEBOOK.md), [SPECIFICATION.md](research/workflow/SPECIFICATION.md), and [FLOWCHART.md](research/workflow/FLOWCHART.md). This supersedes earlier one-paper-only interpretations: each focal lemma has the parent paper and batch PR; each independently meaningful atomic hypothesis/proof receives a companion paper and stacked component PR linked to the integration batch. Follow current official upstream rules, immediate eligible official submission, private/public segregation and explicit verified receipts. Existing hourly PR Watch is the sole official delivery worker; no competing writer. Paid OpenAI API calls disabled until a private secret/model/budget is configured; never commit credentials. Continue other eligible work and report blockers. Preserve previous rules/history.
+<!-- lemmapilot-workflow-v1:end -->
