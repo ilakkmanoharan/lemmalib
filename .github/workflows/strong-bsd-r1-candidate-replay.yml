@@ -1,0 +1,107 @@
+name: Strong BSD R1 candidate replay (local verification only)
+on:
+  push:
+    branches: [codex/strong-bsd-replay-20261230]
+    paths:
+      - .github/workflows/strong-bsd-r1-candidate-replay.yml
+permissions:
+  contents: read
+concurrency:
+  group: strong-bsd-r1-candidate-replay
+  cancel-in-progress: true
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      FC_REV: 4c1cb4e5e15099d579130b98551a6d0881e527ee
+      OLD_R1: 03816c6096d1ee5f0f0238f4e9393eef3f7109f7
+      R1_PATH: reductions/WeierstrassCurve.Affine.Rat.strongBSD.R1.lean
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ilakkmanoharan/open-math-agents
+          ref: 3adcccd1d0caf1970e94a2818ed787b6098c61d4
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            tools/
+            scripts/
+            tests/test_replay_strong_bsd_r1.py
+            data/twins.json
+            data/extra.json
+      - name: Obtain exact inputs and regenerate isolated candidate catalogue and bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p evidence data
+          git init "$RUNNER_TEMP/fc"
+          git -C "$RUNNER_TEMP/fc" remote add origin https://github.com/ilakkmanoharan/formal-conjectures.git
+          git -C "$RUNNER_TEMP/fc" fetch --depth=1 --filter=blob:none origin "$FC_REV"
+          git -C "$RUNNER_TEMP/fc" checkout --detach FETCH_HEAD
+          test "$(git -C "$RUNNER_TEMP/fc" rev-parse HEAD)" = "$FC_REV"
+          git clone --depth 1 --filter=blob:none https://github.com/teorth/erdosproblems.git "$RUNNER_TEMP/ep"
+          git -C "$RUNNER_TEMP/ep" rev-parse HEAD | tee evidence/erdos-revision.txt
+          git -C "$RUNNER_TEMP/fc" rev-parse HEAD | tee evidence/formal-conjectures-revision.txt
+          curl --fail --show-error --silent --location --retry 2 "https://raw.githubusercontent.com/ilakkmanoharan/open-math-agents/$OLD_R1/$R1_PATH" -o "$RUNNER_TEMP/original-r1.lean"
+          test "$(git hash-object "$RUNNER_TEMP/original-r1.lean")" = 4ddfbe6c086abb95f3603fb6c88a2a7108dca405
+          python3 -I scripts/ingest.py "$RUNNER_TEMP/fc" "$RUNNER_TEMP/ep" data/catalog.json | tee evidence/catalog-metadata.txt
+          python3 -I scripts/pack_sources.py "$RUNNER_TEMP/fc" | tee evidence/pack-sources.txt
+          python3 - <<'PY'
+          import gzip, json, os
+          from pathlib import Path
+          catalog = json.loads(Path("data/catalog.json").read_text())
+          assert catalog["meta"]["upstreamCommit"] == os.environ["FC_REV"]
+          selected = {p["id"]: p for p in catalog["problems"] if p["id"] in {
+              "WeierstrassCurve.Affine.Rat.strongBSD",
+              "WeierstrassCurve.Affine.NumberField.strongBSD",
+              "WeierstrassCurve.Affine.Rat.weakBSD",
+              "WeierstrassCurve.Affine.NumberField.weakBSD",
+          }}
+          assert len(selected) == 4, selected.keys()
+          for key, problem in selected.items():
+              if key.endswith("strongBSD"):
+                  assert "Module.Finite" in problem["lean"], problem["lean"]
+          with gzip.open("data/fc_files.json.gz", "rt", encoding="utf-8") as f:
+              bsd = json.load(f)["FormalConjectures/Millennium/BSD.lean"]
+          assert "[Module.Finite ℤ E.Point]" in bsd
+          Path("evidence/bsd-catalog-entries.json").write_text(json.dumps(selected, ensure_ascii=False, indent=2))
+          PY
+          cp data/catalog.json data/fc_files.json.gz evidence/
+      - name: Install pinned Lean and build required Formal Conjectures module
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --show-error --silent --location --retry 2 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          cd "$RUNNER_TEMP/fc"
+          lean --version
+          lake exe cache get
+          lake build FormalConjectures.Millennium.BSD
+      - name: Strict source replay and unmodified local checker on candidate catalogue
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s tests -p 'test_replay_strong_bsd_r1.py'
+          mkdir -p reductions
+          python3 tools/replay-strong-bsd-r1.py "$RUNNER_TEMP/fc" "$FC_REV" "$RUNNER_TEMP/original-r1.lean" "$R1_PATH" 2>&1 | tee evidence/replay.log
+          cp "$R1_PATH" evidence/candidate-r1.lean
+          # This checks a locally regenerated candidate catalogue, NOT the official live pin.
+          OMA_FC="$RUNNER_TEMP/fc" bash tools/check.sh "$R1_PATH" evidence/local-verdict.json
+          python3 - <<'PY'
+          import json
+          with open("evidence/local-verdict.json", encoding="utf-8") as f:
+              verdict = json.load(f)
+          print("Candidate-only local verdict:", verdict.get("verdict"), verdict.get("reason"))
+          assert verdict.get("verdict") == "accepted", verdict
+          PY
+      - name: Preserve candidate-only artifacts and verification evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: strong-bsd-r1-candidate-evidence
+          path: evidence/
+          if-no-files-found: warn
+          retention-days: 7
