@@ -1,0 +1,34 @@
+{
+  "topology": [
+    {
+      "L": 3,
+      "dimension": 2,
+      "trials": 512,
+      "minimum_observed_witness": 3,
+      "required_area": 3,
+      "maximum_adjacency_degree": 6
+    },
+    {
+      "L": 3,
+      "dimension": 3,
+      "trials": 512,
+      "minimum_observed_witness": 27,
+      "required_area": 9,
+      "maximum_adjacency_degree": 12
+    },
+    {
+      "L": 4,
+      "dimension": 3,
+      "trials": 512,
+      "minimum_observed_witness": 76,
+      "required_area": 16,
+      "maximum_adjacency_degree": 12
+    }
+  ],
+  "deletion": {
+    "discrete_exact_deletion_checks": 80,
+    "spin_assignments": 9216,
+    "warning": "Q8 subgroup analogue only, not Haar measure"
+  },
+  "verdict": "PASS"
+}
