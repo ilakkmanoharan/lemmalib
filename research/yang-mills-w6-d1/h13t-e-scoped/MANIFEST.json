@@ -19,7 +19,20 @@
     {
       "path": "research/yang-mills-w6-d1/h13t-e-scoped/pdf/manuscript.pdf",
       "sha": "35daded790db3bd991cd64c3db7502b67e220aa2"
+    },
+    {
+      "path": "research/yang-mills-w6-d1/h13t-e-scoped/experiments/check.py",
+      "sha": "2704906d59bdf3145ac4c4bc5ef9f081eb76c93b"
+    },
+    {
+      "path": "research/yang-mills-w6-d1/h13t-e-scoped/evidence/check.json",
+      "sha": "9e7022fac28b9786898c1b5b8d3b8cdc12129772"
     }
   ],
-  "scope": "three checked declarations only"
+  "scope": "three checked declarations only",
+  "reproduction": {
+    "command": "cd research/yang-mills-w6-d1/h13t-e-scoped && python3 experiments/check.py",
+    "expected": "evidence/check.json",
+    "scope": "deterministic topology and exact discrete Q8 regression; not Haar or kernel proof"
+  }
 }

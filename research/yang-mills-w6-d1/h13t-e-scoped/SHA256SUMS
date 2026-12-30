@@ -1,0 +1,8 @@
+608b156c5046493248d0e936ebcfe3a18fcc1e4d8318aa07622eb2bb88d82b6c  ./MANIFEST.json
+fe4ff3f4539efc274ae8b94cdb063806381f7ca2c90580d1855a58785413573b  ./README.md
+d7b7a09fe3584e4e84e052f96bf51b2dcc1add7e0498c91ff5ee44b9cd2538d3  ./evidence/KERNEL_RECEIPT.json
+1465da9d6e3988dd4107c065c4c77caa946b83ebcc628b7ef479c6ac72c8c113  ./evidence/check.json
+26bee7d257ab563728b2802e6e61e60952d87e04d3f4d0ceebff10028439f41f  ./experiments/check.py
+1c543699a75590fa278bae678a4cfcf67c0e7f89e40f21e969da37b12877385e  ./formal/ClosedSurface.lean
+2e641d278965d74a4f1aafda1e77f5a0dcd9557c74ea27a9dacdcf4b49ebce6a  ./manuscript.md
+31be9148a5587fbaa170c09415f6d629a1388fa3e7d069ac88a850de45a28f7a  ./pdf/manuscript.pdf
