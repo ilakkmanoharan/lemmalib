@@ -1,0 +1,20 @@
+{
+  "scope": "exact finite-sum and scalar declarations only; neither the Haar quotient nor the full conditional martingale nor uniform Wilson estimate formalized",
+  "audit_commit": "7c2cc823080a2f2008f0641bda9a15fe8a56db58",
+  "run": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52688919038",
+  "job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52688919038/job/163060698831",
+  "observed": "2026-12-30T05:44:56Z",
+  "result": "success; exact source, toolchain and lakefile hashes verified in actual job and fetched byte-for-byte",
+  "lean": "4.19.0 (6caaee842e94)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "source": "formal/FiberBudget.lean",
+  "source_sha256": "90236311d686447bbf9b371c704b77805e726d7000858229e0a92986f5788cb5",
+  "source_git_blob": "1528714e59040b58e8f79f4022ed85c4d3cdb3ea",
+  "declarations": {
+    "WilsonFiber.suffix_sum_comparison": ["propext", "Classical.choice", "Quot.sound"],
+    "WilsonFiber.bit_likelihood_bounds": ["propext", "Classical.choice", "Quot.sound"],
+    "WilsonFiber.inverse_moment_excess": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "not_official_submission": true,
+  "warnings": ["non-failing tactic style lint at line 34"]
+}
