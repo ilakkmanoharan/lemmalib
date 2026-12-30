@@ -1,0 +1,18 @@
+{
+  "id": "W6-D1.R3.H13T-E",
+  "run": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52685819640",
+  "job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52685819640/job/163050555279",
+  "audit_commit": "c0e5c18dacb015472b783c435276c71b273a2532",
+  "source_path": "research/w6-kernel-audit-20261229/h13te/ClosedSurface.lean",
+  "source_sha256": "1c543699a75590fa278bae678a4cfcf67c0e7f89e40f21e969da37b12877385e",
+  "source_git_blob": "68190c81ab7f56358ef5c9b10a87bf7722f7ab03",
+  "observed_utc": "2026-12-30T05:21:07Z",
+  "toolchain": "Lean 4.19.0 (6caaee842e94)",
+  "mathlib_pin": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "verdict": "success, exact scoped declarations only",
+  "declarations": ["WilsonClosedSurface.finite_witness_union_bound", "WilsonClosedSurface.deletion_probability_le", "WilsonClosedSurface.signed_parity_ratio"],
+  "axioms": ["propext","Classical.choice","Quot.sound"],
+  "warning": "line 44 nonessential tactic sequence linter warning; no kernel failure",
+  "full_analytic_statement": "not formalized",
+  "statement_scope": "finite weighted cover/union bound with cover hypothesis; scalar partition deletion and parity identities; no graph, Haar, power-series or continuum formalization"
+}

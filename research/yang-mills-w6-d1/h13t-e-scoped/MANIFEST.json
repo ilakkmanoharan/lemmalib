@@ -1,0 +1,25 @@
+{
+  "source_repo": "ilakkmanoharan/YangMillsResearch",
+  "source_head": "6066e96a19ff6a7a3c578d02c7b2c5a399ddcea0",
+  "pr": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/108",
+  "paper": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-e-common-mass-obstruction",
+  "source_blobs": [
+    {
+      "path": "research/yang-mills-w6-d1/h13t-e-scoped/formal/ClosedSurface.lean",
+      "sha": "68190c81ab7f56358ef5c9b10a87bf7722f7ab03"
+    },
+    {
+      "path": "research/yang-mills-w6-d1/h13t-e-scoped/evidence/KERNEL_RECEIPT.json",
+      "sha": "3f14121b485e0b058450722ce1f262264a0382db"
+    },
+    {
+      "path": "research/yang-mills-w6-d1/h13t-e-scoped/manuscript.md",
+      "sha": "051691016e936dea67ff4f6f35aceeb431271018"
+    },
+    {
+      "path": "research/yang-mills-w6-d1/h13t-e-scoped/pdf/manuscript.pdf",
+      "sha": "35daded790db3bd991cd64c3db7502b67e220aa2"
+    }
+  ],
+  "scope": "three checked declarations only"
+}
