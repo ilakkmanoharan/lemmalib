@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "parents": [],
+  "pr": "https://github.com/lefttosolve2/open-math-agents/pull/273896",
+  "head": "41a21758ab48ea2d4417004034fc13ce6bdd7ff3",
+  "snapshot_date": "2026-12-22",
+  "status": "open draft",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "checker_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "verification_at_head": "The threeDivisionPolynomial_ne_zero theorem was previously checked in Codespaces. Sha[3] conditional lemmas were checked locally on 2026-12-22 after explicit user authorization; no formal checker verdict.",
+  "review_notes": "No review-driven change recorded for this snapshot."
+}
