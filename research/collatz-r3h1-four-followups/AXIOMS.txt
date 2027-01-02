@@ -1,0 +1,70 @@
+GitHub Codespaces kernel audit, December 17, 2026 (America/Chicago)
+Lean v4.33.1, release 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Proposed prerequisites, Left to Solve PR #305626 head 4fb6b0c5a99bfbe57fb64d78a5c4d31cba5149cc
+Parity parent Git blob 40d866bb2ac2907e382703dfd38a32897f8ea9e7
+Harmonic parent Git blob 5eb28cfbeb99c5018d07691cf1f4791f1aec7a3b
+Linter Git blob 000095cd45a9301ecf8245e3ccc691a24f57bb3c
+The linter blob was also verified at checker main 764a9eedbbce5b5e21ae15cdb2ea269ca78b3726.
+
+Each proof was replayed with autoImplicit=false, relaxedAutoImplicit=false and warningAsError=true.
+The fixture uses the pinned map, the exact proposed target definitions, and the merged helper declarations.
+The linter pass used the proposed prerequisites in the fixture. It does not establish registration or upstream acceptance.
+
+dyadic-one
+f6ed6c91042c4bdd8ac3d3b0a1c97d4397cb0bcc868709439516de8292071b23  dyadic-one/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.H1.R1.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H1_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H1_R1.return_mod_four_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H1_R1.return_mod_sixteen_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H1_R1.return_mod_thirty_two_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H1_R1.bad_count_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+KERNEL 0
+{"ok":true,"file":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.H1.R1.lean","target":"OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2.H1","prerequisite":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.lean","errors":[]}
+
+dyadic-five
+590a7c1e4a2164c54140d4fcc097fb74c536e631a9d491a614c21a0408ab23ad  dyadic-five/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.H2.R1.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H2_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H2_R1.even_index_lands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H2_R1.odd_index_lands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+KERNEL 0
+{"ok":true,"file":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.H2.R1.lean","target":"OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2.H2","prerequisite":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.lean","errors":[]}
+
+harmonic-even
+5d0547b435f74e0a9527b23d871afefb186196b83e4c11ee5516ebde52216fa0  harmonic-even/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.H1.R1.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2_H1_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2_H1_R1.sum_by_blocks_of_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+KERNEL 0
+{"ok":true,"file":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.H1.R1.lean","target":"OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2.H1","prerequisite":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.lean","errors":[]}
+
+harmonic-odd
+4cb7e03a67af99b8afd26d8185815fcfcb6fee43180d3794c6d4ab5a50d6dbd9  harmonic-odd/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.H2.R1.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2_H2_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+KERNEL 0
+{"ok":true,"file":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.H2.R1.lean","target":"OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2.H2","prerequisite":"reductions/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.lean","errors":[]}

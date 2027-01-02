@@ -1,0 +1,57 @@
+Original imports and official statement guard verified in GitHub Codespaces
+December 17, 2026 (America/Chicago)
+Author: Ilakkuvaselvi Manoharan
+Affiliation: Independent Researcher, Naperville, Illinois, USA
+ORCID: https://orcid.org/0009-0008-8073-5416
+
+Tools: Left to Solve check.sh at 764a9eedbbce5b5e21ae15cdb2ea269ca78b3726
+Checker script blob c3be00318ef49888528dc9f41b4687a53242cbde
+Catalogue blob f192b5794c4601cd49af2be728e5a78728dc562f
+Linter blob 000095cd45a9301ecf8245e3ccc691a24f57bb3c
+Statement guard blob b706f59bb5a3532a0bbff16dc0ca4003d4095aa2
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+The pinned checker used its original catalogue, tools and merged prerequisites.
+The two additional imports came from PR #305626 at 4fb6b0c5a99bfbe57fb64d78a5c4d31cba5149cc.
+Their Git blobs are 40d866bb2ac2907e382703dfd38a32897f8ea9e7 and 5eb28cfbeb99c5018d07691cf1f4791f1aec7a3b.
+The checker ran with OMA_LINT_MERGED=1 and compiled the unmodified candidate sources.
+These are Codespaces verdicts with the proposed prerequisites staged. Catalogue registration and hosted verdicts remain pending.
+
+dyadic-one
+reductions/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.H1.R1.lean
+Source Git blob e3a796369c4deed320690779b79461cacb248eeb
+Checker verdict accepted
+OMA guard: ok
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H1_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+dyadic-five
+reductions/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R2.H2.R1.lean
+Source Git blob d49c42618e61ec92368be3d1747f2320e0f014ba
+Checker verdict accepted
+OMA guard: ok
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R1_H2_R1_H2_R2_H2_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+harmonic-even
+reductions/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.H1.R1.lean
+Source Git blob 9a6e4009fb613934d9ac56575f0cb3a28eef40e3
+Checker verdict accepted
+OMA guard: ok
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2_H1_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Diagnostic: Lean reported a second module docstring after the checker inserted its guard. The verdict was accepted.
+
+harmonic-odd
+reductions/CollatzConjecture.collatz_conjecture.R3.H1.R3.H2.R2.H2.R2.H2.R1.lean
+Source Git blob ca9a00a9ac9cd10ce283607f5f35b6d91489b45a
+Checker verdict accepted
+OMA guard: ok
+'OMA.R_CollatzConjecture_collatz_conjecture_R3_H1_R3_H2_R2_H2_R2_H2_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
