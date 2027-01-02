@@ -1,0 +1,37 @@
+GitHub Codespaces kernel audit, December 16, 2026 (America/Chicago)
+Lean v4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Left to Solve source snapshot 4ffecfb7dfc36e0d65a6517e556858640df9a22a
+
+PASS (exit 0). Selective-import replay in the LemmaLib release Codespace.
+The replay retained the three merged reductions' declaration and proof bodies
+and the pinned ordinary Collatz definition. It supplied the pinned original
+target's explicit type in place of the R3 type_of% reference.
+The Mazur and Lau input statements are explicit theorem hypotheses.
+
+Reduction Git blobs (also matched live checker main 55f4dd91ea01dd2d4e702abdcd4e90914219a67c):
+R3             c8ca13ffbd682cc5608480a1c494fc9128f39c5a
+R3.H2.R1       c0c88f8a216bf9211c91f26711233c39f866256c
+R3.H2.R2       16be72b03c048a2576e7bfa276d54985f2b7df66
+
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'CollatzDensityBridge.card_filter_odd_le_card_filter_odd_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzDensityBridge.eventually_le_mul_of_floor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.odd_index_density_of_bounded_odd_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.exists_nat_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.count_positive_eq_hitCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.all_cutoffs_of_real_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.dyadic_cutoffs_of_all_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.registered_predecessor_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.registered_dyadic_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.mod_two_step_eq_collatzStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.registered_odd_index_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzDensityBridge.registered_near_universal_iff_collatz' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean source SHA-256
+ad7fce6957aecaccc3fb7661cc8213a0a307654e54c135c961afb5a15c10ac3a  DensityBridge.lean
+2e0d32f651c45279c3cd2249afc274c4c1b67ba54e5ba92d36b8ef29334878bc  OddCount.lean
+00faea052d6bc60ef61e87632c9e77dc6f3aeba8081d19b81cb3c0b18143c035  ExactTargets.lean
