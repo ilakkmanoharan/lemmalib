@@ -1,0 +1,18 @@
+{
+  "observed_utc": "2026-12-30T04:49:51Z",
+  "repo": "ilakkmanoharan/YangMillsResearch",
+  "audit_commit": "097e09399d00b17dfb4f2acc42dcf4f780ae41aa",
+  "source_path": "research/w6-kernel-audit-20261229/h13td/WindingBudget.lean",
+  "source_blob": "4575161204a363df6c7fc432a402563670e1b7ec",
+  "source_sha256": "54b9cf2d319ae56b7652d71636dbc987914eb1be1056907933944a005c9278c9",
+  "run": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52681769819",
+  "job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52681769819/job/163037311919",
+  "conclusion": "success",
+  "toolchain": "leanprover/lean4:v4.19.0; commit 6caaee842e94",
+  "mathlib_pin": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "declarations": [{"name":"WilsonWinding.shared_mass_ratio","scope":"common good mass scalar implication","axioms":["propext","Classical.choice","Quot.sound"],"verdict":"pass"},{"name":"WilsonWinding.inverse_chord","scope":"pointwise order-one scalar chord","axioms":["propext","Classical.choice","Quot.sound"],"verdict":"pass"}],
+  "no_sorry_admit": true,
+  "axiom_policy_pass": true,
+  "full_statement": "unformalized",
+  "limitations": "No full graph, Haar, Wilson semigroup or physical statement kernel result. No official receipt. Exact original logs observed via connector; raw logs not copied."
+}
