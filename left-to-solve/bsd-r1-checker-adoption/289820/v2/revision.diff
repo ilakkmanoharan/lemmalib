@@ -1,0 +1,21 @@
+diff --git a/tools/check-strong-bsd-pin.sh b/tools/check-strong-bsd-pin.sh
+index 69837e1bcb757..4b0c96dcf54a6 100644
+--- a/tools/check-strong-bsd-pin.sh
++++ b/tools/check-strong-bsd-pin.sh
+@@ -25,12 +25,14 @@ trap 'rm -f "$audit_dir/Statements.lean" "$audit_dir/axioms.txt"; rmdir "$audit_
+ cat > "$audit_dir/Statements.lean" <<'LEAN'
+ import FormalConjectures.Millennium.BSD
+ 
++universe u
++
+ namespace BSDPinAudit
+ 
+ def ratWeak : Prop := type_of% @WeierstrassCurve.Affine.Rat.weakBSD
+-def numberFieldWeak : Prop := type_of% @WeierstrassCurve.Affine.NumberField.weakBSD
++def numberFieldWeak : Prop := type_of% @WeierstrassCurve.Affine.NumberField.weakBSD.{u}
+ def ratStrong : Prop := type_of% @WeierstrassCurve.Affine.Rat.strongBSD
+-def numberFieldStrong : Prop := type_of% @WeierstrassCurve.Affine.NumberField.strongBSD
++def numberFieldStrong : Prop := type_of% @WeierstrassCurve.Affine.NumberField.strongBSD.{u}
+ 
+ #print axioms ratWeak
+ #print axioms numberFieldWeak
